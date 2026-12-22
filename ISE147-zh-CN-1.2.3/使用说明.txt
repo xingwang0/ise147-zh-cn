@@ -1,0 +1,77 @@
+ISE 14.7 简体中文界面补丁 1.2.3 —— 使用说明
+================================================
+
+一、适用范围
+------------
+适用于本机 / 同版本 CentOS 6 x86_64 虚拟机中的 Xilinx ISE 14.7。
+覆盖三个桌面图形程序：
+  - Project Navigator（_pn）
+  - iMPACT（impact4）
+  - ChipScope Pro Analyzer（Java Swing）
+顶部 GNOME 桌面面板（应用程序 / 位置 / 系统）与桌面图标名称也会切换为中文。
+产品名（ISE、Project Navigator、iMPACT、ChipScope Pro、PlanAhead 等）保留英文。
+
+二、一键安装
+------------
+把整个文件夹（或压缩包解压后的目录）放到虚拟机中，打开终端执行：
+
+  cd ISE147-zh-CN-1.2.3
+  bash 一键安装.sh
+
+安装完成后，桌面会出现三个中文入口：
+  Xilinx ISE 中文版 / iMPACT 中文版 / ChipScope Analyzer 中文版
+如顶部面板仍为英文，注销并重新登录一次即可（或重启虚拟机）。
+
+三、一键回滚
+------------
+在同一目录执行：
+
+  bash 一键回滚.sh
+
+即可删除补丁安装的文件、三个中文桌面入口，并恢复安装前的 GNOME 会话语言配置
+（~/.dmrc 与 ~/.config/user-dirs.locale）。原英文快捷方式始终保留。
+也可以随时执行已安装版本的回滚脚本：
+  bash ~/.local/share/ise-zh/uninstall.sh
+
+四、安全性：不会改动的文件
+--------------------------
+本补丁只写入当前用户目录，不触碰以下任何内容：
+  - License 文件 / Xilinx License Configuration Manager / 许可证环境变量
+  - 下载线驱动、Platform USB Cable / Parallel Cable / Digilent 驱动、udev 规则
+  - 综合、实现、仿真编译链：xst、ngdbuild、map、par、bitgen、ise、impact 批处理、
+    ChipScope 采集工具、ModelSim/ISim 等全部二进制与脚本
+  - 原 ISE 安装目录 /opt/Xilinx/14.7/ISE_DS 下任何文件（安装脚本会核对关键文件哈希）
+  - 工程文件、源文件、约束文件、生成的报告和比特流
+
+实际新增/修改仅限：
+  1. ~/.local/share/ise-zh/               补丁本体（启动器、词典、翻译库）
+  2. ~/Desktop/ 与 ~/.local/share/applications/ 中三个“中文版”入口
+  3. ~/.config/ise-zh.location 等补丁自身的状态/备份文件
+  4. ~/.dmrc 的 Language 字段与 ~/.config/user-dirs.locale（用于桌面面板中文，回滚时恢复）
+  5. 通过三个“中文版”入口启动图形界面时，临时设置 LD_PRELOAD / JAVA_TOOL_OPTIONS；
+     原 ise、impact、analyzer 命令与命令行环境不受影响。
+
+五、目录内容
+------------
+一键安装.sh / 一键回滚.sh      单命令安装、回滚入口
+install.sh / uninstall.sh     实际安装与卸载逻辑
+bin/                          三个中文启动器
+lib/libisezh.so               Qt4 界面翻译拦截库
+lib/isezh-javaagent.jar       Analyzer 的 Java Swing 代理
+data/zh-CN.tsv                Qt 词典（1960 条）
+data/zh-CN-java.tsv           Swing 词典（55 条）
+screenshots/                  效果预览
+README.txt                    技术版说明
+SHA256SUMS                    包内文件校验值
+
+六、版本与校验
+--------------
+版本：1.2.3
+新特性：新建工程向导、工程摘要页、层次结构/设计实用工具、iMPACT 流程树、
+        Welcome to iMPACT 向导与保存确认框均已中文。
+仍保留英文的地方：Project Navigator 的 No Processes Running 状态文字、
+首选项 Standard 下拉值、Analyzer 的 JTAG Chain 树节点；PlanAhead、Core Generator、
+XPower、FPGA Editor 等其它独立 GUI 未包含在本补丁中；命令行/日志按约定保持英文。
+
+校验包内文件：
+  sha256sum -c SHA256SUMS

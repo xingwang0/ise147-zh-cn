@@ -1,0 +1,34 @@
+#!/bin/bash
+# 启动简体中文界面的 Xilinx ISE 14.7 Project Navigator。
+# 原 ise 命令、命令行工具、Tcl 控制台和日志均保持英文原样。
+
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+ROOT=$(cd "$(dirname "$SELF")/.." && pwd)
+ISE_DS="${ISE_ZH_ISE_DS:-/opt/Xilinx/14.7/ISE_DS}"
+PN="$ISE_DS/ISE/bin/lin64/_pn"
+
+if [ ! -x "$PN" ]; then
+  echo "错误：未找到 $PN" >&2
+  exit 1
+fi
+if [ ! -f "$ROOT/lib/libisezh.so" ] || [ ! -f "$ROOT/data/zh-CN.tsv" ]; then
+  echo "错误：中文补丁文件不完整，请重新安装。" >&2
+  exit 1
+fi
+
+# 系统存在 zh_CN.UTF-8 时使用它；否则退回 UTF-8 的英文 locale，界面中文由词典直接返回。
+if locale -a 2>/dev/null | grep -qiE '^zh_CN\.utf-?8$'; then
+  export LANG=zh_CN.UTF-8
+else
+  export LANG=en_US.UTF-8
+fi
+export LC_CTYPE="$LANG"
+export LANGUAGE=zh_CN:zh
+export LC_MESSAGES="${LC_MESSAGES:-en_US.UTF-8}"
+
+# 载入 ISE 自带的库路径与环境（该脚本在 set -u 下会因未定义变量退出，这里不要启用 set -u）。
+. "$ISE_DS/settings64.sh" >/dev/null 2>&1
+
+export ISE_ZH_DATA="$ROOT/data/zh-CN.tsv"
+export LD_PRELOAD="$ROOT/lib/libisezh.so${LD_PRELOAD:+:$LD_PRELOAD}"
+exec "$PN" "$@"

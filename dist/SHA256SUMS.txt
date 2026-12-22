@@ -1,0 +1,2 @@
+542f6a15463e630ee7cc5210e25fa8c4d7bc1dc26f67fdd2d8c6acc63a41512d  ISE147-zh-CN-1.2.3.tar.gz
+a4b95ec0e4b968c3fb7ff79a7c787fd28d8f82d0faa2fa0ce035b54cb4b96691  ISE147-zh-CN-1.2.3.zip
