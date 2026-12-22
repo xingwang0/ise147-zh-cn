@@ -1,0 +1,54 @@
+{
+  "name": "dsh-ise147-zh-cn",
+  "version": "1.2.3",
+  "description": "ISE 14.7 简体中文界面补丁（Project Navigator / iMPACT / ChipScope Analyzer + GNOME 桌面），一键安装与一键回滚，不修改 License/驱动/编译链。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "LICENSE",
+    "ISE147-zh-CN-1.2.3/**",
+    "dist/**",
+    "!**/__pycache__/**"
+  ],
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-skill",
+    "xilinx-ise",
+    "ise147",
+    "ise-14-7",
+    "fpga",
+    "chinese-localization",
+    "zh-cn",
+    "centos6",
+    "qt4",
+    "java-swing",
+    "claude-skills",
+    "agent-skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xingwang0/ise147-zh-cn.git"
+  },
+  "homepage": "https://github.com/xingwang0/ise147-zh-cn#readme",
+  "bugs": {
+    "url": "https://github.com/xingwang0/ise147-zh-cn/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

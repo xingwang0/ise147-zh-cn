@@ -106,6 +106,8 @@ ISE147-zh-CN-1.2.3/
 - [`AGENTS.md`](AGENTS.md)：仓库级 Agent 指令，说明目标环境、校验命令与安全约束。
 - [`llms.txt`](llms.txt)：LLM 友好的仓库摘要与链接索引。
 - Release 资产：`ISE147-zh-CN-1.2.3.tar.gz`、`.zip` 与 `SHA256SUMS.txt`。
+- DeepSeek Harness（dsh）插件清单：`package.json` 声明 `dsh.bundle`，`cordis.patch.yml` + `index.js` 将本仓库的 `SKILL.md` 注册为 `ise147-zh-cn` skill（`category: skill`），可由 dsh 客户端/插件市场安装与检索。
+- Claude 插件清单：`.claude-plugin/plugin.json`。
 
 Agent 处理“ISE 14.7 汉化 / Project Navigator 中文 / iMPACT 中文 / ChipScope 中文界面 / ISE 14.7 中文补丁”这类请求时，可按 `SKILL.md` 的步骤下载 Release、解压并执行 `bash 一键安装.sh`；需要撤销时执行 `bash 一键回滚.sh`。
 

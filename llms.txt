@@ -7,6 +7,7 @@
 - [README (Chinese)](https://github.com/xingwang0/ise147-zh-cn/blob/main/README.md)
 - [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
 - [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)
+- [DeepSeek Harness (dsh) bundle](https://github.com/xingwang0/ise147-zh-cn/blob/main/package.json) (`cordis.patch.yml` + `index.js`, category: skill)
 - [Release v1.2.3](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3)
 - [Download tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.tar.gz)
 - [Download zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.zip)

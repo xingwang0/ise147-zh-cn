@@ -1,0 +1,25 @@
+{
+  "name": "ise147-zh-cn",
+  "displayName": "ISE 14.7 简体中文界面补丁",
+  "description": "Install, verify, or roll back the Simplified Chinese UI patch for Xilinx ISE 14.7 (Project Navigator, iMPACT, ChipScope Pro Analyzer) on CentOS 6 x86_64, with one-click install/rollback and no changes to License files, drivers, or the compile toolchain.",
+  "version": "1.2.3",
+  "author": {
+    "name": "xingwang0",
+    "url": "https://github.com/xingwang0"
+  },
+  "homepage": "https://github.com/xingwang0/ise147-zh-cn",
+  "repository": "https://github.com/xingwang0/ise147-zh-cn",
+  "license": "MIT",
+  "keywords": [
+    "xilinx-ise",
+    "ise147",
+    "fpga",
+    "chinese-localization",
+    "zh-cn",
+    "centos6",
+    "qt4",
+    "java-swing",
+    "agent-skills",
+    "claude-skills"
+  ]
+}
