@@ -8,7 +8,7 @@
 
 - Agent Skill: `SKILL.md`
 - DeepSeek Harness / dsh bundle: `package.json` (`dsh.bundle`), `cordis.patch.yml`, `index.js`
-- Claude plugin manifest: `.claude-plugin/plugin.json`
+- Claude plugin manifest: `.claude-plugin/plugin.json`; marketplace manifest: `.claude-plugin/marketplace.json`
 - Human guide: `README.md`
 - Download artifacts: `dist/ISE147-zh-CN-1.2.3.tar.gz`, `dist/ISE147-zh-CN-1.2.3.zip`, `dist/SHA256SUMS.txt`
 - Release: https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3

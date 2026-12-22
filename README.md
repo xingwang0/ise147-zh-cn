@@ -102,12 +102,31 @@ ISE147-zh-CN-1.2.3/
 
 ## 给 AI Agent / 自动化使用
 
+**安装成 Agent Skill（任选其一）**
+
+```bash
+# 任何支持 Agent Skills 的 agent（Claude Code / Codex / Cursor / OpenCode 等）
+npx skills add xingwang0/ise147-zh-cn -g
+
+# DeepSeek Harness 插件
+dsh plugin --profile desktop add github:xingwang0/ise147-zh-cn
+```
+
+Claude Code 也可以用插件市场（根目录 `SKILL.md` 按单技能插件加载）：
+
+```
+/plugin marketplace add xingwang0/ise147-zh-cn
+/plugin install ise147-zh-cn@ise147-zh-cn
+```
+
+装完后 agent 在处理“ISE 14.7 汉化 / Project Navigator 中文 / iMPACT 中文 / ChipScope 中文界面”这类请求时会自己读到 `SKILL.md` 并照做。
+
 - [`SKILL.md`](SKILL.md)：标准 Agent Skill 入口（YAML frontmatter + 可执行步骤），适合支持 `SKILL.md` 的 Agent 运行时直接加载。
 - [`AGENTS.md`](AGENTS.md)：仓库级 Agent 指令，说明目标环境、校验命令与安全约束。
 - [`llms.txt`](llms.txt)：LLM 友好的仓库摘要与链接索引。
 - Release 资产：`ISE147-zh-CN-1.2.3.tar.gz`、`.zip` 与 `SHA256SUMS.txt`。
 - DeepSeek Harness（dsh）插件清单：`package.json` 声明 `dsh.bundle`，`cordis.patch.yml` + `index.js` 将本仓库的 `SKILL.md` 注册为 `ise147-zh-cn` skill（`category: skill`），可由 dsh 客户端/插件市场安装与检索。
-- Claude 插件清单：`.claude-plugin/plugin.json`。
+- Claude 插件清单：`.claude-plugin/plugin.json`；插件市场清单：`.claude-plugin/marketplace.json`。
 
 Agent 处理“ISE 14.7 汉化 / Project Navigator 中文 / iMPACT 中文 / ChipScope 中文界面 / ISE 14.7 中文补丁”这类请求时，可按 `SKILL.md` 的步骤下载 Release、解压并执行 `bash 一键安装.sh`；需要撤销时执行 `bash 一键回滚.sh`。
 

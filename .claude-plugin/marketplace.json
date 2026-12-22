@@ -1,0 +1,18 @@
+{
+  "name": "ise147-zh-cn",
+  "owner": {
+    "name": "xingwang0",
+    "url": "https://github.com/xingwang0"
+  },
+  "description": "Xilinx ISE 14.7 Simplified Chinese UI patch — Agent Skill plus one-click install / rollback.",
+  "plugins": [
+    {
+      "name": "ise147-zh-cn",
+      "source": {
+        "source": "github",
+        "repo": "xingwang0/ise147-zh-cn"
+      },
+      "description": "Install, verify, or roll back the Simplified Chinese UI patch for Xilinx ISE 14.7 (Project Navigator, iMPACT, ChipScope Pro Analyzer) on CentOS 6 x86_64."
+    }
+  ]
+}
