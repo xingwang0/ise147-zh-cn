@@ -1,0 +1,31 @@
+# ISE 14.7 简体中文界面补丁 (ise147-zh-cn)
+
+> Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on CentOS 6 x86_64. Localizes Project Navigator, iMPACT, and ChipScope Pro Analyzer GUIs plus the GNOME desktop, with one-click install and rollback. Does not modify License files, cable drivers, or the compile toolchain.
+
+## Key links
+
+- [README (Chinese)](https://github.com/xingwang0/ise147-zh-cn/blob/main/README.md)
+- [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
+- [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)
+- [Release v1.2.3](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3)
+- [Download tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.tar.gz)
+- [Download zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.zip)
+- [SHA256SUMS.txt](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/SHA256SUMS.txt)
+
+## Install
+
+```bash
+tar xzf ISE147-zh-CN-1.2.3.tar.gz
+cd ISE147-zh-CN-1.2.3
+bash 一键安装.sh
+```
+
+## Rollback
+
+```bash
+bash 一键回滚.sh
+```
+
+## Keywords
+
+Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN, ISE 14.7 汉化, ISE 中文补丁, Project Navigator 汉化, iMPACT 中文, ChipScope Analyzer 汉化, CentOS 6, Qt4, Java Swing, FPGA tool localization, one-click install, rollback.

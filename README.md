@@ -1,40 +1,14 @@
-# ISE 14.7 简体中文界面补丁
+# ISE 14.7 简体中文界面补丁（Project Navigator / iMPACT / ChipScope Analyzer）
 
-为 Xilinx ISE 14.7 的图形界面提供简体中文显示的非破坏性补丁，支持 **Project Navigator**、**iMPACT** 与 **ChipScope Pro Analyzer**，并附带 GNOME 桌面面板的中文会话配置。
+**Xilinx ISE 14.7 简体中文汉化补丁**：为 CentOS 6 x86_64 虚拟机里的 ISE 14.7 图形界面提供简体中文显示，支持 **Project Navigator**、**iMPACT** 与 **ChipScope Pro Analyzer**，并附带 GNOME 桌面中文会话配置。一键安装、一键回滚，**不修改 License、下载线/USB 驱动、综合/实现/仿真编译链及任何原 ISE 文件**。
 
-> 本项目与 Xilinx / AMD 无关，不包含任何 Xilinx 二进制文件。补丁只包含自制的界面翻译库、词典与安装脚本；所有原 ISE 文件保持原样。
+- 最新发布与下载：[Releases v1.2.3](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3)
+- 给 AI Agent 的使用说明：[SKILL.md](SKILL.md) · [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt)
+- 许可证：MIT（与 Xilinx / AMD 无关，不包含任何 Xilinx 二进制文件）
 
-## 特性
+## 一键安装
 
-- **Project Navigator**：主窗口菜单栏、工具栏、欢迎页、新建工程向导、工程摘要页、首选项页面、“在文件中查找”、工程提示等。
-- **iMPACT**：菜单栏、流程面板/流程树、“欢迎使用 iMPACT”向导、工程创建/选择对话框、消息提示按钮等。
-- **ChipScope Analyzer**：窗口标题后缀、菜单栏及菜单项、新建工程/保存确认对话框等 Swing 界面文案。
-- **GNOME 桌面**：安装后将当前用户会话语言设为简体中文，重新登录后顶部面板显示“应用程序 / 位置 / 系统”，桌面图标与新增快捷方式为中文。
-- **一键安装 / 一键回滚**：只写入当前用户目录，可完整回滚并恢复原语言设置。
-- **英文入口保留**：原 `ise`、`impact`、`analyzer` 命令和英文桌面快捷方式保持不变。
-
-## 安全边界（不会改动的内容）
-
-安装与回滚脚本**不会**触碰：
-
-- License 文件及许可证配置、Xilinx License Configuration Manager；
-- 下载线 / Platform USB Cable / Parallel Cable / Digilent 等驱动及 `/etc/udev/rules.d`；
-- 综合、实现、仿真编译链（`xst`、`ngdbuild`、`map`、`par`、`bitgen`、仿真器等）；
-- `/opt/Xilinx/14.7/ISE_DS` 下任何原 ISE 文件；
-- 工程、源文件、约束文件、报告与比特流。
-
-安装仅新增：
-
-- `~/.local/share/ise-zh/`（补丁本体）
-- 桌面 / 应用菜单中的三个中文启动入口
-- `~/.dmrc` 的 `Language` 字段与 `~/.config/user-dirs.locale`（用于桌面面板中文，回滚时自动恢复）
-- 启动中文 GUI 时通过入口脚本临时设置 `LD_PRELOAD` / `JAVA_TOOL_OPTIONS`，不影响命令行环境
-
-安装脚本会核对目标 ISE 关键文件的 SHA-256；不匹配时默认拒绝安装。
-
-## 下载与安装
-
-从仓库下载 `dist/ISE147-zh-CN-1.2.3.tar.gz`（或 `.zip`）后，在目标虚拟机中执行：
+下载 Release 里的 `ISE147-zh-CN-1.2.3.tar.gz`（或 `dist/` 下同名文件）后在虚拟机中执行：
 
 ```bash
 tar xzf ISE147-zh-CN-1.2.3.tar.gz
@@ -42,13 +16,13 @@ cd ISE147-zh-CN-1.2.3
 bash 一键安装.sh
 ```
 
-安装完成后桌面出现三个入口：
+安装后桌面会出现三个中文入口：
 
 - `Xilinx ISE 中文版`
 - `iMPACT 中文版`
 - `ChipScope Analyzer 中文版`
 
-如顶部面板仍为英文，请注销并重新登录一次（或重启）。
+原英文快捷方式和 `ise` / `impact` / `analyzer` 命令保持不变。顶部面板（Applications / Places / System）在注销并重新登录后显示为“应用程序 / 位置 / 系统”。
 
 ## 一键回滚
 
@@ -63,14 +37,42 @@ bash 一键回滚.sh
 bash ~/.local/share/ise-zh/uninstall.sh
 ```
 
-回滚后补丁目录、三个中文入口和语言配置改动都会恢复；原英文入口始终保留。
+回滚后删除补丁目录与三个中文入口，并恢复安装前的 `~/.dmrc` 与 `~/.config/user-dirs.locale`。
+
+## 特性
+
+- **Project Navigator**：主窗口菜单栏、工具栏、欢迎页、新建工程向导、工程摘要页、首选项、“在文件中查找”、工程提示、层次结构/设计实用工具/约束树等。
+- **iMPACT**：菜单栏、流程面板与流程树（边界扫描 / SystemACE / 创建 PROM 文件）、“欢迎使用 iMPACT”向导、工程创建/选择对话框、消息提示按钮等。
+- **ChipScope Analyzer**：窗口标题后缀、菜单栏及菜单项、新建工程/保存确认对话框等 Swing 界面文案。
+- **GNOME 桌面**：用户会话语言设为简体中文，重新登录后顶部面板、桌面图标与新增入口均为中文。
+- **安全回滚**：所有改动限制在当前用户目录，可完整撤销。
+- **英文入口保留**：命令行工具、Tcl 控制台、日志与报告按惯例保持英文。
+
+## 安全边界（不会改动的内容）
+
+安装与回滚脚本**不会**触碰：
+
+- License 文件、许可证配置、Xilinx License Configuration Manager 及许可证环境变量；
+- 下载线 / Platform USB Cable / Parallel Cable / Digilent 等驱动及 `/etc/udev/rules.d`；
+- 综合、实现、仿真编译链（`xst`、`ngdbuild`、`map`、`par`、`bitgen`、仿真器等）；
+- `/opt/Xilinx/14.7/ISE_DS` 下任何原 ISE 文件；
+- 工程、源文件、约束文件、报告与比特流。
+
+安装仅新增/修改：
+
+- `~/.local/share/ise-zh/`（补丁本体）
+- 桌面 / 应用菜单中的三个中文启动入口
+- `~/.dmrc` 的 `Language` 字段与 `~/.config/user-dirs.locale`（用于桌面中文，回滚时自动恢复）
+- 启动中文 GUI 时通过入口脚本临时设置 `LD_PRELOAD` / `JAVA_TOOL_OPTIONS`，不影响普通命令行环境
+
+安装脚本会核对目标 ISE 关键文件的 SHA-256；不匹配时默认拒绝安装。
 
 ## 环境要求
 
-- CentOS 6 x86_64 虚拟机中的 Xilinx ISE 14.7（已验证目标 `_pn` 与 `libQt_Core.so` 哈希，见 `install.sh`）
+- CentOS 6 x86_64 虚拟机中的 Xilinx ISE 14.7（已核对 `_pn`、`libQt_Core.so` 哈希）
 - 系统具有中文字体（文泉驿正黑 / AR PL UMing 等）
+- 支持 `zh_CN.utf8` locale（脚本会自动检测）
 - Analyzer 的 Java 代理以 Java 6 为目标编译，运行于 ISE 自带 Java 6 JRE
-- 需要支持 `zh_CN.utf8` locale（脚本会自动检测）
 
 ## 已知限制
 
@@ -92,6 +94,21 @@ ISE147-zh-CN-1.2.3/
 └── data/      zh-CN.tsv（Qt 词典）、zh-CN-java.tsv（Swing 词典）
 ```
 
+## 搜索关键词 / Keywords
+
+**中文**：ISE 14.7 汉化、ISE 中文补丁、Xilinx ISE 简体中文、Project Navigator 汉化、iMPACT 中文、ChipScope Analyzer 汉化、FPGA 开发工具汉化、CentOS 6 ISE 中文界面、ISE 14.7 中文版、Vivado 之前的 ISE 汉化、一键安装、一键回滚。
+
+**English**: Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN patch, Project Navigator Chinese UI, iMPACT Chinese, ChipScope Analyzer Chinese, FPGA tool localization, CentOS 6 ISE Chinese, Qt4 translation overlay, Java Swing localization, one-click install, rollback, non-destructive.
+
+## 给 AI Agent / 自动化使用
+
+- [`SKILL.md`](SKILL.md)：标准 Agent Skill 入口（YAML frontmatter + 可执行步骤），适合支持 `SKILL.md` 的 Agent 运行时直接加载。
+- [`AGENTS.md`](AGENTS.md)：仓库级 Agent 指令，说明目标环境、校验命令与安全约束。
+- [`llms.txt`](llms.txt)：LLM 友好的仓库摘要与链接索引。
+- Release 资产：`ISE147-zh-CN-1.2.3.tar.gz`、`.zip` 与 `SHA256SUMS.txt`。
+
+Agent 处理“ISE 14.7 汉化 / Project Navigator 中文 / iMPACT 中文 / ChipScope 中文界面 / ISE 14.7 中文补丁”这类请求时，可按 `SKILL.md` 的步骤下载 Release、解压并执行 `bash 一键安装.sh`；需要撤销时执行 `bash 一键回滚.sh`。
+
 ## 校验
 
 `dist/SHA256SUMS.txt`：
@@ -101,8 +118,8 @@ ISE147-zh-CN-1.2.3/
 a4b95ec0e4b968c3fb7ff79a7c787fd28d8f82d0faa2fa0ce035b54cb4b96691  ISE147-zh-CN-1.2.3.zip
 ```
 
-包内文件可用 `sha256sum -c SHA256SUMS` 校验。
+包内文件可用 `sha256sum -c SHA256SUMS` 校验。Release 页面建议同时下载 `SHA256SUMS.txt` 并执行 `sha256sum -c SHA256SUMS.txt`。
 
 ## License
 
-MIT License，见 `LICENSE`。仅用于界面语言本地化；ISE、Project Navigator、iMPACT、ChipScope 等为 Xilinx/AMD 的商标或产品名。
+MIT License，见 [LICENSE](LICENSE)。仅用于界面语言本地化；ISE、Project Navigator、iMPACT、ChipScope 等为 Xilinx/AMD 的商标或产品名。
