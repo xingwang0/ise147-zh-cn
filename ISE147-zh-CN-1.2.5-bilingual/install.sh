@@ -5,7 +5,7 @@ set -e
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 ISE_DS="${ISE_ZH_ISE_DS:-/opt/Xilinx/14.7/ISE_DS}"
-PREFIX="${HOME}/.local/share/ise-zh"
+PREFIX="${HOME}/.local/share/ise-zh-bilingual"
 FORCE=0
 STRICT=0
 CHECK_ONLY=0
@@ -18,16 +18,31 @@ while [ $# -gt 0 ]; do
     --force) FORCE=1; shift ;;
     --check-only) CHECK_ONLY=1; shift ;;
     -h|--help)
-      echo "用法: bash install.sh [--prefix 安装目录] [--ise-ds ISE_DS目录] [--strict] [--check-only] [--force]"
-      echo "默认安装到: \$HOME/.local/share/ise-zh"
+      echo "用法: bash install.sh [--prefix 安装目录] [--ise-ds ISE_DS目录] [--strict] [--check-only] [--force]（中英对照版）"
+      echo "默认安装到: \$HOME/.local/share/ise-zh-bilingual（全中文版与中英对照版二选一，不能同时安装）"
       echo "默认 ISE_DS: /opt/Xilinx/14.7/ISE_DS"
       echo "--strict      仅允许与已验证样本逐字节一致的 ISE 文件"
       echo "--check-only  只做环境兼容性检查，不安装"
       echo "--force       跳过严格模式下的哈希拒绝"
+      echo "注意：全中文版与中英对照版二选一，不能同时安装。"
       exit 0 ;;
     *) echo "未知参数: $1" >&2; exit 2 ;;
   esac
 done
+
+# 互斥检查：中英对照版与全中文版不能同时安装。
+ZH_PREFIX="$HOME/.local/share/ise-zh"
+if [ -f "$HOME/.config/ise-zh.location" ]; then
+  ZH_SAVED=$(cat "$HOME/.config/ise-zh.location" 2>/dev/null || true)
+  [ -n "$ZH_SAVED" ] && ZH_PREFIX="$ZH_SAVED"
+fi
+if [ -f "$ZH_PREFIX/.ise-zh-install" ]; then
+  echo "错误：检测到已安装全中文版（$ZH_PREFIX）。" >&2
+  echo "      中英对照版与全中文版不能同时安装，请先回滚全中文版：" >&2
+  echo "      bash \"$ZH_PREFIX/uninstall.sh\"" >&2
+  echo "      回滚后再重新运行本安装脚本。" >&2
+  exit 1
+fi
 
 PN="$ISE_DS/ISE/bin/lin64/_pn"
 QTCORE="$ISE_DS/ISE/lib/lin64/libQt_Core.so"
@@ -49,7 +64,7 @@ fi
 [ -f "$ISE_DS/settings64.sh" ] || { echo "错误：未找到 $ISE_DS/settings64.sh，ISE_DS 路径似乎不正确。" >&2; exit 1; }
 [ -x "$ISE_DS/ISE/bin/lin64/impact" ] || echo "提示：未找到 iMPACT，只影响 iMPACT 中文入口。"
 [ -x "$ISE_DS/ISE/bin/lin64/analyzer" ] || echo "提示：未找到 Analyzer，只影响 ChipScope 中文入口。"
-[ -f "$HERE/lib/libisezh.so" ] && [ -f "$HERE/data/zh-CN.tsv" ] && [ -f "$HERE/bin/ise-zh" ] || {
+[ -f "$HERE/lib/libisezh.so" ] && [ -f "$HERE/data/zh-CN.tsv" ] && [ -f "$HERE/bin/ise-zh-bi" ] && [ -f "$HERE/lib/isezh-javaagent.jar" ] || {
   echo "错误：补丁包不完整，请在解压后的目录内运行本脚本。" >&2; exit 1; }
 
 # Qt4 ABI 检查：只要目标 ISE 14.7 的 Qt4 库导出这些翻译/界面接口即可，不要求逐字节相同。
@@ -104,79 +119,84 @@ if [ "$CHECK_ONLY" = "1" ]; then
   exit 0
 fi
 
-if [ -e "$PREFIX" ] && [ ! -f "$PREFIX/.ise-zh-install" ]; then
+if [ -e "$PREFIX" ] && [ ! -f "$PREFIX/.ise-zh-bilingual-install" ]; then
   echo "错误：$PREFIX 已存在且不是本补丁的安装目录，拒绝覆盖。请用 --prefix 指定其它目录。" >&2
   exit 1
 fi
 
 umask 022
 mkdir -p "$PREFIX/bin" "$PREFIX/lib" "$PREFIX/data"
-cp -f "$HERE/bin/ise-zh" "$HERE/bin/impact-zh" "$HERE/bin/analyzer-zh" "$PREFIX/bin/"
+cp -f "$HERE/bin/ise-zh-bi" "$HERE/bin/impact-zh-bi" "$HERE/bin/analyzer-zh-bi" "$PREFIX/bin/"
 cp -f "$HERE/lib/libisezh.so" "$HERE/lib/isezh-javaagent.jar" "$PREFIX/lib/"
 cp -f "$HERE/data/zh-CN.tsv" "$HERE/data/zh-CN-java.tsv" "$PREFIX/data/"
 [ -f "$HERE/README.txt" ] && cp -f "$HERE/README.txt" "$PREFIX/README.txt"
 cp -f "$HERE/uninstall.sh" "$PREFIX/uninstall.sh"
-chmod 755 "$PREFIX/bin/ise-zh" "$PREFIX/bin/impact-zh" "$PREFIX/bin/analyzer-zh" "$PREFIX/uninstall.sh"
+chmod 755 "$PREFIX/bin/ise-zh-bi" "$PREFIX/bin/impact-zh-bi" "$PREFIX/bin/analyzer-zh-bi" "$PREFIX/uninstall.sh"
 chmod 644 "$PREFIX/lib/libisezh.so" "$PREFIX/lib/isezh-javaagent.jar" "$PREFIX/data/zh-CN.tsv" "$PREFIX/data/zh-CN-java.tsv" "$PREFIX/README.txt" 2>/dev/null || true
-printf 'ISE147-zh-CN overlay\n' > "$PREFIX/.ise-zh-install"
+printf 'ISE147-zh-CN bilingual overlay\n' > "$PREFIX/.ise-zh-bilingual-install"
 printf '%s\n' "$ISE_DS" > "$PREFIX/ise-ds-location"
-printf 'arch=%s\nise_ds=%s\nhash_match=%s\n' "$ARCH" "$ISE_DS" "$HASH_MATCH" > "$PREFIX/host-info.txt"
+printf 'mode=bilingual\narch=%s\nise_ds=%s\nhash_match=%s\n' "$ARCH" "$ISE_DS" "$HASH_MATCH" > "$PREFIX/host-info.txt"
 ( cd "$PREFIX" && find bin lib data README.txt uninstall.sh ise-ds-location host-info.txt -type f -print0 2>/dev/null | xargs -0 sha256sum > manifest.sha256 2>/dev/null ) || true
 
 mkdir -p "$HOME/Desktop" "$HOME/.local/share/applications" "$HOME/.config"
-cat > "$HOME/Desktop/Xilinx ISE 中文版.desktop" <<DESKTOP
+cat > "$HOME/Desktop/Xilinx ISE 中英对照版.desktop" <<DESKTOP
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=Xilinx ISE 中文版
-Comment=ISE 14.7 Project Navigator（简体中文界面）
-Exec=$PREFIX/bin/ise-zh
+Name=Xilinx ISE 中英对照版
+Comment=ISE 14.7 Project Navigator（中英对照界面）
+Exec=$PREFIX/bin/ise-zh-bi
 Icon=$ISE_DS/ISE/data/images/pn-ise.png
 Terminal=false
 Categories=Development;Electronics;
 StartupWMClass=_pn
 DESKTOP
-chmod 755 "$HOME/Desktop/Xilinx ISE 中文版.desktop"
-cp -f "$HOME/Desktop/Xilinx ISE 中文版.desktop" "$HOME/.local/share/applications/xilinx-ise-zh.desktop"
+chmod 755 "$HOME/Desktop/Xilinx ISE 中英对照版.desktop"
+cp -f "$HOME/Desktop/Xilinx ISE 中英对照版.desktop" "$HOME/.local/share/applications/xilinx-ise-bilingual.desktop"
 
-cat > "$HOME/Desktop/iMPACT 中文版.desktop" <<DESKTOP2
+cat > "$HOME/Desktop/iMPACT 中英对照版.desktop" <<DESKTOP2
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=iMPACT 中文版
-Comment=iMPACT 14.7（简体中文界面）
-Exec=$PREFIX/bin/impact-zh
+Name=iMPACT 中英对照版
+Comment=iMPACT 14.7（中英对照界面）
+Exec=$PREFIX/bin/impact-zh-bi
 Icon=$ISE_DS/ISE/icons/impact.ico
 Terminal=false
 Categories=Development;Electronics;
 StartupWMClass=impact4
 DESKTOP2
-chmod 755 "$HOME/Desktop/iMPACT 中文版.desktop"
-cp -f "$HOME/Desktop/iMPACT 中文版.desktop" "$HOME/.local/share/applications/xilinx-impact-zh.desktop"
+chmod 755 "$HOME/Desktop/iMPACT 中英对照版.desktop"
+cp -f "$HOME/Desktop/iMPACT 中英对照版.desktop" "$HOME/.local/share/applications/xilinx-impact-bilingual.desktop"
 
-cat > "$HOME/Desktop/ChipScope Analyzer 中文版.desktop" <<DESKTOP3
+cat > "$HOME/Desktop/ChipScope Analyzer 中英对照版.desktop" <<DESKTOP3
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=ChipScope Analyzer 中文版
-Comment=ChipScope Pro Analyzer 14.7（简体中文界面）
-Exec=$PREFIX/bin/analyzer-zh
+Name=ChipScope Analyzer 中英对照版
+Comment=ChipScope Pro Analyzer 14.7（中英对照界面）
+Exec=$PREFIX/bin/analyzer-zh-bi
 Icon=$ISE_DS/ISE/icons/analyzer.ico
 Terminal=false
 Categories=Development;Electronics;
 DESKTOP3
-chmod 755 "$HOME/Desktop/ChipScope Analyzer 中文版.desktop"
-cp -f "$HOME/Desktop/ChipScope Analyzer 中文版.desktop" "$HOME/.local/share/applications/xilinx-analyzer-zh.desktop"
+chmod 755 "$HOME/Desktop/ChipScope Analyzer 中英对照版.desktop"
+cp -f "$HOME/Desktop/ChipScope Analyzer 中英对照版.desktop" "$HOME/.local/share/applications/xilinx-analyzer-bilingual.desktop"
 
-printf '%s\n' "$PREFIX" > "$HOME/.config/ise-zh.location"
+printf '%s\n' "$PREFIX" > "$HOME/.config/ise-zh-bilingual.location"
 
-# 将 GNOME 桌面会话语言设为简体中文，使顶部面板（Applications/Places/System）及
-# 桌面图标名称在下次登录后显示中文。备份原配置，卸载时恢复。
+# 与全中文版相同的方案：将 GNOME 桌面会话语言设为简体中文，使顶部面板
+# （Applications/Places/System -> 应用程序/位置/系统）与系统桌面图标名称显示中文。
+# 使用本版独立备份文件；若 .dmrc / user-dirs.locale 已是 zh_CN，则不覆盖也不记录改动。
 if locale -a 2>/dev/null | grep -qiE '^zh_CN\.utf-?8$'; then
   DMRC="$HOME/.dmrc"
-  BK="$HOME/.config/ise-zh-dmrc.bak"
-  CR="$HOME/.config/ise-zh-dmrc.created"
-  if [ -f "$DMRC" ]; then
+  BK="$HOME/.config/ise-zh-bilingual-dmrc.bak"
+  CR="$HOME/.config/ise-zh-bilingual-dmrc.created"
+  AL="$HOME/.config/ise-zh-bilingual-dmrc.already"
+  if [ -f "$DMRC" ] && grep -qE '^Language=zh_CN\.(utf8|UTF-8)$' "$DMRC"; then
+    : > "$AL"
+    echo "GNOME 桌面会话语言已是简体中文，无需修改。"
+  elif [ -f "$DMRC" ]; then
     [ -f "$BK" ] || cp -f "$DMRC" "$BK"
     if grep -q '^Language=' "$DMRC"; then
       sed -i 's/^Language=.*/Language=zh_CN.utf8/' "$DMRC"
@@ -185,26 +205,30 @@ if locale -a 2>/dev/null | grep -qiE '^zh_CN\.utf-?8$'; then
     else
       printf '\n[Desktop]\nLanguage=zh_CN.utf8\n' >> "$DMRC"
     fi
+    echo "已将 GNOME 桌面会话语言设为简体中文（注销并重新登录后，顶部面板与桌面图标名称显示中文）。"
   else
     printf '[Desktop]\nLanguage=zh_CN.utf8\n' > "$DMRC"
     : > "$CR"
+    echo "已将 GNOME 桌面会话语言设为简体中文（注销并重新登录后，顶部面板与桌面图标名称显示中文）。"
   fi
   UD="$HOME/.config/user-dirs.locale"
-  UDBK="$HOME/.config/ise-zh-userdirs.bak"
-  UDCR="$HOME/.config/ise-zh-userdirs.created"
-  if [ -f "$UD" ]; then
+  UDBK="$HOME/.config/ise-zh-bilingual-userdirs.bak"
+  UDCR="$HOME/.config/ise-zh-bilingual-userdirs.created"
+  UDAL="$HOME/.config/ise-zh-bilingual-userdirs.already"
+  if [ -f "$UD" ] && [ "$(tr -d '[:space:]' < "$UD" 2>/dev/null)" = "zh_CN" ]; then
+    : > "$UDAL"
+  elif [ -f "$UD" ]; then
     [ -f "$UDBK" ] || cp -f "$UD" "$UDBK"
     printf 'zh_CN\n' > "$UD"
   else
     printf 'zh_CN\n' > "$UD"
     : > "$UDCR"
   fi
-  echo "已将 GNOME 桌面会话语言设为简体中文（注销并重新登录后，顶部面板与桌面图标名称显示中文）。"
 else
-  echo "提示：系统未安装 zh_CN.UTF-8 locale，未修改 GNOME 会话语言。"
+  echo "提示：系统未安装 zh_CN.UTF-8 locale，未修改 GNOME 会话语言；三个 ISE 程序的中英对照界面仍可使用。"
 fi
 
-echo "已安装：$PREFIX"
-echo "已创建启动入口：桌面上的“Xilinx ISE 中文版”“iMPACT 中文版”“ChipScope Analyzer 中文版”"
-echo "英文入口 ise 与命令行工具未被修改。"
+echo "已安装（中英对照版）：$PREFIX（与全中文版二选一，不能同时安装）"
+echo "已创建启动入口：桌面上的“Xilinx ISE 中英对照版”“iMPACT 中英对照版”“ChipScope Analyzer 中英对照版”"
+echo "原英文入口 ise / impact / analyzer 与命令行工具未被修改。"
 echo "卸载：bash \"$PREFIX/uninstall.sh\"（或重新运行补丁包内的 uninstall.sh）"

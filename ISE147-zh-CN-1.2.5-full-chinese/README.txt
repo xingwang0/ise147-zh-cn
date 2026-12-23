@@ -1,4 +1,7 @@
-Xilinx ISE 14.7 简体中文图形界面补丁 1.2.4
+Xilinx ISE 14.7 简体中文图形界面补丁 1.2.5（全中文版）
+
+重要：本版（全中文版）与“中英对照版”二选一，不能同时安装。
+安装脚本会自动检测另一版本；如已安装另一版，会拒绝安装并提示先回滚。
 ==========================================
 
 一、这是什么
@@ -29,9 +32,9 @@ Xilinx ISE 14.7 简体中文图形界面补丁 1.2.4
 可用 --ise-ds 指定非默认的 ISE_DS 路径，--check-only 只检查不安装。
 
 1. 将补丁包解压，例如：
-   mkdir -p ~/zhpkg && tar xzf ISE147-zh-CN-1.2.4.tar.gz -C ~/zhpkg
+   mkdir -p ~/zhpkg && tar xzf ISE147-zh-CN-1.2.5.tar.gz -C ~/zhpkg
 2. 安装（无需 root）：
-   bash ~/zhpkg/ISE147-zh-CN-1.2.4/install.sh
+   bash ~/zhpkg/ISE147-zh-CN-1.2.5/install.sh
    默认装到 ~/.local/share/ise-zh；也可加 --prefix /自定义/目录。
 3. 桌面上会出现三个中文入口：
    “Xilinx ISE 中文版”“iMPACT 中文版”“ChipScope Analyzer 中文版”。

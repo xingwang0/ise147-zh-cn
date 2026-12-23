@@ -1,4 +1,4 @@
-6e803a1d00d0de25656291966ef3fb246385e1a59e50cfabd970e1242d0cccd9  ISE147-zh-CN-1.2.4.tar.gz
-90af9b3f12e072d8d4e0b9cef50de7660faf5283cee731071ad9abf80a0259ec  ISE147-zh-CN-1.2.4.zip
-e24096daff4a7fb30fd566591b445233c507a619520076d12781bf50defaf68f  ISE147-zh-CN-1.2.4-bilingual.tar.gz
-cb4116164266e7401934d54ffc5e84c12a04e7e86502c7a86634a7cef172af95  ISE147-zh-CN-1.2.4-bilingual.zip
+76d0cea85df7f560571ec72635fbaf395a5cf9f586dd6bcf398a208c67dc93d0  ISE147-zh-CN-1.2.5-full-chinese.tar.gz
+985d0fde0ef07448f8ad769c3831bd040acd5b3aa4eca22ae122ca721dbcf7da  ISE147-zh-CN-1.2.5-full-chinese.zip
+7847a6b031d7aabd3373edae99a9900fcb7aec00ebb6906e658c395b1f1ecae0  ISE147-zh-CN-1.2.5-bilingual.tar.gz
+4e8030478a4ee890535e5519f21cca0547266a004f8b43f55ebafba85e6272df  ISE147-zh-CN-1.2.5-bilingual.zip

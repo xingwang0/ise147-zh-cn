@@ -1,0 +1,43 @@
+ISE 14.7 全中文界面补丁 1.2.5 —— 使用说明
+================================================
+
+重要：全中文版与中英对照版二选一，不能同时安装！
+- 安装本版时若检测到已安装中英对照版，会自动拒绝并提示先回滚。
+- 安装中英对照版时若检测到本版，也会自动拒绝并提示先回滚。
+- 如需切换版本：先执行当前版本的“一键回滚.sh”，再安装另一个版本。
+
+一、适用范围
+------------
+适用于任意 RHEL 6 / CentOS 6 / Oracle Linux 6 等 RHEL 6 代 x86_64 系统镜像，
+只要其中已安装 Xilinx ISE 14.7（Qt4 Linux 构建）。不绑定某一具体虚拟机镜像。
+覆盖 Project Navigator、iMPACT、ChipScope Pro Analyzer 三个程序的界面，
+以及 GNOME 桌面（顶部面板与系统桌面图标）。
+三个程序界面全部为简体中文；GNOME 桌面同样为简体中文。
+产品名（ISE、Project Navigator、iMPACT、ChipScope Pro 等）保留英文。
+
+二、一键安装
+------------
+  cd ISE147-zh-CN-1.2.5-full-chinese
+  bash 一键安装.sh
+
+安装完成后桌面生成三个入口：
+  Xilinx ISE 中文版 / iMPACT 中文版 / ChipScope Analyzer 中文版
+并写入 GNOME 中文会话配置；如顶部面板仍为英文，请注销并重新登录。
+
+三、一键回滚
+------------
+  bash 一键回滚.sh
+或：
+  bash ~/.local/share/ise-zh/uninstall.sh
+回滚后删除全中文版文件与入口，并恢复安装前的 GNOME 语言配置。
+
+四、安全边界
+------------
+不修改 License 文件、下载线/USB 驱动、综合/实现/仿真编译链及 /opt/Xilinx 原文件。
+只写入当前用户目录。安装前检查 x86_64、ISE 14.7 与 Qt4 ABI 符号；
+支持 --check-only、--strict、--ise-ds <目录>。
+
+五、目录内容
+------------
+一键安装.sh / 一键回滚.sh / install.sh / uninstall.sh
+bin/  lib/  data/  README.txt  SHA256SUMS

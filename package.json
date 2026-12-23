@@ -1,7 +1,7 @@
 {
   "name": "dsh-ise147-zh-cn",
-  "version": "1.2.4",
-  "description": "ISE 14.7 简体中文界面补丁（Project Navigator / iMPACT / ChipScope Analyzer + GNOME 桌面），一键安装与一键回滚，不修改 License/驱动/编译链。",
+  "version": "1.2.5",
+  "description": "ISE 14.7 界面汉化补丁（全中文版 / 中英对照版二选一，Project Navigator / iMPACT / ChipScope Analyzer + GNOME 桌面中文），一键安装与一键回滚，不修改 License/驱动/编译链。",
   "type": "module",
   "main": "index.js",
   "files": [
@@ -12,7 +12,8 @@
     "AGENTS.md",
     "llms.txt",
     "LICENSE",
-    "ISE147-zh-CN-1.2.4/**",
+    "ISE147-zh-CN-1.2.5-full-chinese/**",
+    "ISE147-zh-CN-1.2.5-bilingual/**",
     "dist/**",
     "!**/__pycache__/**"
   ],

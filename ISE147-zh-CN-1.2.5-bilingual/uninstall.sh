@@ -1,5 +1,5 @@
 #!/bin/bash
-# 卸载 ISE 14.7 中英对照界面补丁（独立于纯中文版，不触碰其文件；恢复本版修改的 GNOME 语言配置）。
+# 卸载 ISE 14.7 中英对照界面补丁（与全中文版二选一；恢复本版修改的 GNOME 语言配置）。
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd)
 PREFIX=""
@@ -55,4 +55,4 @@ else
   rm -f "$PREFIX/uninstall.sh"
   rmdir "$PREFIX" 2>/dev/null || true
 fi
-echo "已卸载 ISE 14.7 中英对照界面补丁，并恢复本版修改的 GNOME 语言配置（纯中文版补丁文件不受影响）。"
+echo "已卸载 ISE 14.7 中英对照界面补丁，并恢复本版修改的 GNOME 语言配置（全中文版与中英对照版二选一，不能同时安装）。"

@@ -1,6 +1,6 @@
-# ISE 14.7 简体中文界面补丁 (ise147-zh-cn)
+# ISE 14.7 界面汉化补丁 (ise147-zh-cn)
 
-> Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image. Localizes Project Navigator, iMPACT, and ChipScope Pro Analyzer GUIs plus the GNOME desktop, with one-click install and rollback. Does not modify License files, cable drivers, or the compile toolchain.
+> Non-destructive UI localization overlay for Xilinx ISE 14.7 on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image. Two mutually exclusive variants: full Chinese (`full-chinese`) and Chinese-English bilingual (`bilingual`); both also switch the GNOME desktop to Chinese. One-click install and rollback; never modifies License files, cable drivers, or the compile toolchain.
 
 ## Key links
 
@@ -8,16 +8,24 @@
 - [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
 - [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)
 - [DeepSeek Harness (dsh) bundle](https://github.com/xingwang0/ise147-zh-cn/blob/main/package.json) (`cordis.patch.yml` + `index.js`, category: skill)
-- [Release v1.2.4](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.4)
-- [Download tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/ISE147-zh-CN-1.2.4.tar.gz)
-- [Download zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/ISE147-zh-CN-1.2.4.zip)
-- [SHA256SUMS.txt](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/SHA256SUMS.txt)
+- [Release v1.2.5](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.5)
+- [Full Chinese tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.5/ISE147-zh-CN-1.2.5-full-chinese.tar.gz)
+- [Full Chinese zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.5/ISE147-zh-CN-1.2.5-full-chinese.zip)
+- [Bilingual tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.5/ISE147-zh-CN-1.2.5-bilingual.tar.gz)
+- [Bilingual zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.5/ISE147-zh-CN-1.2.5-bilingual.zip)
+- [SHA256SUMS.txt](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.5/SHA256SUMS.txt)
+
+## Important: choose one variant
+
+- **Full Chinese**: app UI Simplified Chinese; GNOME desktop Chinese; installs to `~/.local/share/ise-zh`.
+- **Bilingual**: app UI `中文 (English)`; GNOME desktop Chinese; installs to `~/.local/share/ise-zh-bilingual`.
+- The two variants **cannot be installed at the same time**; each installer refuses if the other is installed. Roll back the current one first to switch.
 
 ## Install
 
 ```bash
-tar xzf ISE147-zh-CN-1.2.4.tar.gz
-cd ISE147-zh-CN-1.2.4
+tar xzf ISE147-zh-CN-1.2.5-full-chinese.tar.gz
+cd ISE147-zh-CN-1.2.5-full-chinese
 bash 一键安装.sh
 ```
 
@@ -29,4 +37,4 @@ bash 一键回滚.sh
 
 ## Keywords
 
-Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN, ISE 14.7 汉化, ISE 中文补丁, Project Navigator 汉化, iMPACT 中文, ChipScope Analyzer 汉化, CentOS 6, Qt4, Java Swing, FPGA tool localization, one-click install, rollback.
+Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN, ISE 14.7 汉化, ISE 中文补丁, ISE 中英对照, ISE 双语界面, Project Navigator 汉化, iMPACT 中文, ChipScope Analyzer 汉化, RHEL 6 / CentOS 6 / Oracle Linux 6, Qt4, Java Swing, one-click install, rollback.
