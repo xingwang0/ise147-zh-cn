@@ -1,0 +1,56 @@
+# Swing Java agent dictionary for ChipScope Pro Analyzer (source<TAB>translation)
+# Main window, menu bar and welcome view captured with IseZhAgent dump mode.
+ChipScope Pro Analyzer [new project]	ChipScope Pro Analyzer [新建工程]
+New Project	新建工程
+JTAG Chain	JTAG 链
+File	文件
+View	视图
+Device	器件
+Window	窗口
+Help	帮助
+Open Project...	打开工程...
+Save Project	保存工程
+Save Project As...	工程另存为...
+Page Setup...	页面设置...
+Print	打印
+Import...	导入...
+Export...	导出...
+Exit	退出
+Project Tree	工程树
+Messages	消息
+Bus/Signal Preferences	总线/信号首选项
+Display Bus/Signal Path	显示总线/信号路径
+JTAG Chain Setup...	JTAG 链设置...
+Server Host Setting...	服务器主机设置...
+Xilinx Parallel Cable...	Xilinx 并口电缆...
+Xilinx Platform USB Cable...	Xilinx Platform USB 电缆...
+Digilent USB JTAG Cable...	Digilent USB JTAG 电缆...
+Open Plug-in...	打开插件...
+Close Cable	关闭电缆
+Get Cable Information	获取电缆信息
+Auto Core Status Poll	自动轮询 Core 状态
+New Unit Windows	新建单元窗口
+Close	关闭
+CloseAll	全部关闭
+Auto Layout	自动布局
+Tile	平铺
+Cascade	层叠
+Reserved	保留
+Debug On	启用调试
+Debug Off	关闭调试
+Dump Core Info	转储 Core 信息
+Run Core Command File	运行 Core 命令文件
+Time Cable Commands On	启用电缆命令计时
+Time Cable Commands Off	关闭电缆命令计时
+IBERT Debug Commands on/off	IBERT 调试命令开/关
+Test Parameter Entry	测试参数输入
+ChipScope Pro Webpage	ChipScope Pro 网页
+About: ChipScope Analyzer	关于 ChipScope Analyzer
+Show All Cores Info	显示所有 Core 信息
+Yes	是
+No	否
+Cancel	取消
+OK	确定
+Save	保存
+Don't Save	不保存
+Do you want to save the changes you made to project 'new project'?	是否要保存对工程“new project”所做的更改？

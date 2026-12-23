@@ -1,0 +1,23 @@
+#!/bin/bash
+# 启动中英对照界面的 Xilinx iMPACT（仅图形界面；日志与命令行保持不变）。
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+ROOT=$(cd "$(dirname "$SELF")/.." && pwd)
+if [ -n "${ISE_ZH_ISE_DS:-}" ]; then
+  ISE_DS="$ISE_ZH_ISE_DS"
+elif [ -f "$ROOT/ise-ds-location" ]; then
+  ISE_DS=$(cat "$ROOT/ise-ds-location")
+else
+  ISE_DS="/opt/Xilinx/14.7/ISE_DS"
+fi
+BIN="$ISE_DS/ISE/bin/lin64/impact"
+if [ ! -x "$BIN" ] || [ ! -f "$ROOT/lib/libisezh.so" ] || [ ! -f "$ROOT/data/zh-CN.tsv" ]; then
+  echo "错误：iMPACT 或中文补丁文件不完整。" >&2; exit 1
+fi
+if locale -a 2>/dev/null | grep -qiE '^zh_CN\.utf-?8$'; then export LANG=zh_CN.UTF-8; else export LANG=en_US.UTF-8; fi
+export LC_CTYPE="$LANG" LANGUAGE=zh_CN:zh
+. "$ISE_DS/settings64.sh" >/dev/null 2>&1
+export ISE_ZH_DATA="$ROOT/data/zh-CN.tsv"
+export ISE_ZH_FORCE=1
+export ISE_ZH_BILINGUAL=1
+export LD_PRELOAD="$ROOT/lib/libisezh.so${LD_PRELOAD:+:$LD_PRELOAD}"
+exec "$BIN" "$@"

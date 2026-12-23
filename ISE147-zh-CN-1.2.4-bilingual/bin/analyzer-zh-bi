@@ -1,0 +1,21 @@
+#!/bin/bash
+# 启动中英对照界面的 ChipScope Pro Analyzer（Java Swing 界面，仅翻译窗口/菜单/按钮/标签）。
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+ROOT=$(cd "$(dirname "$SELF")/.." && pwd)
+if [ -n "${ISE_ZH_ISE_DS:-}" ]; then
+  ISE_DS="$ISE_ZH_ISE_DS"
+elif [ -f "$ROOT/ise-ds-location" ]; then
+  ISE_DS=$(cat "$ROOT/ise-ds-location")
+else
+  ISE_DS="/opt/Xilinx/14.7/ISE_DS"
+fi
+BIN="$ISE_DS/ISE/bin/lin64/analyzer"
+if [ ! -x "$BIN" ] || [ ! -f "$ROOT/lib/isezh-javaagent.jar" ] || [ ! -f "$ROOT/data/zh-CN-java.tsv" ]; then
+  echo "错误：Analyzer 或中文补丁文件不完整。" >&2; exit 1
+fi
+. "$ISE_DS/settings64.sh" >/dev/null 2>&1
+OPTS="-javaagent:$ROOT/lib/isezh-javaagent.jar -Disezh.dict=$ROOT/data/zh-CN-java.tsv -Disezh.bilingual=true"
+if [ -n "${JAVA_TOOL_OPTIONS:-}" ]; then OPTS="$OPTS $JAVA_TOOL_OPTIONS"; fi
+export ISE_ZH_BILINGUAL=1
+export JAVA_TOOL_OPTIONS="$OPTS"
+exec "$BIN" "$@"

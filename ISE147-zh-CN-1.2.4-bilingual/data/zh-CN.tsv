@@ -1,0 +1,1962 @@
+# ISE 14.7 Project Navigator Simplified Chinese catalog
+# context	source	disambiguation	translation
+QObject	Find:		查找：
+QObject	Path		路径
+QObject	Export Data		导出数据
+QObject	Release Version: 		发行版本：
+QObject	Application Version: 		应用程序版本：
+QAction	&Help Topics		帮助主题(&H)
+QAction	Help Topics		帮助主题
+QAction	Display help contents		显示帮助内容
+QAction	Software &Manuals		软件手册(&M)
+QAction	Software Manuals		软件手册
+QAction	Opens Xilinx Software manuals collection		打开 Xilinx 软件手册集合
+QAction	&Search Software Manuals...		搜索软件手册(&S)...
+QAction	Search Software Manuals		搜索软件手册
+QAction	Opens a search dialog for the Xilinx Software manuals collection		打开 Xilinx 软件手册搜索对话框
+QAction	&Support and Services		支持与服务(&S)
+QAction	Support and Services		支持与服务
+QAction	Launch default Web browser and open the Xilinx Support home page		打开默认浏览器并访问 Xilinx 支持主页
+QAction	Xilinx &Application Notes		Xilinx 应用笔记(&A)
+QAction	Xilinx Application Notes		Xilinx 应用笔记
+QAction	Opens the Xilinx Application Notes home page		打开 Xilinx 应用笔记主页
+QAction	&Xilinx Home Page		Xilinx 主页(&X)
+QAction	Xilinx Home Page		Xilinx 主页
+QAction	Launch default Web browser and open the Xilinx home page		打开默认浏览器并访问 Xilinx 主页
+QAction	&Open a Support Case		提交支持案例(&O)
+QAction	Open a Support Case		提交支持案例
+QAction	Launch default Web browser and open the WebCase home page		打开默认浏览器并访问 WebCase 主页
+QAction	Xilinx &User Community Forum		Xilinx 用户社区论坛(&U)
+QAction	Opens the Xilinx User Community Forum page		打开 Xilinx 用户社区论坛页面
+QAction	&ISE Design Suite InfoCenter		ISE 设计套件信息中心(&I)
+QAction	Display ISE Design Suite InfoCenter		显示 ISE 设计套件信息中心
+QAction	Display ISE Design Suite InfoCenter web page		显示 ISE 设计套件信息中心页面
+QAction	Key New Features in Pro&ject Navigator		Project Navigator 新功能(&J)
+QAction	Display new Project Navigator features page		显示 Project Navigator 新功能页面
+QAction	Display the Key New Features in Project Navigator web page		显示 Project Navigator 主要新功能页面
+QAction	WebTal&k Help		WebTalk 帮助(&K)
+QAction	Display WebTalk Help		显示 WebTalk 帮助
+QAction	Display WebTalk Help page		显示 WebTalk 帮助页面
+QAction	&Quick Start		快速入门(&Q)
+QAction	Browse to the quick start guide		浏览快速入门指南
+QAction	Quick Start Guide		快速入门指南
+QAction	&Tutorials on the Web		网上教程(&T)
+QAction	Browse to tutorials on the internet		浏览网上的教程
+QAction	Browse Tutorials		浏览教程
+QAction	&IP Center		IP 中心(&I)
+QAction	Opens the Xilinx IP Center home page		打开 Xilinx IP 中心主页
+QAction	Xilinx IP Center Page		Xilinx IP 中心页面
+QAction	&Download Center		下载中心(&D)
+QAction	Latest information for updates and downloads		查看更新和下载的最新信息
+QAction	Web Updates and Downloads		网络更新与下载
+QAction	Design &Resources		设计资源(&R)
+QAction	Design Resources		设计资源
+QAction	Launch default Web browser and open the Design Resources page		打开默认浏览器并访问设计资源页面
+QAction	&About...		关于(&A)...
+QAction	About		关于
+QAction	Display program information and copyright		显示程序信息和版权
+QAction	Xi&nfo		Xinfo(&N)
+QAction	Launch xinfo		启动 Xinfo
+QAction	&New		新建(&N)
+QAction	New		新建
+QAction	Create a new file		新建文件
+QAction	&Open...		打开(&O)...
+QAction	Open		打开
+QAction	Open an existing file		打开已有文件
+QAction	Save Al&l		全部保存(&L)
+QAction	Save All		全部保存
+QAction	Save all the files that need saving		保存所有需要保存的文件
+QAction	E&xit		退出(&X)
+QAction	Exit		退出
+QAction	Exit the application		退出应用程序
+QAction	&Quit		退出(&Q)
+QAction	Close the floated window		关闭浮动的窗口
+QAction	Pr&eferences...		首选项(&E)...
+QAction	Program Preferences		程序首选项
+QAction	View and edit properties of this program		查看并编辑此程序的属性
+QAction	Advanced &Search...		高级搜索(&S)...
+QAction	Advanced Search		高级搜索
+QAction	Open the search dialog to find objects based on their property values		打开搜索对话框，按属性值查找对象
+QAction	L&arge Icons		大图标(&A)
+QAction	Show large or small toolbar buttons		显示大图标或小图标的工具栏按钮
+QAction	&What's This?		这是什么？(&W)
+QAction	What's This?		这是什么？
+QAction	Display help for clicked on buttons, menus and windows		显示所点击按钮、菜单和窗口的帮助
+QAction	&Close		关闭(&C)
+QAction	Close		关闭
+QAction	Close the active file		关闭当前文件
+QAction	&Save		保存(&S)
+QAction	Save		保存
+QAction	Save the active file		保存当前文件
+QAction	Save &As...		另存为(&A)...
+QAction	Save As...		另存为...
+QAction	Save the active file with a new name		以新名称保存当前文件
+QAction	&Print...		打印(&P)...
+QAction	Print		打印
+QAction	Print the current file		打印当前文件
+QAction	Print Pre&view...		打印预览(&V)...
+QAction	Print Preview		打印预览
+QAction	Preview the printing of the current file		预览当前文件的打印效果
+QAction	&Undo		撤销(&U)
+QAction	Undo		撤销
+QAction	Undo the last action		撤销上一步操作
+QAction	&Redo		重做(&R)
+QAction	Redo		重做
+QAction	Redo the previously undone action		重做上一步撤销的操作
+QAction	Cu&t		剪切(&T)
+QAction	Cut		剪切
+QAction	Cut the selection and put it on the clipboard		剪切所选内容并放入剪贴板
+QAction	&Copy		复制(&C)
+QAction	Copy		复制
+QAction	Copy the selection and put it on the clipboard		复制所选内容并放入剪贴板
+QAction	&Paste		粘贴(&P)
+QAction	Paste		粘贴
+QAction	Insert clipboard contents		插入剪贴板内容
+QAction	&Delete		删除(&D)
+QAction	Delete		删除
+QAction	Delete the selection		删除所选内容
+QAction	Select &All		全选(&A)
+QAction	Select All		全选
+QAction	Select everything in the active file		选择当前文件中的全部内容
+QAction	U&nselect All		取消全选(&N)
+QAction	Unselect All		取消全选
+QAction	Unselect everything in the active file		取消选择当前文件中的全部内容
+QAction	&Find...		查找(&F)...
+QAction	Find		查找
+QAction	Find the specified text or object		查找指定的文本或对象
+QAction	Find Ne&xt		查找下一个(&X)
+QAction	Find Next		查找下一个
+QAction	Find the next matching text or object		查找下一个匹配的文本或对象
+QAction	Find P&revious		查找上一个(&R)
+QAction	Find Previous		查找上一个
+QAction	Find the previous matching text or object		查找上一个匹配的文本或对象
+QAction	Find && Rep&lace...		查找和替换(&L)...
+QAction	Find and Replace		查找和替换
+QAction	Find and replace the matching text or object		查找并替换匹配的文本或对象
+QAction	O&bject Properties		对象属性(&B)
+QAction	Object Properties		对象属性
+QAction	View and edit the properties of the objects in the selection		查看并编辑所选对象的属性
+QAction	Show &Related Tabs		显示相关标签页(&R)
+QAction	Show related tabs in docked windows for active view		在停靠窗口中显示当前视图的相关标签页
+QAction	Restore &Default Layout		恢复默认布局(&D)
+QAction	Restore Default Layout		恢复默认布局
+QAction	Restore views to their intial layout		将视图恢复为初始布局
+QAction	&In		放大(&I)
+QAction	Zoom In		放大
+QAction	Zoom in such that objects become larger		放大对象以便观察
+QAction	&Out		缩小(&O)
+QAction	Zoom Out		缩小
+QAction	Zoom out such that objects become smaller		缩小对象以便观察
+QAction	To &Full View		适应完整视图(&F)
+QAction	Zoom to Full View		缩放到完整视图
+QAction	Set view such that the entire contents is visible		调整视图以显示全部内容
+QAction	To &Box		框选放大(&B)
+QAction	Zoom to Box		缩放到框选区域
+QAction	Define a box for zooming		拖出一个框以确定放大区域
+QAction	To &Selected		缩放到选中项(&S)
+QAction	Zoom to Selected		缩放到选中项
+QAction	Zoom to view all selected objects		缩放以显示所有选中对象
+QAction	&Status Bar		状态栏(&S)
+QAction	Show or hide the status bar		显示或隐藏状态栏
+QAction	&Window Tabs		窗口标签页(&W)
+QAction	Window Tabs		窗口标签页
+QAction	Show or hide the window tabs		显示或隐藏窗口标签页
+QAction	R&efresh		刷新(&E)
+QAction	Redraw All Windows		重绘所有窗口
+QAction	Redraw all the windows		重绘所有窗口内容
+Gui::Clip::ViewHighlightAction	&Highlight		高亮(&H)
+Gui::Clip::ViewHighlightAction	Highlight		高亮
+Gui::Clip::ViewHighlightAction	Highlight the selected objects with the highlight color		用高亮颜色标记所选对象
+Gui::Clip::HighlightColorMenu	Highlight &With		高亮颜色(&W)
+QAction	&Unhighlight		取消高亮(&U)
+QAction	Unhighlight		取消高亮
+QAction	Remove the selected objects from the set of highlighted objects		将所选对象从高亮集合中移除
+QAction	Unhighlight &All		取消全部高亮(&A)
+QAction	Unhighlight All		取消全部高亮
+QAction	Unhighlight everything in the active file		取消当前文件中的全部高亮
+QAction	New &Window		新建窗口(&W)
+QAction	New Window		新建窗口
+QAction	Open another window for the active file		为当前文件打开另一个窗口
+QAction	Close Window		关闭窗口
+QAction	Close the active window		关闭当前窗口
+QAction	Close &Others		关闭其他窗口(&O)
+QAction	Close Other Windows		关闭其他窗口
+QAction	Close all windows except the active window		关闭除当前窗口外的所有窗口
+QAction	Close &All		关闭全部(&A)
+QAction	Close All Windows		关闭全部窗口
+QAction	Close all windows		关闭所有窗口
+QAction	&Next		下一个(&N)
+QAction	Next Window		下一个窗口
+QAction	Activate the next window		激活下一个窗口
+QAction	&Previous		上一个(&P)
+QAction	Previous Window		上一个窗口
+QAction	Activate the previous window		激活上一个窗口
+QAction	&Maximize		最大化(&M)
+QAction	Maximize Windows		最大化窗口
+QAction	Maximize all windows		最大化所有窗口
+QAction	Minimi&ze All		全部最小化(&Z)
+QAction	Minimize All Windows		最小化所有窗口
+QAction	Minimize all windows		最小化所有窗口
+QAction	Ca&scade		层叠(&S)
+QAction	Cascade Windows		层叠窗口
+QAction	Arrange windows so they overlap		排列窗口使其相互重叠
+QAction	&Tile		平铺(&T)
+QAction	Tile Windows		平铺窗口
+QAction	Arrange the windows as non-overlapping tiles		将窗口排列为互不重叠的平铺块
+QAction	Tile &Horizontally		水平平铺(&H)
+QAction	Tile Windows Horizontally		水平平铺窗口
+QAction	Arrange the windows as horizontal non-overlapping tiles		将窗口排列为水平、互不重叠的平铺块
+QAction	Tile &Vertically		垂直平铺(&V)
+QAction	Tile Windows Vertically		垂直平铺窗口
+QAction	Arrange the windows as vertical non-overlapping tiles		将窗口排列为垂直、互不重叠的平铺块
+QAction	&Float		浮动(&F)
+QAction	Float Window		浮动窗口
+QAction	Float the active window		使当前窗口浮动
+QAction	Doc&k		停靠(&K)
+QAction	Dock Window		停靠窗口
+QAction	Dock the active window		使当前窗口停靠
+QAction	&Clone		克隆(&C)
+QAction	New Copy of Current Workspace		复制当前工作区
+QAction	Open another top level window like this one		打开另一个与此类似的顶层窗口
+QAction	&Export Layout...		导出布局(&E)...
+QAction	Export Layout		导出布局
+QAction	Export the layout of this top level window to a file		将此顶层窗口的布局导出到文件
+QAction	&Import Layout...		导入布局(&I)...
+QAction	Import Layout		导入布局
+QAction	Import the layout of this top level window from a file		从文件导入此顶层窗口的布局
+QAction	Loa&d Default Layout		加载默认布局(&D)
+QAction	Load Default Layout		加载默认布局
+QAction	Reset the layout of this top level window to the default		将此顶层窗口的布局恢复为默认值
+QMenu	&File		文件(&F)
+Gui::Clip::MruFileListMenu	&Recent Files		最近的文件(&R)
+QMenu	&Edit		编辑(&E)
+QMenu	&View		视图(&V)
+Gui::Clip::DockWidgetListMenu	T&abs		标签页(&A)
+Gui::Clip::ToolBarListMenu	&Toolbars		工具栏(&T)
+QMenu	&Window		窗口(&W)
+Gui::Clip::NewMdiSubWindowMenu	&New		新建(&N)
+Gui::Clip::MdiSubWindowListMenu	&Windows		窗口(&W)
+QMenu	W&orkspace		工作区(&O)
+ClipHost::WorkspaceApplyMenu	&Apply		应用(&A)
+ClipHost::LayoutMenu	La&yout		布局(&Y)
+ClipHost::LayoutLoadMenu	&Load Layout		加载布局(&L)
+ClipHost::LayoutLoadMenu	Apply a layout to the active main window		将布局应用到当前主窗口
+ClipHost::LayoutRemoveMenu	Re&move Layout		移除布局(&M)
+ClipHost::LayoutRemoveMenu	Delete a layout		删除布局
+ClipHost::WorkspaceNewMenu	&New		新建(&N)
+QMenu	&Help		帮助(&H)
+QObject	is		为
+QObject	is not		不为
+QObject	contains		包含
+QObject	does not contain		不包含
+QObject	matches regular expression		匹配正则表达式
+QObject	is equal to		等于
+QObject	is not equal to		不等于
+QObject	is less than		小于
+QObject	is less than or equal to		小于或等于
+QObject	is greater than		大于
+QObject	is greater than or equal to		大于或等于
+QObject	is approximately (+-5%)		约等于（±5%）
+QObject	is earlier than		早于
+QObject	is later than		晚于
+QObject	exists		存在
+QObject	does not exist		不存在
+QObject	size is		大小等于
+QObject	size is less than		大小小于
+QObject	size is less than or equal to		大小小于或等于
+QObject	size is greater than		大小大于
+QObject	size is greater than or equal to		大小大于或等于
+QObject	Show object type list		显示对象类型列表
+QObject	Hide object type list		隐藏对象类型列表
+QObject	Add To Selection		添加到选择
+QObject	Clear And Select		清除并选择
+QObject	Not Found in Project		在工程中未找到
+Pn::CMoveToLibraryMenu	New VHDL Library...		新建 VHDL 库...
+Pn::CProjectMgr	Implementation		实现
+Pn::CProjectMgr	Behavioral Simulation		行为级仿真
+Pn::CProjectMgr	Post-Synthesis Simulation		综合后仿真
+Pn::CProjectMgr	Post-Translate Simulation		转换后仿真
+Pn::CProjectMgr	Post-Map Simulation		映射后仿真
+Pn::CProjectMgr	Post-Route Simulation		布线后仿真
+QObject	Default Color		默认颜色
+QObject	Multiple Colors		多种颜色
+QObject	Pale Green		浅绿色
+QObject	Light Blue		浅蓝色
+QObject	Off White		米白色
+QObject	ERROR		错误
+QObject	WARNING		警告
+QObject	Line Width		线宽
+QObject	Line Style		线型
+QObject	Line Color		线条颜色
+QObject	Fill Style		填充样式
+QObject	Fill Color		填充颜色
+QObject	Text Font Size		文字字号
+QObject	Text Alignment		文字对齐
+QObject	Text Color		文字颜色
+QObject	Text Font Name		文字字体
+QObject	Display Format		显示格式
+QObject	Text Value		文本值
+QObject	Attr Name		属性名
+QObject	Multiple Values		多个值
+QObject	Normal		普通
+QObject	Wide		宽
+QObject	Solid		实线
+QObject	Dash		虚线
+QObject	Dot		点线
+QObject	Hollow		空心
+QObject	Automatic		自动
+QObject	Left		左
+QObject	Center		居中
+QObject	Right		右
+QObject	Vertical-Bottom		垂直-底部
+QObject	Vertical-Center		垂直-居中
+QObject	Vertical-Top		垂直-顶部
+QObject	Horizontal-Bottom-Center		水平-底部居中
+QObject	Vertical-Right-Center		垂直-右侧居中
+QObject	Horizontal-Top-Center		水平-顶部居中
+QObject	Vertical-Left-Center		垂直-左侧居中
+QObject	Value Only		仅显示值
+QObject	Name Only		仅显示名称
+QObject	Name = Value		名称 = 值
+QObject	String		字符串
+QObject	String List		字符串列表
+QObject	Regular Expression List		正则表达式列表
+QObject	Integer		整数
+QObject	Integer List		整数列表
+QObject	Float Point		浮点数
+QObject	Float Point List		浮点数列表
+QObject	Bit		位
+QObject	Boolean		布尔值
+QObject	Bit Vector		位向量
+QObject	User		用户
+QObject	Viewable		可查看
+QObject	Value Editable		值可编辑
+QObject	Name Editable		名称可编辑
+QObject	Deletable		可删除
+QObject	Float		浮点数
+QObject	Float List		浮点数列表
+QObject	2 Binary		二进制 (2)
+QObject	8 Octal		八进制 (8)
+QObject	16 Hexadecimal		十六进制 (16)
+QObject	Bring up Property Sheet		打开属性表
+QObject	Perform Push or Pop		执行压入或弹出
+QObject	New Blocks		新块
+QObject	New Signals		新信号
+QObject	New Ports		新端口
+QObject	Background		背景
+QObject	Border		边框
+QObject	Selection		选中项
+QObject	Blocks		块
+QObject	Block Interiors		块内部
+QObject	Hierarchical Blocks		层次块
+QObject	Hierarchical Block Interiors		层次块内部
+QObject	Signals		信号
+QObject	Buses		总线
+QObject	Bus Taps		总线抽头
+QObject	Ports		端口
+CedC::Full::OptionsWidget	Timing Constraints		时序约束
+Gui::Clip::DockWidgetTitleBar	Close this tab		关闭此标签页
+Gui::Clip::DockWidgetTitleBar	Toggle Floating		切换浮动
+Gui::Clip::DockWidgetTitleBar	Float this tab above or dock it within the main main window		使此标签页浮于主窗口之上或停靠到主窗口内
+Gui::Clip::DockWidgetTitleBar	Toggle Maximized		切换最大化
+Gui::Clip::DockWidgetTitleBar	Resize this tab so that it fills the entire window or is normal sized		调整此标签页大小，使其填满整个窗口或恢复常规大小
+Gui::Clip::DockWidgetTitleBar	Toggle Slide Out		切换自动隐藏
+Gui::Clip::DockWidgetTitleBar	Minimize this tab to the edge of the main window or restore its normal docking/floating state		将此标签页最小化到主窗口边缘，或恢复其常规停靠/浮动状态
+OptionPageUI	Form		窗体
+OptionPageUI	Source Constraint File		源约束文件
+OptionPageUI	Show constraints from specified file only		仅显示指定文件中的约束
+OptionPageUI	Show constraints from all files		显示所有文件中的约束
+OptionPageUI	Save New Constraints To File		将新约束保存到文件
+OptionPageUI	Constraint Type		约束类型
+CedC::Full::TreeWidget	Create Timing Constraints for Clock Domains (PERIOD)		为时钟域创建时序约束 (PERIOD)
+CedC::Full::TreeWidget	Create Timing Constraints for Inputs (OFFSET IN)		为输入创建时序约束 (OFFSET IN)
+CedC::Full::TreeWidget	Create Timing Constraints for Outputs (OFFSET OUT)		为输出创建时序约束 (OFFSET OUT)
+CedC::Full::TreeWidget	Create Timing Constraints for Paths/Nets/Instances Exceptions		为路径/网络/实例例外创建时序约束
+CedC::Full::TreeWidget	Create Timing Constraints for Paths Exceptions (TIG or FROM:TO/MAXDELAY)		为路径例外创建时序约束 (TIG、FROM:TO 或 MAXDELAY)
+CedC::Full::TreeWidget	Create Timing Constraints for Nets Exceptions (TIG, MAXDELAY, or MAXSKEW)		为网络例外创建时序约束 (TIG、MAXDELAY 或 MAXSKEW)
+CedC::Full::TreeWidget	Create Timing Constraints for Instances and Pins Exceptions (TIG)		为实例和引脚例外创建时序约束 (TIG)
+CedC::Full::TreeWidget	Create Timing Constraints for Operating Conditions (Temperature or Voltage)		为工作条件（温度或电压）创建时序约束
+CedC::Full::TreeWidget	Create Group Constraints based upon the loads of the listed nets (TNM_NET)		根据所列网络的负载创建分组约束 (TNM_NET)
+CedC::Full::TreeWidget	Create Group Constraints based upon the driver of the listed nets (TIMEGRP)		根据所列网络的驱动端创建分组约束 (TIMEGRP)
+CedC::Full::TreeWidget	Create Group Constraints based upon the instance of the element or hierarchy of the module (TNM)		根据单元实例或模块层次创建分组约束 (TNM)
+CedC::Full::TreeWidget	Create Group Constraints by Clock Edge (TIMEGRP)		按时钟沿创建分组约束 (TIMEGRP)
+CedC::Full::TreeWidget	Create Group Constraints by Through Points (TPTHRU)		按经过点创建分组约束 (TPTHRU)
+CedC::Full::TreeWidget	Create Group Constraints by Combinatorial Pins (TPSYNC)		按组合逻辑引脚创建分组约束 (TPSYNC)
+CedC::Full::TreeWidget	Create Group Constraints by DCM/PLL/MMCM Outputs (TNM)		按 DCM/PLL/MMCM 输出创建分组约束 (TNM)
+CedC::Full::TreeWidget	Create DCM/PLL/MMCM Feedback Constraint		创建 DCM/PLL/MMCM 反馈约束
+CedC::Full::TreeWidget	Create Time Group Based Area Group Constraint (AREA_GROUP)		创建基于时间组的区域组约束 (AREA_GROUP)
+CedC::Full::TreeWidget	Create Asynchronous Registers Constraint (ASYNC_REG)		创建异步寄存器约束 (ASYNC_REG)
+CedC::Full::TreeWidget	Create Registers to be Placed in IOBs Constraint (IOB)		创建将寄存器置于 IOB 的约束 (IOB)
+CedC::Full::TreeWidget	Create Path Tracing Control Constraints (ENABLE/DISABLE)		创建路径跟踪控制约束 (ENABLE/DISABLE)
+QAction	Clear Default Layout		清除默认布局
+QAction	Clear the user defined default layout		清除用户定义的默认布局
+QAction	&Export Layouts...		导出布局(&E)...
+QAction	Export Layouts...		导出布局...
+QAction	Export user defined layouts to files for sharing		导出用户定义的布局文件以便共享
+QAction	&Import Layouts...		导入布局(&I)...
+QAction	Import Layouts...		导入布局...
+QAction	Import layout files into the application		将布局文件导入应用程序
+QAction	S&ave Layout As...		布局另存为(&A)...
+QAction	Save Layout As...		布局另存为...
+QAction	Set a name for the current layout		为当前布局设置名称
+QAction	&Save As Default Layout		另存为默认布局(&S)
+QAction	Save As Default Layout		另存为默认布局
+QAction	Save the current layout as the default layout		将当前布局保存为默认布局
+QAction	&Transcript		会话记录(&T)
+QAction	Toggle Transcript Window		切换会话记录窗口
+QAction	Show or hide the transcript window		显示或隐藏会话记录窗口
+QAction	Arc&hive...		归档(&H)...
+QAction	Archive Project		归档工程
+QAction	Archive the current project		归档当前工程
+QAction	&Manual Compile Order		手动编译顺序(&M)
+QAction	Toggle Manual Compile Order		切换手动编译顺序
+QAction	Toggle manual and automatic compile order		在手动和自动编译顺序之间切换
+QAction	&Import Custom Compile File List...		导入自定义编译文件列表(&I)...
+QAction	Imports files from an existing custom compile file list		从已有的自定义编译文件列表导入文件
+QAction	Disable Hierarch&y Reparsing		禁用层次结构重新解析(&Y)
+QAction	Toggle Disabling Hierarchy Reparsing		切换禁用层次结构重新解析
+QAction	Disables Hierarchy Reparsing		禁用层次结构重新解析
+QAction	Forc&e Hierarchy Reparse		强制重新解析层次结构(&E)
+QAction	Forces the hierarchy to be reparsed		强制重新解析层次结构
+QAction	Refresh the project hierarchy		刷新工程层次结构
+QAction	Cleanup &Project Files...		清理工程文件(&P)...
+QAction	Cleanup Generated Files		清理生成的文件
+QAction	Cleanup files generated from synthesis and/or implementation files		清理综合和/或实现过程生成的文件
+QAction	Design &Goals && Strategies...		设计目标与策略(&G)...
+QAction	Set Design Strategy		设置设计策略
+QAction	Set a design strategy to use for this project		设置此工程使用的设计策略
+QAction	&Launch SmartXplorer...		启动 SmartXplorer(&L)...
+QAction	Launch SmartXplorer		启动 SmartXplorer
+QAction	Run SmartXplorer		运行 SmartXplorer
+QAction	&Show SmartXplorer Results		显示 SmartXplorer 结果(&S)
+QAction	Show SmartXplorer Results		显示 SmartXplorer 结果
+Pn::CNewLibraryDialog	New VHDL &Library...		新建 VHDL 库(&L)...
+Pn::CNewLibraryDialog	Create new HDL libraries		创建新的 HDL 库
+QAction	Cop&y Project...		复制工程(&Y)...
+QAction	Copy Project		复制工程
+QAction	Copy the current project to another location.		将当前工程复制到另一位置。
+QAction	Project &Browser...		工程浏览器(&B)...
+QAction	Project Browser		工程浏览器
+QAction	Browse existing projects		浏览已有工程
+Pn::CGenerateTclScript	Generate &Tcl Script...		生成 Tcl 脚本(&T)...
+Pn::CGenerateTclScript	Generate Tcl Script		生成 Tcl 脚本
+Pn::CConvertTBWToHdlTypeSelect	&Convert TBW to HDL		将 TBW 转换为 HDL(&C)
+Pn::CConvertTBWToHdlTypeSelect	Convert TBW to HDL		将 TBW 转换为 HDL
+QAction	&New Source...		新建源文件(&N)...
+QAction	New Source		新建源文件
+QAction	Add a new source to the project		向工程添加新源文件
+QAction	Open Exa&mple...		打开示例(&M)...
+QAction	Open a design example		打开设计示例
+QAction	&Implement Top Module		实现顶层模块(&I)
+QAction	Implement Top Module		实现顶层模块
+QAction	Perform a complete implementation of the top module		对顶层模块执行完整实现
+QAction	&Add Source...		添加源文件(&A)...
+QAction	Add Source		添加源文件
+QAction	Add an existing source file to the project		将已有源文件添加到工程
+QAction	Add &Copy of Source...		添加源文件副本(&C)...
+QAction	Add Copy of Source		添加源文件副本
+QAction	Add a copy of an existing source file to the project		将已有源文件的副本添加到工程
+QAction	Close Projec&t		关闭工程(&T)
+QAction	Close Project		关闭工程
+QAction	Close the active project		关闭当前工程
+QAction	Ne&w Project...		新建工程(&W)...
+QAction	New Project		新建工程
+QAction	Create a new project		创建新工程
+QAction	Open P&roject...		打开工程(&R)...
+QAction	Open Project		打开工程
+QAction	Open an existing project		打开已有工程
+QAction	&Show		显示(&S)
+QAction	Show/Hide File Names		显示/隐藏文件名
+QAction	Show or hide file names in the sources window		在源文件窗口中显示或隐藏文件名
+QAction	&Full Paths		完整路径(&F)
+QAction	Display Full Source Paths		显示完整源路径
+QAction	Display full file paths of sources		显示源文件的完整路径
+QAction	&Relative Paths		相对路径(&R)
+QAction	Display Relative Source Paths		显示相对源路径
+QAction	Display relative file paths of sources		显示源文件的相对路径
+QAction	File &Name Only		仅文件名(&N)
+QAction	Display File Name Only		仅显示文件名
+QAction	Display only the file names of sources		仅显示源文件的文件名
+QAction	Restore panels to their initial layout		将面板恢复到初始布局
+QAction	Manage &License...		管理许可证(&L)...
+QAction	Display license information in the Xilinx License Configuration Manager		在 Xilinx 许可证配置管理器中显示许可证信息
+QAction	&Obtain a License Key...		获取许可证密钥(&O)...
+QAction	Gathers host information and connects to the Web to get a license		收集主机信息并连接网络以获取许可证
+QAction	&Move to Library...		移至库(&M)...
+QAction	Move File to Library		将文件移至库
+QAction	Move the selected files to a library		将所选文件移至库
+QAction	&Force Process Up-to-Date		强制处理为最新(&F)
+QAction	Force Process Up-to-Date		强制处理为最新
+QAction	Force the status to up-to-date for the highlighted process		将所选处理过程的状态强制设为最新
+QAction	Run With &Current Data		使用当前数据运行(&C)
+QAction	Run process without updating its' input data.		不更新输入数据直接运行处理过程。
+QAction	&Process Properties...		处理属性(&P)...
+QAction	Edit Process Properties		编辑处理属性
+QAction	Edit the properties for the highlighted process		编辑所选处理过程的属性
+QAction	&Stop		停止(&S)
+QAction	Stop Process		停止处理
+QAction	Stop the current process		停止当前处理过程
+QAction	&Run		运行(&R)
+QAction	Run Process		运行处理
+QAction	Run highlighted process		运行所选处理过程
+QAction	R&eRun		重新运行(&E)
+QAction	Force Current Process		强制运行当前处理
+QAction	Force the highlighted process to run		强制重新运行所选处理过程
+QAction	Rerun &All		全部重新运行(&A)
+QAction	Rerun All Processes		重新运行全部处理
+QAction	Rerun all steps to the highlighted process		重新运行直到所选处理过程的所有步骤
+QAction	&View Text Report		查看文本报告(&V)
+QAction	View Text Report		查看文本报告
+QAction	View text report for most recent run		查看最近一次运行的文本报告
+QAction	Design Summary/&Reports		设计汇总/报告(&R)
+QAction	Design Summary/Reports		设计汇总/报告
+QAction	Show project design summary and reports		显示工程的设计汇总和报告
+QAction	&Design Properties...		设计属性(&D)...
+QAction	Edit Design Properties		编辑设计属性
+QAction	Edit design properties		编辑设计属性
+QAction	Smart&Guide...		SmartGuide(&G)...
+QAction	Set SmartGuide use		设置 SmartGuide 的使用方式
+QAction	Xmp/&Elf File Associations...		Xmp/Elf 文件关联(&E)...
+QAction	Edit Xmp/Elf File Associations		编辑 Xmp/Elf 文件关联
+QAction	Edit the Xmp/Elf file associations for the selected Xmp source		为所选 Xmp 源文件编辑 Xmp/Elf 文件关联
+QAction	&Elf/Xmp File Associations...		Elf/Xmp 文件关联(&E)...
+QAction	Edit Elf/Xmp File Associations		编辑 Elf/Xmp 文件关联
+QAction	Edit the Elf/Xmp file associations for the selected Xmp source		为所选源文件编辑 Elf/Xmp 文件关联
+QAction	Source &Properties...		源文件属性(&P)...
+QAction	Edit Source Properties		编辑源文件属性
+QAction	Edit the properties for the highlighted source		编辑所选源文件的属性
+QAction	Set as &Top Module		设为顶层模块(&T)
+QAction	Set Module as Top		将模块设为顶层
+QAction	Set the selected module as the top of the design		将所选模块设为设计顶层
+QAction	&Remove		移除(&R)
+QAction	Remove Source		移除源文件
+QAction	Remove a source from the project		从工程中移除源文件
+QAction	&Open		打开(&O)
+QAction	Open Source		打开源文件
+QAction	Open the selected source		打开所选源文件
+QAction	Con&vert TBW to HDL Test Bench...		将 TBW 转换为 HDL 测试平台(&V)...
+QAction	Convert TBW to HDL Test Bench		将 TBW 转换为 HDL 测试平台
+QAction	Set &View Association to		设置视图关联为(&V)
+QAction	Set View Association of files		设置文件的视图关联
+QAction	Set the file for use in simulation, implementation, both, or neither.		设置文件用于仿真、实现、两者或均不使用。
+QAction	Find in Files		在文件中查找
+QAction	Find Text in Files		在文件中查找文本
+QAction	Find a text pattern in files		在文件中查找文本模式
+QAction	Show Next Result		显示下一个结果
+QAction	Next Find in Files Result		下一个“在文件中查找”结果
+QAction	Show the next find in files result		显示下一个“在文件中查找”结果
+QAction	Show Previous Result		显示上一个结果
+QAction	Previous Find in Files Result		上一个“在文件中查找”结果
+QAction	Show the previous find in files result		显示上一个“在文件中查找”结果
+QAction	Stop		停止
+QAction	Stop Find in Files Job		停止“在文件中查找”任务
+QAction	Stop current find in files job		停止当前的“在文件中查找”任务
+Gui::Clip::FifResultsDockWidget	Find in Files Results		在文件中查找结果
+Gui::Clip::FifHitsView	Clear All		清除全部
+Gui::Clip::FifHitsView	Find in Files		在文件中查找
+Gui::Clip::FifHitsView	Find Text in Files		在文件中查找文本
+Gui::Clip::FifHitsView	Show Next Result		显示下一个结果
+Gui::Clip::FifHitsView	Show Previous Result		显示上一个结果
+Gui::Clip::FifHitsView	Stop		停止
+Gui::Clip::FifHitsView	Stop Job		停止任务
+Gui::Clip::FifHitsView	Goto		转到
+Gui::Clip::FifHitsView	Show Current Result		显示当前结果
+Gui::Clip::FifHitsView	Save As...		另存为...
+Gui::Clip::FifHitsView	Save Results as a Text File		将结果另存为文本文件
+Gui::Clip::ActionHandler	Constraints &Editor...		约束编辑器(&E)...
+Gui::Clip::ActionHandler	Create or edit constraints for this project		创建或编辑此工程的约束
+Gui::Clip::ActionHandler	&Core Generator...		Core Generator(&C)...
+Gui::Clip::ActionHandler	Create or modify Core Generator IP		创建或修改 Core Generator IP
+Gui::Clip::ActionHandler	Post-&Map...		映射后(&M)...
+Gui::Clip::ActionHandler	Run FPGA Editor on mapped design for this project		对工程映射后的设计运行 FPGA Editor
+Gui::Clip::ActionHandler	Post-&Place && Route...		布局布线后(&P)...
+Gui::Clip::ActionHandler	Run FPGA Editor on placed & routed design for this project		对工程布局布线后的设计运行 FPGA Editor
+Gui::Clip::ActionHandler	&XPower Analyzer...		XPower 分析器(&X)...
+Gui::Clip::ActionHandler	Run XPower Analyzer on placed & routed design for this project		对工程布局布线后的设计运行 XPower 分析器
+Gui::Clip::ActionHandler	Analyze Post-Map Static Timing for this project		分析此工程映射后的静态时序
+Gui::Clip::ActionHandler	Analyze Post-Place & Route Static Timing for this project		分析此工程布局布线后的静态时序
+Gui::Clip::ActionHandler	Post-&Fit...		适配后(&F)...
+Gui::Clip::ActionHandler	Analyze Post-Fit Static Timing for this project		分析此工程适配后的静态时序
+Gui::Clip::ActionHandler	&I/O Pin Planning (PlanAhead) - Pre-Synthesis...		I/O 引脚规划 (PlanAhead) - 综合前(&I)...
+Gui::Clip::ActionHandler	Pre-Synthesis IO Planning for this project		此工程的综合前 IO 规划
+Gui::Clip::ActionHandler	I/O &Pin Planning (PlanAhead) - Post-Synthesis...		I/O 引脚规划 (PlanAhead) - 综合后(&P)...
+Gui::Clip::ActionHandler	Post-Synthesis IO Planning for this project		此工程的综合后 IO 规划
+Gui::Clip::ActionHandler	&Floorplan Area/IO/Logic (PlanAhead)...		布局规划 区域/IO/逻辑 (PlanAhead)(&F)...
+Gui::Clip::ActionHandler	Floorplan Area/IO/Logic for this project		此工程的区域/IO/逻辑布局规划
+Gui::Clip::ActionHandler	&Analyze Timing / Floorplan Design (PlanAhead)...		分析时序/布局规划 (PlanAhead)(&A)...
+Gui::Clip::ActionHandler	Floorplan Design/Analyze Timing for this project		此工程的布局规划/时序分析
+Gui::Clip::ActionHandler	i&MPACT...		iMPACT(&M)...
+Gui::Clip::ActionHandler	Configure Target Device		配置目标器件
+Gui::Clip::ActionHandler	&RTL...		RTL 原理图(&R)...
+Gui::Clip::ActionHandler	View RTL Schematic		查看 RTL 原理图
+Gui::Clip::ActionHandler	&Technology...		工艺原理图(&T)...
+Gui::Clip::ActionHandler	View Technology Schematic		查看工艺原理图
+QAction	&Line(s)		行(&L)
+QAction	Comment Line(s)		注释行
+QAction	Comment the line(s) containing the selection		注释包含所选内容的行
+QAction	&Selection		所选内容(&S)
+QAction	Comment Selection		注释所选内容
+QAction	Comment the selection		注释所选内容
+QAction	Uncomment Line(s)		取消注释行
+QAction	Uncomment the line(s) containing the selection		取消注释包含所选内容的行
+QAction	Uncomment Selection		取消注释所选内容
+QAction	Uncomment the selection		取消注释所选内容
+QAction	Insert tab		插入制表符
+QAction	BackTab		反向制表符
+QAction	Delete tab		删除制表符
+QAction	&Decrease		减少缩进(&D)
+QAction	Decrease Indent		减少缩进
+QAction	Decrease the indent of the selected lines		减少所选行的缩进
+QAction	&Increase		增加缩进(&I)
+QAction	Increase Indent		增加缩进
+QAction	Increase the indent of the selected lines		增加所选行的缩进
+QAction	&Uppercase		转为大写(&U)
+QAction	Uppercase		转为大写
+QAction	Convert selection to upper case		将所选内容转换为大写
+QAction	&Lowercase		转为小写(&L)
+QAction	Lowercase		转为小写
+QAction	Convert selection to lower case		将所选内容转换为小写
+QAction	Selected Spaces to &Tabs		所选空格转为制表符(&T)
+QAction	Spaces To Tabs		空格转制表符
+QAction	Convert spaces to tabs		将空格转换为制表符
+QAction	Selected Ta&bs to Spaces		所选制表符转为空格(&B)
+QAction	Tabs To Spaces		制表符转空格
+QAction	Convert tabs to spaces		将制表符转换为空格
+QAction	&End of Lines		行结束符(&E)
+QAction	End Of Lines		行结束符
+QAction	Convert end of lines character		转换行结束符字符
+QAction	I&nsert File...		插入文件(&N)...
+QAction	Insert File		插入文件
+QAction	Insert a file at the current cursor position		在光标位置插入文件
+QAction	&Next Word		下一个词(&N)
+QAction	Goto Next Word		转到下一个词
+QAction	Goto next word		转到下一个词
+QAction	&Previous Word		上一个词(&P)
+QAction	Goto Previous Word		转到上一个词
+QAction	Goto previous word		转到上一个词
+QAction	&Beginning of File		文件开头(&B)
+QAction	Goto Beginning Of File		转到文件开头
+QAction	Goto beginning of file		转到文件开头
+QAction	&End of File		文件末尾(&E)
+QAction	Goto End Of File		转到文件末尾
+QAction	Goto end of file		转到文件末尾
+QAction	&Line...		行(&L)...
+QAction	Goto Line		转到行
+QAction	Move the cursor to the specified line		将光标移到指定行
+QAction	&Schematic		原理图(&S)
+QAction	Crossprobe To Schematic		交叉探测到原理图
+QAction	Crossprobe to Schematic		交叉探测到原理图
+QAction	To Beginning of L&ine		转到行首(&I)
+QAction	To End of &Line		转到行尾(&L)
+QAction	To &Beginning of File		转到文件开头(&B)
+QAction	To &End of File		转到文件末尾(&E)
+QAction	To Ne&xt Word		转到下一个词(&X)
+QAction	To &Previous Word		转到上一个词(&P)
+QAction	&Reset Zoom		重置缩放(&R)
+QAction	Reset Zoom		重置缩放
+QAction	Reset zoom level		重置缩放级别
+QAction	&Word Wrap		自动换行(&W)
+QAction	Word Wrap		自动换行
+QAction	&Split Window		拆分窗口(&S)
+QAction	Split Window		拆分窗口
+QAction	&Toggle Bookmark		切换书签(&T)
+QAction	Toggle Bookmark		切换书签
+QAction	Toggle bookmark at the current line		在当前行切换书签
+QAction	&Next Bookmark		下一个书签(&N)
+QAction	Next Bookmark		下一个书签
+QAction	Move the cursor to the next bookmark		将光标移到下一个书签
+QAction	&Previous Bookmark		上一个书签(&P)
+QAction	Previous Bookmark		上一个书签
+QAction	Move the cursor to the previous bookmark		将光标移到上一个书签
+QAction	&Delete All Bookmarks		删除所有书签(&D)
+QAction	Delete All Bookmarks		删除所有书签
+QAction	Delete all bookmarks		删除所有书签
+QAction	&Toggle Breakpoint		切换断点(&T)
+QAction	Toggle Breakpoint		切换断点
+QAction	Toggle breakpoint at the current line		在当前行切换断点
+QAction	&Delete All Breakpoints		删除所有断点(&D)
+QAction	Delete All Breakpoints		删除所有断点
+QAction	Delete all breakpoints		删除所有断点
+QAction	Show Whites&paces		显示空白字符(&P)
+QAction	Show Whitespaces		显示空白字符
+QAction	Show whitespaces as special character		以特殊字符显示空白字符
+QAction	Show Line En&dings		显示行结束符(&D)
+QAction	Show Line Endings		显示行结束符
+QAction	Show line endings as special character		以特殊字符显示行结束符
+QAction	Show &Indentation Guide		显示缩进参考线(&I)
+QAction	Show Indentation Guide		显示缩进参考线
+QAction	Show indentation guide		显示缩进参考线
+QAction	Long Line &Marker		长行标记(&M)
+QAction	Show Long Line Edge		显示长行边界
+QAction	Show long line edge		显示长行边界线
+QAction	&Line Numbers		行号(&L)
+QAction	Show Line Numbers		显示行号
+QAction	Show line numbers in the edit window		在编辑窗口中显示行号
+QAction	&Outline		大纲(&O)
+QAction	Show Outline		显示大纲
+QAction	Show outline in the edit window		在编辑窗口中显示大纲
+QAction	Go B&ack		后退(&A)
+QAction	Go Back		后退
+QAction	Return to previous document		返回上一个文档
+QAction	Go &Forward		前进(&F)
+QAction	Go Forward		前进
+QAction	Move forward to next document		前进到下一个文档
+QAction	&Use Black Color Scheme		使用黑色配色方案(&U)
+QAction	Use Black Color Scheme		使用黑色配色方案
+QAction	Use black background color scheme 		使用黑色背景配色方案
+QAction	C&omment		注释(&O)
+QAction	Unco&mment		取消注释(&M)
+QAction	&Indent		缩进(&I)
+QAction	Con&vert		转换(&V)
+QAction	&Go To		转到(&G)
+QAction	&Select		选择(&S)
+QAction	&Bookmark		书签(&B)
+QAction	Break&point		断点(&P)
+QAction	&Zoom		缩放(&Z)
+Pn::CLangTemplPlugin	Language Templates		语言模板
+Pn::CLangTemplPlugin	Invoke the Language Templates		打开语言模板
+Gc_RvReportViewerPlugin	&Message Filters...		消息过滤器(&M)...
+Gc_RvReportViewerPlugin	Launch the Message Filters tool		打开消息过滤器工具
+Gc_RvReportViewerPlugin	Go Back		后退
+Gc_RvReportViewerPlugin	Go Forward		前进
+QAction	&Add		添加(&A)
+QAction	&Tools		工具(&T)
+QAction	&Select and Clear		选择并清除(&S)
+QAction	S&ymbol		符号(&Y)
+QAction	Re&name		重命名(&N)
+QAction	P&aste Special...		选择性粘贴(&A)...
+QAction	Paste Special		选择性粘贴
+QAction	Edit S&ymbol		编辑符号(&Y)
+QAction	Edit Symbol		编辑符号
+QAction	Edit the selected symbol		编辑所选符号
+QAction	Update Obsolete Sy&mbol...		更新过时符号(&M)...
+QAction	Update Obsolete Symbol		更新过时符号
+QAction	Update instances of obsolete symbols in this schematic		更新此原理图中过时符号的实例
+QAction	C&hange Sheet Size...		更改图纸尺寸(&H)...
+QAction	Change Sheet Size		更改图纸尺寸
+QAction	Change sheet sizes		更改图纸尺寸
+QAction	M&irror		镜像(&I)
+QAction	Mirror		镜像
+QAction	Reflect the selected objects about their x=0 axis		沿 x=0 轴镜像所选对象
+QAction	Rename Selected &Bus...		重命名所选总线(&B)...
+QAction	Rename Selected Bus		重命名所选总线
+QAction	Rename the selected bus and its subbus		重命名所选总线及其子总线
+QAction	R&otate		旋转(&O)
+QAction	Rotate		旋转
+QAction	Rotate the selected objects by 90 degrees clockwise		将所选对象顺时针旋转 90 度
+QAction	Ali&gn Instances		对齐实例(&G)
+QAction	Align I/O Mar&ker Origins		对齐 I/O 标记原点(&K)
+QAction	Align Te&xt		对齐文本(&X)
+QAction	Push &into Symbol		压入符号内部(&I)
+QAction	Push		压入
+QAction	Navigate to the design object presented by the selected symbol		导航到所选符号表示的设计对象
+QAction	Pop to &Calling Schematic		弹出到调用原理图(&C)
+QAction	Pop		弹出
+QAction	Return to the calling schematic		返回调用该原理图的上一级
+QAction	Ne&xt View		下一个视图(&X)
+QAction	Next View		下一个视图
+QAction	Display schematic with next settings		使用下一组设置显示原理图
+QAction	Pre&vious View		上一个视图(&V)
+QAction	Previous View		上一个视图
+QAction	Display schematic with previous settings		使用上一组设置显示原理图
+QAction	Show &Related Panels		显示相关面板(&R)
+QAction	Show Related Panels		显示相关面板
+QAction	Show related panels in docked windows for active view		在停靠窗口中显示当前视图的相关面板
+QAction	&Select Object(s)		选择对象(&S)
+QAction	Select		选择
+QAction	Select one or more objects using the mouse		用鼠标选择一个或多个对象
+QAction	&Zoom Select		缩放到选中对象(&Z)
+QAction	Zoom Select		缩放到选中对象
+QAction	Get various zoom modes with direction of mouse drag		根据鼠标拖动方向使用各种缩放模式
+QAction	Wir&e		导线(&E)
+QAction	Add Wire		添加导线
+QAction	Change the editor to add wire mode		将编辑器切换到添加导线模式
+QAction	&Bus Tap		总线抽头(&B)
+QAction	Add Bus Tap		添加总线抽头
+QAction	Change the editor to add bus tap mode		将编辑器切换到添加总线抽头模式
+QAction	&Net Name		网络名(&N)
+QAction	Add Net Name		添加网络名
+QAction	Change the editor to add net name mode		将编辑器切换到添加网络名模式
+QAction	I/&O Marker		I/O 标记(&O)
+QAction	Add I/O Marker		添加 I/O 标记
+QAction	Change the editor to add I/O marker mode		将编辑器切换到添加 I/O 标记模式
+QAction	&Symbol		符号(&S)
+QAction	Add Symbol		添加符号
+QAction	Change the editor to add symbol mode		将编辑器切换到添加符号模式
+QAction	&Instance Name		实例名(&I)
+QAction	Add Instance Name		添加实例名
+QAction	Change the editor to add instance name mode		将编辑器切换到添加实例名模式
+QAction	&Rectangle		矩形(&R)
+QAction	Add Rectangle		添加矩形
+QAction	Change the editor to add rectangle mode		将编辑器切换到添加矩形模式
+QAction	&Line		直线(&L)
+QAction	Add Line		添加直线
+QAction	Change the editor to add line mode		将编辑器切换到添加直线模式
+QAction	&Circle		圆形(&C)
+QAction	Add Circle		添加圆形
+QAction	Change the editor to add circle mode		将编辑器切换到添加圆形模式
+QAction	&Arc		圆弧(&A)
+QAction	Add Arc		添加圆弧
+QAction	Change the editor to add arc mode		将编辑器切换到添加圆弧模式
+QAction	&Text		文本(&T)
+QAction	Add Text		添加文本
+QAction	Change the editor to add text mode		将编辑器切换到添加文本模式
+QAction	Print Current Sheet		打印当前图纸
+QAction	Print current sheet		打印当前图纸
+QAction	Rename Selected &Net...		重命名所选网络(&N)...
+QAction	Rename Selected Net		重命名所选网络
+QAction	Rename the selected branch or net		重命名所选分支或网络
+QAction	Rename Selected &Instance...		重命名所选实例(&I)...
+QAction	Rename Selected Instance		重命名所选实例
+QAction	Rename the selected instances		重命名所选实例
+QAction	Clear Hi&ghlight		清除高亮(&G)
+QAction	Clear Highlight		清除高亮
+QAction	Unhighlight all objects		取消所有对象的高亮
+QAction	&Rename Port		重命名端口(&R)
+QAction	Rename Port		重命名端口
+QAction	Rename the selected port		重命名所选端口
+QAction	Change Attribute &Value		更改属性值(&V)
+QAction	Change Attribute Value		更改属性值
+QAction	Change the value of the selected attribute		更改所选属性的值
+QAction	&Hide This Attribute		隐藏此属性(&H)
+QAction	Hide Attribute		隐藏属性
+QAction	Hide the selected attribute		隐藏所选属性
+QAction	Delete &This Attribute		删除此属性(&T)
+QAction	Delete Attribute		删除属性
+QAction	Delete the selected attribute		删除所选属性
+QAction	&Left		左对齐(&L)
+QAction	Align Instances Left		实例左对齐
+QAction	Align selected instances to the left		将所选实例左对齐
+QAction	&Right		右对齐(&R)
+QAction	Align Instances Right		实例右对齐
+QAction	Align selected instances to the right		将所选实例右对齐
+QAction	&Top		顶对齐(&T)
+QAction	Align Instances Top		实例顶对齐
+QAction	Align selected instances to the top		将所选实例顶部对齐
+QAction	&Bottom		底对齐(&B)
+QAction	Align Instances Bottom		实例底对齐
+QAction	Align selected instances to the bottom		将所选实例底部对齐
+QAction	Align I/O Marker Origins Left		I/O 标记原点左对齐
+QAction	Align selected I/O marker origins to the left		将所选 I/O 标记原点左对齐
+QAction	Align I/O Marker Origins Right		I/O 标记原点右对齐
+QAction	Align selected I/O marker origins to the right		将所选 I/O 标记原点右对齐
+QAction	Align I/O Marker Origins Top		I/O 标记原点顶对齐
+QAction	Align selected I/O marker origins to the top		将所选 I/O 标记原点顶部对齐
+QAction	Align I/O Marker Origins Bottom		I/O 标记原点底对齐
+QAction	Align selected I/O marker origins to the bottom		将所选 I/O 标记原点底部对齐
+QAction	Align Text Left		文本左对齐
+QAction	Align selected text to the left		将所选文本左对齐
+QAction	Align Text Right		文本右对齐
+QAction	Align selected text to the right		将所选文本右对齐
+QAction	Align Text Top		文本顶对齐
+QAction	Align selected text to the top		将所选文本顶部对齐
+QAction	Align Text Bottom		文本底对齐
+QAction	Align selected text to the bottom		将所选文本底部对齐
+QAction	Symbol In&fo		符号信息(&F)
+QAction	Symbol Info		符号信息
+QAction	Load library help for selected Symbol		加载所选符号的库帮助
+QAction	Chec&k Schematic		检查原理图(&K)
+QAction	Check Schematic		检查原理图
+QAction	Check the active schematic		检查当前原理图
+QAction	&Hierarchical Check		层次化检查(&H)
+QAction	Hierarchical Check		层次化检查
+QAction	Check the active schematic and all schematics it dependents on		检查当前原理图及其依赖的所有原理图
+QAction	Symbol &Wizard		符号向导(&W)
+QAction	Symbol Wizard		符号向导
+QAction	Use the symbol wizard to create a symbol		使用符号向导创建符号
+QAction	Symbol &Library Manager		符号库管理器(&L)
+QAction	Symbol Library Manager		符号库管理器
+QAction	Use the symbol library manager to organize symbols		使用符号库管理器组织符号
+QAction	&Generate HDL Template from Symbol		从符号生成 HDL 模板(&G)
+QAction	Generate HDL Template from Symbol		从符号生成 HDL 模板
+QAction	Use HDL wizard to generate HDL template files from selected symbol		使用 HDL 向导从所选符号生成 HDL 模板文件
+QAction	Create I/&O Markers...		创建 I/O 标记(&O)...
+QAction	Create I/O Markers		创建 I/O 标记
+QAction	Create some I/O Markers and nets for an empty schematic		为空原理图创建 I/O 标记和网络
+QAction	&Query		查询(&Q)
+QAction	Query		查询
+QAction	Change the editor to query mode		将编辑器切换到查询模式
+QAction	Internal Command		内部命令
+QAction	Select and Clear		选择并清除
+QAction	Add		添加
+QAction	Remove		移除
+QAction	Zoom		缩放
+QAction	Show Explorer Wizard		显示资源管理器向导
+QAction	Show the wizard view associated with the current schematic view		显示与当前原理图视图关联的向导视图
+QAction	&Regenerate Schematic		重新生成原理图(&R)
+QAction	Regenerate Schematic		重新生成原理图
+QAction	Regenerate the schematic for the selected instance in the Design Hierarchy window using different parameters		使用不同参数为设计层次窗口中的所选实例重新生成原理图
+QAction	New Schematic With Selected Objects		用所选对象新建原理图
+QAction	Show the selected objects with signals that connect them on a new schematic page		在新原理图页中显示所选对象及其连接信号
+QAction	Open All HDL &Source Files		打开所有 HDL 源文件(&S)
+QAction	Open All HDL Source Files		打开所有 HDL 源文件
+QAction	Open all HDL source files related to this NGR file		打开与此 NGR 文件相关的所有 HDL 源文件
+QAction	Open Source of Selected &Instance		打开所选实例的源文件(&I)
+QAction	Open Source of Selected Instance		打开所选实例的源文件
+QAction	View the HDL source file that defines the currently selected instance		查看定义当前所选实例的 HDL 源文件
+QAction	Show &LUT Content...		显示 LUT 内容(&L)...
+QAction	Show LUT Content		显示 LUT 内容
+QAction	Show the contents of the selected LUT instance		显示所选 LUT 实例的内容
+QAction	P&op to the Calling Schematic		弹出到调用原理图(&O)
+QAction	Display the schematic that calls the currently displayed schematic		显示调用当前原理图的上一级原理图
+QAction	&Next Schematic		下一个原理图(&N)
+QAction	Next Schematic		下一个原理图
+QAction	Move forward to next schematic in history list		在历史列表中前进到下一个原理图
+QAction	&Previous Schematic		上一个原理图(&P)
+QAction	Previous Schematic		上一个原理图
+QAction	Return to previous schematic in history list		返回历史列表中的上一个原理图
+QAction	Schematic History &List...		原理图历史列表(&L)...
+QAction	Schematic History List		原理图历史列表
+QAction	View the history list of schematics		查看原理图历史列表
+QAction	Colorize &New Objects		为新对象着色(&N)
+QAction	Colorize New Objects		为新对象着色
+QAction	Show new objects in the schematic using the new object color		使用新对象颜色显示原理图中的新对象
+QAction	Start/End Markers		起始/结束标记
+QAction	Toggle display of start/end markers		切换起始/结束标记的显示
+QAction	Toggle Bit/Bus Mode		切换位/总线模式
+QAction	Toggle bit or bus mode		切换位模式或总线模式
+QAction	Show Related Tabs		显示相关标签页
+QAction	Select Block P&in Annotation...		选择块引脚标注(&I)...
+QAction	Select Block Pin Annotation		选择块引脚标注
+QAction	Select the property to display at each block pin in the schematic		选择原理图中各块引脚处显示的属性
+QAction	Select Area		选择区域
+QAction	Area select one or more objects using the mouse		用鼠标框选一个或多个对象
+QAction	Scroll Tool		滚动工具
+QAction	Get various zoom modes with direction of mouse drag; hold Ctrl key down for area select mode		根据鼠标拖动方向使用各种缩放模式；按住 Ctrl 键可进入框选模式
+QAction	Preserve Approximate Placement		保留近似布局
+QAction	Preserve the approximate placement of existing blocks when new objects are added to the schematic		向原理图添加新对象时，保留现有块的近似布局
+QAction	Show Next Block Input		显示下一个块输入
+QAction	Show the block that is connected to the next input pin of the selected blocks		显示与所选块下一个输入引脚相连的块
+QAction	Show Next Block Output		显示下一个块输出
+QAction	Show the block that is connected to the next output pin of the selected blocks		显示与所选块下一个输出引脚相连的块
+QAction	Show Next Block Input or Output		显示下一个块输入或输出
+QAction	Show the block that is connected to the next pin of the selected blocks		显示与所选块下一个引脚相连的块
+QAction	Show Next Drive (Output) Pin		显示下一个驱动（输出）引脚
+QAction	Show the next block that drives the selected signals		显示驱动所选信号的下一个块
+QAction	Show Next Load (Input) Pin		显示下一个负载（输入）引脚
+QAction	Show the next block that load the selected signals		显示加载所选信号的下一个块
+QAction	Show Next Signal Block		显示下一个信号块
+QAction	Show the next block that is connected to the selected signals		显示与所选信号相连的下一个块
+QAction	Show All Block Inputs		显示全部块输入
+QAction	Show the blocks that are connected to the input pins of the selected blocks		显示与所选块输入引脚相连的块
+QAction	Show All Block Outputs		显示全部块输出
+QAction	Show the blocks that are connected to the output pins of the selected blocks		显示与所选块输出引脚相连的块
+QAction	Show All Block Inputs/Outputs		显示全部块输入/输出
+QAction	Show all the blocks that are connected to the pins of the selected blocks		显示与所选块引脚相连的所有块
+QAction	Show All Signal Blocks		显示全部信号块
+QAction	Show All Signal Block		显示全部信号块
+QAction	Show the blocks that are connected to the selected signals		显示与所选信号相连的块
+QAction	Add &Input Cone...		添加输入锥(&I)...
+QAction	Add Input Cone		添加输入锥
+QAction	Add the signals and blocks that drive the selected objects		添加驱动所选对象的信号和块
+QAction	Add &Output Cone...		添加输出锥(&O)...
+QAction	Add Output Cone		添加输出锥
+QAction	Add the signals and blocks that are driven by the selected objects		添加由所选对象驱动的信号和块
+QAction	Add &Connected Blocks...		添加相连块(&C)...
+QAction	Add Connected Blocks		添加相连块
+QAction	Add the signals and blocks that are connected to the selected objects		添加与所选对象相连的信号和块
+QAction	&Show Block Contents		显示块内容(&S)
+QAction	Show Block Contents		显示块内容
+QAction	Show the contents of the selected hierarchical blocks		显示所选层次块的内容
+QAction	&Hide Block Contents		隐藏块内容(&H)
+QAction	Hide Block Contents		隐藏块内容
+QAction	Hide the contents of the selected hierarchical blocks		隐藏所选层次块的内容
+QAction	Remove &Selected Objects		移除所选对象(&S)
+QAction	Remove Selected Objects		移除所选对象
+QAction	Remove the selected objects from the schematic		从原理图中移除所选对象
+QAction	Show &XDML		显示 XDML(&X)
+QAction	Show XDML		显示 XDML
+QAction	Show the XDML file associated with the current XDM file		显示与当前 XDM 文件关联的 XDML 文件
+QAction	Crossprobe to XDML File		交叉探测到 XDML 文件
+QAction	Find the selected object in the associated XDML file		在关联的 XDML 文件中查找所选对象
+QAction	Sho&w Schematic		显示原理图(&W)
+QAction	Show Schematic		显示原理图
+QAction	Show the schematic of the instance that is selected in the Design Hierarchy window		显示设计层次窗口中选中实例的原理图
+QAction	P&ush Into Selected Instance		压入所选实例(&U)
+QAction	Push into the schematic of the currently selected instance		压入当前所选实例的原理图
+QAction	Show Sheets of Selected &Nets...		显示所选网络的图纸(&N)...
+QAction	Show Sheets of Selected Nets		显示所选网络的图纸
+QAction	Show the sheets on which the selected nets appear		显示所选网络出现的图纸
+QAction	&Add Name		添加名称(&A)
+QAction	Add Name		添加名称
+QAction	Add instance or signal name		添加实例名或信号名
+QAction	&Delete Name		删除名称(&D)
+QAction	Delete Name		删除名称
+QAction	Delete instance or signal name		删除实例名或信号名
+QAction	Create Schematic Pro&gress...		创建原理图进度(&G)...
+QAction	Show or Hide Progress Dialog		显示或隐藏进度对话框
+QAction	Show or hide the schematic generation progress dialog		显示或隐藏原理图生成进度对话框
+QAction	Collapse to &Default		折叠到默认项(&D)
+QAction	Collapse to default		折叠到默认项
+QAction	Collapse the items in this list to the default item		将此列表中的项折叠到默认项
+QAction	Collapse to &Parent		折叠到父项(&P)
+QAction	Collapse to parent		折叠到父项
+QAction	Collapse the items in this list to the parent item		将此列表中的项折叠到父项
+QAction	Show Signal Names		显示信号名
+QAction	Shows the names of the signals on the schematic		显示原理图上的信号名
+QAction	Show Pin Names		显示引脚名
+QAction	Shows the names of the pins on the schematic		显示原理图上的引脚名
+QAction	Find in XDML file		在 XDML 文件中查找
+QAction	Finds the selected object in the XDML file		在 XDML 文件中查找所选对象
+QAction	Attribute &Window		属性窗口(&W)
+QAction	Add Attribute Window		添加属性窗口
+QAction	Change the editor to add attribute window mode		将编辑器切换到添加属性窗口模式
+QAction	&Bubble		气泡(&B)
+QAction	Add Bubble		添加气泡
+QAction	Change the editor to add bubble mode		将编辑器切换到添加气泡模式
+QAction	&Pin		引脚(&P)
+QAction	Add Pin		添加引脚
+QAction	Change the editor to add pin mode		将编辑器切换到添加引脚模式
+QAction	Delete This Attribute		删除此属性
+QAction	Chec&k Symbol		检查符号(&K)
+QAction	Check Symbol		检查符号
+QAction	Check the active symbol		检查当前符号
+QAction	Use HDL wizard to generate HDL template files from symbol		使用 HDL 向导从符号生成 HDL 模板文件
+QAction	Use the library manager to organize symbols		使用库管理器组织符号
+CedC::Full::OpenDesignAction	Open Design		打开设计
+CedC::Full::PreMapAuditAction	Create Timing Constraint Audit File		创建时序约束审核文件
+CedC::Full::CopyUcfAction	Copy existing UCF to a new UCF file		将现有 UCF 复制为新的 UCF 文件
+TtC::Full::RunAnalysisAction	Run static timing analysis		运行静态时序分析
+TtC::Full::ClockTopologyAction	Generate clock topology report		生成时钟拓扑报告
+TtC::Full::ClockRegionAction	Generate clock region report		生成时钟区域报告
+TtC::Full::NetDelayAction	Generate net delay report		生成网络延迟报告
+TtC::Full::QueryAction	Query nets or timegroups		查询网络或时间组
+TtC::Full::ResetAllFiltersAction	Reset All Path Filters		重置所有路径过滤器
+TtC::Full::ResetAllFiltersAction	Reset all path filters (Path Endpoints, Filter By Net, and Path Tracing) to their default settings		将所有路径过滤器（路径端点、按网络过滤和路径跟踪）重置为默认设置
+QAction	Check for &Updates...		检查更新(&U)...
+QAction	Find out the latest updates		查找最新更新
+QAction	Ti&p of the Day...		每日提示(&P)...
+QAction	Tip of the Day		每日提示
+QAction	Display the Tip of the Day dialog		显示“每日提示”对话框
+QObject	Close the find bar		关闭查找栏
+QObject	Press the "Esc" key to close the find bar		按 "Esc" 键关闭查找栏
+Gui::Clip::FindBar	Display mode		显示模式
+Gui::Clip::FindBar	Press "Ctrl+F" or "Ctrl+H" to switch to mode		按 "Ctrl+F" 或 "Ctrl+H" 切换模式
+Gui::Clip::FindBar	Replace with:		替换为：
+QObject	Find		查找
+QObject	Display in Find mode		切换到查找模式
+QObject	Press "Ctrl+F" to switch to Find mode		按 "Ctrl+F" 切换到查找模式
+QObject	Find && Replace		查找和替换
+QObject	Display in Find && Replace mode		切换到查找和替换模式
+QObject	Press "Ctrl+H" to switch to Find & Replace mode		按 "Ctrl+H" 切换到查找和替换模式
+Gui::Clip::FindBar	The text to be found		要查找的文本
+QObject	Press the "Enter" key to find again		按 "Enter" 键再次查找
+Gui::Clip::FindBar	Type:		类型：
+Gui::Clip::FindBar	Find the next phrase		查找下一个匹配项
+Gui::Clip::FindBar	Press "F3" to find the next phrase		按 "F3" 查找下一个匹配项
+Gui::Clip::FindBar	Next		下一个
+Gui::Clip::FindBar	Find the previous phrase		查找上一个匹配项
+Gui::Clip::FindBar	Press "Shift+F3" to find the previous phrase		按 "Shift+F3" 查找上一个匹配项
+Gui::Clip::FindBar	Previous		上一个
+Gui::Clip::FindBar	Options		选项
+Gui::Clip::FindBar	Mark all found phrases		标记所有匹配项
+Gui::Clip::FindBar	Mark All		全部标记
+Gui::Clip::FindBar	Select all found phrases		选择所有匹配项
+Gui::Clip::FindBar	Select All		全选
+Gui::Clip::FindBar	Advanced search		高级搜索
+Gui::Clip::FindBar	Advanced Search		高级搜索
+Gui::Clip::FindBar	The replaced text		用于替换的文本
+QObject	Press the "Enter" key to replace again		按 "Enter" 键再次替换
+Gui::Clip::FindBar	Replace the next phrase		替换下一个匹配项
+Gui::Clip::FindBar	Replace Next		替换下一个
+Gui::Clip::FindBar	Replace the previous phrase		替换上一个匹配项
+Gui::Clip::FindBar	Replace Previous		替换上一个
+Gui::Clip::FindBar	Replace all found phrases		替换所有匹配项
+Gui::Clip::FindBar	Replace All		全部替换
+Gui::Clip::FindBar	Phrase not found		未找到匹配项
+Gui::Clip::FindBar	Reached bottom, continued from top		已到达底部，已从顶部继续
+Gui::Clip::FindBar	Reached top, continued from bottom		已到达顶部，已从底部继续
+Gui::Clip::FindBar	Reached start of search		已到达搜索起点
+Gui::Clip::FindBar	Replaced %1 occurrence(s)		已替换 %1 处
+Gui::Clip::FindBar	Find		查找
+Pn::CGettingStarted	Start		开始
+Pn::CGettingStartedImp	&New Project...		新建工程(&N)...
+Pn::CGettingStartedImp	&Open Project...		打开工程(&O)...
+Pn::CGettingStartedImp	Open E&xample...		打开示例(&X)...
+Pn::CGettingStartedImp	Project &Browser...		工程浏览器(&B)...
+Pn::CGettingStartedImp	Project commands		工程操作
+QObject	Double click on a project in the list below to open		双击下方列表中的工程即可打开
+Pn::CGettingStartedImp	Recent projects		最近的工程
+QObject	<a href="HELP_TUTORIALS">Tutorials on the Web</a><br>		<a href="HELP_TUTORIALS">网上教程</a><br>
+QObject	<a href="HELP_DESIGN_RESOURCES">Design Resources</a><br>		<a href="HELP_DESIGN_RESOURCES">设计资源</a><br>
+QObject	<a href="HELP_APP_NOTES">Application Notes</a>		<a href="HELP_APP_NOTES">应用笔记</a>
+Pn::CGettingStartedImp	Additional resources		其他资源
+Pn::CProjectMgrPlugin	Design		设计
+Pn::CProjectMgrPlugin	Files		文件
+Pn::CProjectMgrPlugin	Libraries		库
+Pn::CRecentProjectMruMenu	R&ecent Projects		最近的工程(&E)
+Pn::CFilePathDisplayMenu	File/Pat&h Display		文件/路径显示(&H)
+Pn::CProjectMgrPlugin	P&roject		工程(&R)
+Pn::CProjectMgrPlugin	&Source		源文件(&S)
+Pn::CProjectMgrPlugin	&Process		处理过程(&P)
+Pn::CProjectMgrPlugin	&Tools		工具(&T)
+QObject	&PlanAhead		PlanAhead(&P)
+QObject	Schematic &Viewer		原理图查看器(&V)
+QObject	&Timing Analyzer		时序分析器(&T)
+QObject	&FPGA Editor		FPGA 编辑器(&F)
+QObject	&SmartXplorer		SmartXplorer(&S)
+Pn::CProjectMgrPlugin	Project Manager		工程管理器
+Gui::Clip::FifHitsModel	No Search Results		没有搜索结果
+Gui::Clip::ApplicationBase	This application has performed an illegal operation\nand must be shut down.		此应用程序执行了非法操作，\n必须关闭。
+Pn::CProjectMgr	Loading libraries...		正在加载库...
+Pn::CProjectMgr	Checking for license...		正在检查许可证...
+CTipOfTheDayDialogUI	Tip of the Day		每日提示
+CTipOfTheDayDialogUI	Did you know...		你知道吗……
+CTipOfTheDayDialogUI	OK		确定
+CTipOfTheDayDialogUI	&Next Tip		下一条提示(&N)
+CTipOfTheDayDialogUI	&Previous Tip		上一条提示(&P)
+CTipOfTheDayDialogUI	&Help		帮助(&H)
+CTipOfTheDayDialogUI	&Show Tips at Startup		启动时显示提示(&S)
+Gui::Clip::Dialog	Help		帮助
+Gui::Clip::Dialog	OK		确定
+QObject	Tip of the Day		每日提示
+Sed_TqFactory	Text File		文本文件
+Sed_DqFactory	Schematic		原理图
+Sed_SqFactory	Symbol		符号
+QueryListDialogUi	Query Dialog		查询对话框
+QueryListDialogUi	OK		确定
+QueryListDialogUi	Cancel		取消
+QueryListDialogUi	Help		帮助
+Gui::Clip::QueryListDialog	Query List		查询列表
+Gui::Clip::Dialog	Cancel		取消
+QWizard	< &Back		上一步(&B)
+QWizard	&Next >		下一步(&N) >
+QWizard	Commit		提交
+QWizard	&Finish		完成(&F)
+QWizard	Cancel		取消
+QWizard	&Help		帮助(&H)
+Pn::CNewProjectWizard	&More Info		更多信息(&M)
+Pn::CNewProjectWizard	New Project Wizard		新建工程向导
+Pn::CNewProjectStartPage	Specify project location and type.		指定工程的位置和类型。
+Pn::CNewProjectPropertiesPage	Specify device and project properties.		指定器件和工程属性。
+CNewProjectPropertiesPageUI	New Project Properties		新建工程属性
+CNewProjectPropertiesPageUI	Select the device and design flow for the project		选择工程的器件和设计流程
+QObject	Product Category		产品类别
+QObject	Family		系列
+QObject	Device		器件
+QObject	Package		封装
+QObject	Speed		速度等级
+Gc_PartSelectorTable	All		全部
+Gc_PartSelectorTable	General Purpose		通用
+Gc_PartSelectorTable	Automotive		汽车级
+Gc_PartSelectorTable	Military/Hi-Reliability		军用/高可靠性
+Gc_PartSelectorTable	Radiation Tolerant		抗辐射
+Gc_PartSelectorTable	Automatic xa2c000		自动 xa2c000
+Gc_PartSelectorTable	Automatic xa9500xl		自动 xa9500xl
+Gc_PartSelectorTable	Automatic xc2c000		自动 xc2c000
+Gc_PartSelectorTable	Automatic xc9500		自动 xc9500
+Gc_PartSelectorTable	Automatic xc9500xl		自动 xc9500xl
+Gc_PartSelectorTable	Automatic xc9500xv		自动 xc9500xv
+Gc_PartSelectorTable	Automatic xcr3000xl		自动 xcr3000xl
+Pn::CListTableItem	Default: 		默认值：
+Pn::CBooleanTableItem	Default: 		默认值：
+QObject	Unchecked		未勾选
+Pn::CNewProjectSummaryPage	Project Navigator will create a new project with the following specifications.		Project Navigator 将按以下规格创建新工程。
+CNewProjectSummaryPageUI	New Project Summary		新建工程摘要
+Pn::CNewProjectEdifPage	Specify EDIF/NGC input file and UCF constraints file for the project.		指定工程的 EDIF/NGC 输入文件和 UCF 约束文件。
+CNewProjectEdifPageUI	New Project EDIF		新建工程 EDIF
+CNewProjectEdifPageUI	Select the input file for the project		选择工程的输入文件
+CNewProjectEdifPageUI	&Input design:		输入设计(&I)：
+CNewProjectEdifPageUI	&Copy the input design to the project directory		将输入设计复制到工程目录(&C)
+CNewProjectEdifPageUI	Select the constraint file for the project		选择工程的约束文件
+CNewProjectEdifPageUI	Con&straint file:		约束文件(&S)：
+CNewProjectEdifPageUI	C&opy the constraints file to the project directory		将约束文件复制到工程目录(&O)
+CNewProjectStartPageUI	New Project		新建工程
+CNewProjectStartPageUI	Enter a name, locations, and comment for the project		输入工程名称、位置和注释
+CNewProjectStartPageUI	N&ame:		名称(&A)：
+CNewProjectStartPageUI	&Location:		位置(&L)：
+CNewProjectStartPageUI	&...		...
+CNewProjectStartPageUI	&Working Directory:		工作目录(&W)：
+CNewProjectStartPageUI	&Description:		描述(&D)：
+CNewProjectStartPageUI	Select the type of top-level source for the project		选择工程的顶层源文件类型
+CNewProjectStartPageUI	&Top-level source type:		顶层源类型(&T)：
+Pn::CNewProjectStartPage	Default: 		默认值：
+QObject	New Project Wizard		新建工程向导
+QObject	Project:\n		工程：\n
+QObject	    Project Name: %1\n		    工程名称：%1\n
+QObject	    Project Path: %1\n		    工程路径：%1\n
+QObject	    Working Directory: %1\n		    工作目录：%1\n
+QObject	    Description: %1\n		    描述：%1\n
+QObject	    Top Level Source Type: %1\n		    顶层源类型：%1\n
+QObject	    Device Family: %1\n		    器件系列：%1\n
+QObject	    Device:        %1\n		    器件：        %1\n
+QObject	    Package:       %1\n		    封装：        %1\n
+QObject	    Speed:         %1\n\n		    速度等级：    %1\n\n
+QObject	enabled		已启用
+QObject	disabled		已禁用
+QObject	    Message Filtering: %1\n		    消息过滤：%1\n
+QObject	Create Directory		创建目录
+Pn::CSourceView	Implementation		实现
+Pn::CSourceTreeWidget	Associated Module		关联模块
+Pn::CSourceTreeWidget	Hierarchy		层次结构
+Pn::CSourceTreeWidget	Unassigned User Library Modules		未分配的用户库模块
+Pn::CSourceTreeWidget	Automatic `includes		自动包含的 `include
+CEmptyPanelWidgetUI	Form		窗体
+CEmptyPanelWidgetUI	<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;">\n<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt; font-weight:600;">Empty %1</span></p>\n<p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt; font-weight:600;"></p>\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt;">The %2 currently contains no files. You can add files to the project using the toolbar at left, commands from the Project menu, and by using the Design, Files, and Libraries panels.</span></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"></p>\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt;">Use:</span></p>\n<ul style="-qt-list-indent: 1;"><li style=" font-size:8pt;" style=" margin-top:12px; margin-bottom:6px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">New Source: To create a new source file.</li>\n<li style=" font-size:8pt;" style=" margin-top:6px; margin-bottom:6px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Add Source: To add an existing file to the project.</li>\n<li style=" font-size:8pt;" style=" margin-top:6px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Add Copy of Source: To copy an existing file to the project directory and add it to the project.</li></ul>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p></body></html>		<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;">\n<p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt; font-weight:600;">%1为空</span></p>\n<p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt; font-weight:600;"></p>\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt;">当前%2中没有任何文件。 可以使用左侧工具栏、工程菜单中的命令，以及“设计”“文件”和“库”面板向工程添加文件。</span></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"></p>\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:8pt;">使用方法：</span></p>\n<ul style="-qt-list-indent: 1;"><li style=" font-size:8pt;" style=" margin-top:12px; margin-bottom:6px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">新建源文件：创建新的源文件。</li>\n<li style=" font-size:8pt;" style=" margin-top:6px; margin-bottom:6px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">添加源文件：将已有文件添加到工程。</li>\n<li style=" font-size:8pt;" style=" margin-top:6px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">添加源文件副本：将已有文件复制到工程目录并添加到工程。</li></ul>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:18pt;"></p></body></html>
+Pn::CEmptyPanelWidget	View		视图
+QObject	View: 		视图：
+QObject	Implementation		实现
+QObject	Simulation		仿真
+Pn::CTopModuleSelector	Top Module: 		顶层模块：
+QObject	Processes: 		处理过程：
+QObject	 No single design module is selected.		 未选择任何设计模块。
+Pn::CProcessView	Implementation		实现
+Pn::CSourceProcessView	Change Orientation		更改方向
+Pn::CSourceProcessView	Change the orientation of the source and processes views		更改源文件视图和处理过程视图的方向
+Pn::CFileView	File		文件
+Pn::CFileTreeWidget	Name		名称
+Pn::CFileTreeWidget	Type		类型
+Pn::CFileTreeWidget	View Association		视图关联
+Pn::CFileTreeWidget	Source Library		源库
+Pn::CEmptyPanelWidget	Project		工程
+Pn::CLibraryView	Library		库
+Pn::CLibraryTreeWidget	Source Libraries		源库
+QObject	Saving project...		正在保存工程...
+CMoveToLibraryDialogUI	Move to Library		移至库
+CMoveToLibraryDialogUI	OK		确定
+CMoveToLibraryDialogUI	Cancel		取消
+CMoveToLibraryDialogUI	&Help		帮助(&H)
+CMoveToLibraryDialogUI	Move the following files:		将以下文件移动：
+CMoveToLibraryDialogUI	&To which library?:		目标库(&T)：
+Pn::CMoveToLibraryDialog	Move to Library		移至库
+MenuTitle	&File		文件(&F)
+MenuBar	&File		文件(&F)
+MenuTitle	&Edit		编辑(&E)
+MenuBar	&Edit		编辑(&E)
+MenuTitle	&View		视图(&V)
+MenuBar	&View		视图(&V)
+MenuTitle	&Window		窗口(&W)
+MenuBar	&Window		窗口(&W)
+MenuTitle	La&yout		布局(&Y)
+MenuBar	La&yout		布局(&Y)
+MenuTitle	&Load Layout		加载布局(&L)
+MenuTitle	Re&move Layout		移除布局(&M)
+MenuTitle	&Help		帮助(&H)
+MenuBar	&Help		帮助(&H)
+WindowTitle	View		视图
+WindowTitle	Help		帮助
+WindowTitle	Console		控制台
+FindInFilesDlgClass	Find in Files		在文件中查找
+WindowTitle	Find in Files		在文件中查找
+FindInFilesDlgClass	&Find what:		查找内容(&F)：
+FindInFilesDlgClass	File search options		文件搜索选项
+FindInFilesDlgClass	In f&olders:		文件夹(&O)：
+FindInFilesDlgClass	Browse		浏览
+FindInFilesDlgClass	Add a folder to the list of folders to be searched.		向要搜索的文件夹列表中添加文件夹。
+FindInFilesDlgClass	Check this option to search recursively		勾选此选项以递归搜索
+FindInFilesDlgClass	Look in &sub folders		搜索子文件夹(&S)
+FindInFilesDlgClass	In file &types:		文件类型(&T)：
+FindInFilesDlgClass	Append		追加
+FindInFilesDlgClass	Text search options		文本搜索选项
+FindInFilesDlgClass	Match &case		区分大小写(&C)
+FindInFilesDlgClass	Match type		匹配类型
+FindInFilesDlgClass	&Literal		字面量(&L)
+FindInFilesDlgClass	Wil&dcard		通配符(&D)
+FindInFilesDlgClass	Regular &Expression		正则表达式(&E)
+FindInFilesDlgClass	Match &word		全字匹配(&W)
+FindInFilesDlgClass	Find		查找
+FindInFilesDlgClass	Stop		停止
+FindInFilesDlgClass	Cancel		取消
+FindInFilesDlgClass	Help		帮助
+QWidget	&Category		类别(&C)
+Gui::Clip::PropSheet	OK		确定
+Gui::Clip::PropSheet	Cancel		取消
+Gui::Clip::PropSheet	&Apply		应用(&A)
+Gui::Clip::PropSheet	&Help		帮助(&H)
+Gui::Clip::PropSheet	Preferences		首选项
+Gc_ConsolePropPageImpl	Console		控制台
+Gc_ConsolePropPageImpl	Customize the appearance of console		自定义控制台外观
+Pn::CProjectMgrPlugin	ISE General		ISE 常规
+Pn::CProjectMgrPlugin	ISE General Options		ISE 常规选项
+Pn::CProjectMgrPlugin	Set the general behavior of ISE.		设置 ISE 的常规行为。
+CPrefGeneralOptionsPageUI	General Options		常规选项
+WindowTitle	General Options		常规选项
+CPrefGeneralOptionsPageUI	Project settings		工程设置
+CPrefGeneralOptionsPageUI	Always &open last project		始终打开上次的工程(&O)
+CPrefGeneralOptionsPageUI	Use &New Project wizard		使用新建工程向导(&N)
+CPrefGeneralOptionsPageUI	Open Design Summary/&Reports when project is opened		打开工程时打开设计汇总/报告(&R)
+CPrefGeneralOptionsPageUI	&Write Project Navigator log file		写入 Project Navigator 日志文件(&W)
+CPrefGeneralOptionsPageUI	&Use file associations on user documents		对用户文档使用文件关联(&U)
+CPrefGeneralOptionsPageUI	&Display property switch names		显示属性开关名称(&D)
+CPrefGeneralOptionsPageUI	Property display &level:		属性显示级别(&L)：
+CPrefGeneralOptionsPageUI	&Group unassigned user library hierarchies in a folder		在文件夹中归组未分配的用户库层次结构(&G)
+CPrefGeneralOptionsPageUI	CPLD reports		CPLD 报告
+CPrefGeneralOptionsPageUI	&HTML		HTML(&H)
+CPrefGeneralOptionsPageUI	&Text		文本(&T)
+CPrefGeneralOptionsPageUI	&Message display language:		消息显示语言(&M)：
+CPrefGeneralOptionsPageUI	Recently used lists		最近使用的列表
+CPrefGeneralOptionsPageUI	&Projects		工程(&P)
+CPrefGeneralOptionsPageUI	&Files		文件(&F)
+Pn::CProjectMgrPlugin	Design Goals & Strategies		设计目标与策略
+Pn::CProjectMgrPlugin	Design Goals & Strategies Options		设计目标与策略选项
+Pn::CProjectMgrPlugin	Set the search path for user defined design strategies.\n		设置用户定义设计策略的搜索路径。\n
+Pn::CProjectMgrPlugin	Note: User defined strategies that do not reside in this search path may still		注意：不在此搜索路径中的用户定义策略仍然
+Pn::CProjectMgrPlugin	 be accessed by browsing to them in the Design Goals and Strategies dialog.		可以在“设计目标与策略”对话框中浏览访问。
+CPrefDesignGoalsAndStrategiesOptionsPageUI	Debug Options		调试选项
+WindowTitle	Debug Options		调试选项
+CPrefDesignGoalsAndStrategiesOptionsPageUI	&User defined strategy search path:		用户定义策略搜索路径(&U)：
+CPrefDesignGoalsAndStrategiesOptionsPageUI	&...		...
+Pn::CProjectMgrPlugin	Editors		编辑器
+Pn::CProjectMgrPlugin	Editor Options		编辑器选项
+Pn::CProjectMgrPlugin	Set the editors to use with ISE.		设置与 ISE 配合使用的编辑器。
+CPrefEditorOptionsPageUI	Edit Options		编辑选项
+WindowTitle	Edit Options		编辑选项
+CPrefEditorOptionsPageUI	Text editor		文本编辑器
+CPrefEditorOptionsPageUI	ISE Text Editor		ISE 文本编辑器
+CPrefEditorOptionsPageUI	&Editor:		编辑器(&E)：
+CPrefEditorOptionsPageUI	Command &line syntax:		命令行语法(&L)：
+CPrefEditorOptionsPageUI	Constraints entry		约束输入
+CPrefEditorOptionsPageUI	Con&straints Editor		约束编辑器(&S)
+CPrefEditorOptionsPageUI	&PlanAhead (FPGA) / Pace (CPLD)		PlanAhead (FPGA) / Pace (CPLD)(&P)
+CPrefEditorOptionsPageUI	&Text Editor		文本编辑器(&T)
+Pn::CProjectMgrPlugin	Integrated Tools		集成工具
+Pn::CProjectMgrPlugin	Integrated Tools Options		集成工具选项
+Pn::CProjectMgrPlugin	Set the paths for the integrated tools you have installed.		设置已安装集成工具的路径。
+CPrefThirdPartyOptionsPageUI	Third Party Options		第三方工具选项
+WindowTitle	Third Party Options		第三方工具选项
+CPrefThirdPartyOptionsPageUI	&...		...
+CPrefThirdPartyOptionsPageUI	&PlanAhead:		PlanAhead(&P)：
+CPrefThirdPartyOptionsPageUI	Default		默认
+CPrefThirdPartyOptionsPageUI	Sy&nplify Pro:		Synplify Pro(&N)：
+CPrefThirdPartyOptionsPageUI	&Synplify:		Synplify(&S)：
+CPrefThirdPartyOptionsPageUI	Pr&ecision:		Precision(&E)：
+CPrefThirdPartyOptionsPageUI	&Model Tech Simulator:		ModelSim 仿真器(&M)：
+Pn::CProjectMgrPlugin	Process Completion Notification		处理完成通知
+Pn::CProjectMgrPlugin	Process Completion Notification Options		处理完成通知选项
+Pn::CProjectMgrPlugin	Set process completion notification options.		设置处理完成通知选项。
+Pn::CProjectMgrPlugin	Note: set this so that you can get visual notification when long running 		注意：设置此项后，长时间运行的处理过程完成时可以获得可视化通知，
+Pn::CProjectMgrPlugin	processes complete, even when ISE Project Navigator has been iconified.		即使 ISE Project Navigator 已最小化也能收到通知。
+CPrefProcessCompletionNotificationOptionsPageUI	Process Completion Notification Options		处理完成通知选项
+WindowTitle	Process Completion Notification Options		处理完成通知选项
+CPrefProcessCompletionNotificationOptionsPageUI	Process completion to report		要报告完成状态的处理过程
+CPrefProcessCompletionNotificationOptionsPageUI	&Fit		适配(&F)
+CPrefProcessCompletionNotificationOptionsPageUI	&Translate		转换(&T)
+CPrefProcessCompletionNotificationOptionsPageUI	&Map		映射(&M)
+CPrefProcessCompletionNotificationOptionsPageUI	Place && &Route		布局与布线(&R)
+CPrefProcessCompletionNotificationOptionsPageUI	S&ynthesis		综合(&Y)
+CPrefProcessCompletionNotificationOptionsPageUI	&Implement Design		实现设计(&I)
+CPrefProcessCompletionNotificationOptionsPageUI	&Generate Programming File		生成编程文件(&G)
+CPrefProcessCompletionNotificationOptionsPageUI	Process completion actions		处理完成时的操作
+CPrefProcessCompletionNotificationOptionsPageUI	Show Completion &Dialog		显示完成对话框(&D)
+CPrefProcessCompletionNotificationOptionsPageUI	Show Project Navigator &Window		显示 Project Navigator 窗口(&W)
+Sed_TqMainPrefPage	ISE Text Editor		ISE 文本编辑器
+Sed_TqMainPrefPage	Control the behavior of the ISE Text Editor		控制 ISE 文本编辑器的行为
+Pn::CLangTemplPlugin	Language Templates Options		语言模板选项
+Pn::CLangTemplPlugin	Set the location of user defined templates.		设置用户定义模板的位置。
+CPrefLangTemplPageUI	Language Template Options		语言模板选项
+WindowTitle	Language Template Options		语言模板选项
+CPrefLangTemplPageUI	User Language Templates		用户语言模板
+CPrefLangTemplPageUI	&Location:		位置(&L)：
+CPrefLangTemplPageUI	&Use project directory		使用工程目录(&U)
+CPrefLangTemplPageUI	A directory called "templates" will be created at the specified location.		将在指定位置创建名为 "templates" 的目录。
+Gc_EmbedBrowserPropPageImpl	HTML Browser		HTML 浏览器
+Gc_EmbedBrowserPropPageImpl	Preference for viewing HTML contents		查看 HTML 内容的偏好设置
+Sed_DqFactory	Schematic Editor		原理图编辑器
+Sed_DqMainPrefPage	Schematic Editor		原理图编辑器
+Sed_DqMainPrefPage	Control the behavior of the Schematic Editor		控制原理图编辑器的行为
+Sed_DqFactory	Layout		布局
+Sed_DqLayoutPrefPage	Schematic Editor		原理图编辑器
+Sed_DqLayoutPrefPage	Control the appearance of the Schematic Editor		控制原理图编辑器的外观
+Sed_DqFactory	Colors		颜色
+Sed_DqColorPrefPage	Schematic Editor		原理图编辑器
+Sed_DqColorPrefPage	Control the colors used to display objects in the Schematic Editor		控制原理图编辑器中对象的显示颜色
+Sed_DqFactory	Check		检查
+Sed_DqCheckPrefPage	Schematic Editor		原理图编辑器
+Sed_DqCheckPrefPage	Control the options used to check schematics		控制检查原理图的选项
+Sed_DqFactory	Sheet Sizes		图纸尺寸
+Sed_DqSheetSizesPrefPage	Schematic Editor		原理图编辑器
+Sed_DqSheetSizesPrefPage	Specify what size sheets you can use in the Schematic Editor		指定原理图编辑器中可用的图纸尺寸
+Sed_DqFactory	Device Families		器件系列
+Sed_DqDeviceFamilyPrefPage	Schematic Editor		原理图编辑器
+Sed_DqDeviceFamilyPrefPage	Specify the locations of device family files		指定器件系列文件的位置
+Sed_DqFactory	Printing		打印
+Sed_DqPrintPrefPage	Schematic Editor		原理图编辑器
+Sed_DqPrintPrefPage	Control the options used to print schematics		控制打印原理图的选项
+Sed_NqMainPrefPage	RTL/Technology Viewers		RTL/工艺视图查看器
+Sed_NqMainPrefPage	Control the behavior of the RTL and Technology Viewers		控制 RTL 和工艺视图查看器的行为
+Gc_CtrPath::PalettePropItem	The set of colors used to view generated schematics		用于查看生成原理图的颜色集合
+Gc_CtrPath::PalettePropItem	Color Scheme		配色方案
+Gc_CtrPath::PalettePropItem	The default colors to use for generated schematics		生成原理图使用的默认颜色
+Gc_CtrPath::PalettePropItem	Default Colors		默认颜色
+Sed_NqFactory	Object Colors		对象颜色
+Gc_CtrPath::PalettePropItem	The colors to use for new objects in generated schematics		生成原理图中新对象使用的颜色
+Gc_CtrPath::PalettePropItem	New Object Colors		新对象颜色
+Gc_CtrPath::PalettePropItem	Rules which allow you to color objects in generated schematics		用于为生成原理图中对象着色的规则
+Gc_CtrPath::PalettePropItem	User Colors		用户颜色
+Sed_NqFactory	User Color Rules		用户颜色规则
+Sed_SqFactory	Symbol Editor		符号编辑器
+Sed_SqMainPrefPage	Symbol Editor		符号编辑器
+Sed_SqMainPrefPage	Control the behavior of the Symbol Editor		控制符号编辑器的行为
+Sed_SqFactory	Colors		颜色
+Sed_SqColorPrefPage	Symbol Editor		符号编辑器
+Sed_SqColorPrefPage	Control the colors used to display objects in the Symbol Editor		控制符号编辑器中对象的显示颜色
+Sed_SqFactory	Check		检查
+Sed_SqCheckPrefPage	Symbol Editor		符号编辑器
+Sed_SqCheckPrefPage	Specify the options used to check symbols		指定检查符号的选项
+TtC::Full::ReportPrefPage	Timing Analyzer		时序分析器
+TtC::Full::Plugin	Set the format, content and options for timing reports.		设置时序报告的格式、内容和选项。
+WbtC_DataCollectionPropPageImpl	WebTalk User Preference		WebTalk 用户偏好设置
+CWebUpdateComponent	XilinxNotify Options		XilinxNotify 选项
+CWebUpdateComponent	Set the detection details for Xilinx software updates on the Internet		设置从 Internet 检测 Xilinx 软件更新的详细方式
+CPrefWebUpdateOptionsPageUI	XilinxNotify Options		XilinxNotify 选项
+WindowTitle	XilinxNotify Options		XilinxNotify 选项
+CPrefWebUpdateOptionsPageUI	&Automatically check for software updates		自动检查软件更新(&A)
+CPrefWebUpdateOptionsPageUI	Always check at &startup		启动时始终检查(&S)
+CPrefWebUpdateOptionsPageUI	&Periodically check		定期检查(&P)
+CPrefWebUpdateOptionsPageUI	days between checks		天检查一次
+CWebUpdateComponent	Proxy Settings		代理设置
+CWebUpdateComponent	Proxy Settings Options		代理设置选项
+CWebUpdateComponent	Set the proxy settings used with XilinxNotify.		设置 XilinxNotify 使用的代理。
+CPrefProxyOptionsPageUI	Proxy Options		代理选项
+WindowTitle	Proxy Options		代理选项
+CPrefProxyOptionsPageUI	HTTP Proxy setting and authentication		HTTP 代理设置和身份验证
+CPrefProxyOptionsPageUI	Address:		地址：
+CPrefProxyOptionsPageUI	Port:		端口：
+CPrefProxyOptionsPageUI	User Name:		用户名：
+CPrefProxyOptionsPageUI	Password:		密码：
+CPrefProxyOptionsPageUI	Internet connection		Internet 连接
+CPrefProxyOptionsPageUI	&Directly Connect to Internet		直接连接 Internet(&D)
+CPrefProxyOptionsPageUI	Use &Internet Explorer Proxy Setting (On MS Windows only)		使用 Internet Explorer 代理设置（仅限 Windows）(&I)
+CPrefProxyOptionsPageUI	Use Cus&tom Proxy Setting		使用自定义代理设置(&T)
+ImpactModesDockWidget	iMPACT Flows		iMPACT 流程
+WindowTitle	iMPACT Flows		iMPACT 流程
+ImpactOperationsDockWidget	iMPACT Processes		iMPACT 处理
+WindowTitle	iMPACT Processes		iMPACT 处理
+ImpactBsDebugFormView	iMPACT Boundary Scan Chain Debug		iMPACT 边界扫描链调试
+WindowTitle	iMPACT Boundary Scan Chain Debug		iMPACT 边界扫描链调试
+ImpactBsDebugFormViewUi	Boundary Scan Debug		边界扫描调试
+WindowTitle	Boundary Scan Debug		边界扫描调试
+ImpactBsDebugFormViewUi	Execute		执行
+ImpactBsDebugFormViewUi	Pulse TCK		脉冲 TCK
+ImpactBsDebugFormViewUi	Test Logic Reset		测试逻辑复位
+ImpactBsDebugFormViewUi	Scan IR		扫描 IR
+ImpactBsDebugFormViewUi	Scan DR		扫描 DR
+QAction	&New Project		新建工程(&N)
+QAction	Create a new project IPF file		创建新的工程 IPF 文件
+QAction	Open an existing project IPF file		打开已有的工程 IPF 文件
+QAction	&Open Configuration Archive...		打开配置归档(&O)...
+QAction	Open Configuration Archive		打开配置归档
+QAction	Open archived project		打开已归档的工程
+QAction	&Initialize Chain		初始化链(&I)
+QAction	Initialize Chain		初始化链
+QAction	Automatically identifies the boundary-scan chain composition		自动识别边界扫描链的组成
+QAction	&Save Project		保存工程(&S)
+QAction	Save Project		保存工程
+QAction	Save all configuration modes into a project IPF file		将所有配置模式保存到工程 IPF 文件
+QAction	Save Project &As...		工程另存为(&A)...
+QAction	Save Project As		工程另存为
+QAction	Save all configuration modes with a new name		以新名称保存所有配置模式
+QAction	Save Configuration Arc&hive...		保存配置归档(&H)...
+QAction	Save Configuration Archive		保存配置归档
+QAction	&Export Project To CDF		将工程导出为 CDF(&E)
+QAction	Export Project To CDF		将工程导出为 CDF
+QAction	Writing to a CDF file		写入 CDF 文件
+QAction	New &Log File...		新建日志文件(&L)...
+QAction	New Log File		新建日志文件
+QAction	Create a new log file		创建新的日志文件
+QAction	Exit the application.		退出应用程序。
+QAction	Copies the selection and puts it into an internal buffer		复制所选内容并放入内部缓冲区
+QAction	Insert the contents of the internal buffer to the chain		将内部缓冲区的内容插入链中
+QAction	Se&lect All		全选(&L)
+QAction	Select all devices in the chain		选择链中的所有器件
+QAction	Unselect all devices in the chain		取消选择链中的所有器件
+QAction	&Add Xilinx Device		添加 Xilinx 器件(&A)
+QAction	Add Xilinx Device		添加 Xilinx 器件
+QAction	Add a new Xilinx device		添加新的 Xilinx 器件
+QAction	&Add SPI Device		添加 SPI 器件(&A)
+QAction	Add SPI Device		添加 SPI 器件
+QAction	Add a new SPI device		添加新的 SPI 器件
+QAction	&Rename PROM File...		重命名 PROM 文件(&R)...
+QAction	Rename PROM File		重命名 PROM 文件
+QAction	Rename PROM file		重命名 PROM 文件
+QAction	&Add PROM...		添加 PROM(&A)...
+QAction	Add PROM		添加 PROM
+QAction	Add &Non-Xilinx Device		添加非 Xilinx 器件(&N)
+QAction	Add Non-Xilinx Device		添加非 Xilinx 器件
+QAction	Add a new non-Xilinx device		添加新的非 Xilinx 器件
+QAction	&Assign Configuration File...		指定配置文件(&A)...
+QAction	Assign Configuraton File		指定配置文件
+QAction	Change the current device configuration file selection		更改当前器件的配置文件选择
+QAction	Chan&ge Size...		更改大小(&G)...
+QAction	Change Size		更改大小
+QAction	Change the size of the design		更改设计的大小
+QAction	List All Collections...		列出所有集合...
+QAction	List All Collection		列出所有集合
+QAction	List all collection of the design		列出设计的所有集合
+QAction	Add Collection		添加集合
+QAction	Add a collection to the design		向设计添加集合
+QAction	Rename Collection		重命名集合
+QAction	Rename a collection to the design		重命名设计中的集合
+QAction	Delete Collection		删除集合
+QAction	Delete a collection of the design		删除设计中的集合
+QAction	Add Design		添加设计
+QAction	Add a design		添加设计
+QAction	Add Revision		添加版本
+QAction	Add a revision		添加版本
+QAction	Delete Last Revision		删除最后一个版本
+QAction	Delete last revision		删除最后一个版本
+QAction	Rename Design		重命名设计
+QAction	Rename a design		重命名设计
+QAction	Delete Design		删除设计
+QAction	Delete a design		删除设计
+QAction	&Change Location...		更改位置(&C)...
+QAction	Change Location		更改位置
+QAction	Change the location of the design		更改设计的位置
+QAction	Set Programming Properties...		设置编程属性...
+QAction	Set Programming Properties		设置编程属性
+QAction	This will bring up the Programming Property Dialog for Editing		打开编程属性对话框以进行编辑
+QAction	Set Erase Properties...		设置擦除属性...
+QAction	Set Erase Properties		设置擦除属性
+QAction	This will bring up the Erase Property Dialog for Editing		打开擦除属性对话框以进行编辑
+QAction	Launch &Wizard...		启动向导(&W)...
+QAction	This will clean up the current tab and start the wizard		清空当前标签页并启动向导
+QAction	&View Configuration Log File		查看配置日志文件(&V)
+QAction	View Configuration Log File		查看配置日志文件
+QAction	Displays the iMPACT log file		显示 iMPACT 日志文件
+QAction	View &SVF-STAPL File		查看 SVF-STAPL 文件(&S)
+QAction	View SVF-STAPL File		查看 SVF-STAPL 文件
+QAction	Displays the recent generated Boundary-Scan file		显示最近生成的边界扫描文件
+QAction	&Program		编程(&P)
+QAction	Program		编程
+QAction	Programs the selected devices		对所选器件进行编程
+QAction	&Program Flash and Load FPGA...		编程 Flash 并加载 FPGA(&P)...
+QAction	Program Flash and Load FPGA		编程 Flash 并加载 FPGA
+QAction	Programs Flash and Load FPGA		编程 Flash 并加载 FPGA
+QAction	&Program FPGA Only		仅编程 FPGA(&P)
+QAction	Program FPGA Only		仅编程 FPGA
+QAction	Programs the FPGA only		仅对 FPGA 编程
+QAction	&Verify		校验(&V)
+QAction	Verify		校验
+QAction	Verifies the selected devices		校验所选器件
+QAction	&Erase...		擦除(&E)...
+QAction	Erase		擦除
+QAction	Erases the selected devices		擦除所选器件
+QAction	&Functional Test		功能测试(&F)
+QAction	Functional Test		功能测试
+QAction	Applies functional vectors to the selected devices		向所选器件施加功能向量
+QAction	&Blank Check		空白检查(&B)
+QAction	Blank Check		空白检查
+QAction	Performs a blank check on the selected devices		对所选器件执行空白检查
+QAction	&Readback...		回读(&R)...
+QAction	Readback		回读
+QAction	Reads back the data from the selected devices		回读所选器件的数据
+QAction	Program XPLA &UES...		编程 XPLA UES(&U)...
+QAction	Program XPLA UES		编程 XPLA UES
+QAction	Programs the user electronic signature into the selected devices		将用户电子签名编程到所选器件
+QAction	Get Device &ID		获取器件 ID(&I)
+QAction	Get Device ID		获取器件 ID
+QAction	Gets the manufacturer's id from the selected devices		从所选器件获取制造商 ID
+QAction	Get Device &Checksum		获取器件校验和(&C)
+QAction	Get Device Checksum		获取器件校验和
+QAction	Computes the checksum for the selected devices		计算所选器件的校验和
+QAction	Get Device &Signature/Usercode		获取器件签名/用户码(&S)
+QAction	Get Device Signature/Usercode		获取器件签名/用户码
+QAction	Gets the Signature/Usercode from the selected devices		从所选器件获取签名/用户码
+QAction	Get Device Cus&tomer Code...		获取器件客户代码(&T)...
+QAction	Get Device Customer Code		获取器件客户代码
+QAction	Gets the Revisioning PROM Customer Code from the selected devices		从所选器件获取版本化 PROM 客户代码
+QAction	&Load Configuration Revision...		加载配置版本(&L)...
+QAction	Load Configuration Revision		加载配置版本
+QAction	Loads the Revisioning PROM Revision from the selected devices		从所选器件加载版本化 PROM 版本
+QAction	Get &XPLA Device UES		获取 XPLA 器件 UES(&X)
+QAction	Get XPLA Device UES		获取 XPLA 器件 UES
+QAction	Gets the user electronic signature for the selected devices		获取所选器件的用户电子签名
+QAction	&Activate On-The-Fly Pattern		激活动态模式(&A)
+QAction	Activate On-The-Fly Pattern		激活动态模式
+QAction	Vali&date Usercode		验证用户码(&D)
+QAction	Validate Usercode		验证用户码
+QAction	Execute XS&VF/SVF		执行 XSVF/SVF(&V)
+QAction	Execute XSVF/SVF		执行 XSVF/SVF
+QAction	Select Active &Revision...		选择活动版本(&R)...
+QAction	Select Active Revision		选择活动版本
+QAction	Select the active revision for the System ACE MPM		为 System ACE MPM 选择活动版本
+QAction	&Generate File...		生成文件(&G)...
+QAction	Generate File		生成文件
+QAction	Generate System ACE or PFF file		生成 System ACE 或 PFF 文件
+QAction	&Copy to Compact Flash...		复制到 CompactFlash(&C)...
+QAction	Copy to Compact Flash		复制到 CompactFlash
+QAction	Compact &Flash Integrity Check...		CompactFlash 完整性检查(&F)...
+QAction	Compact Flash Integrity Check		CompactFlash 完整性检查
+QAction	&One Step SVF		一步生成 SVF(&O)
+QAction	Create SVF File in one step		一步生成 SVF 文件
+QAction	Create SVF File with basic operations in one step		一步完成基本操作并生成 SVF 文件
+QAction	One &Step XSVF		一步生成 XSVF(&S)
+QAction	Create XSVF File in one step		一步生成 XSVF 文件
+QAction	Create XSVF File with basic operations in one step		一步完成基本操作并生成 XSVF 文件
+QAction	&Read Device DNA		读取器件 DNA(&R)
+QAction	Read Device Status DNA		读取器件状态 DNA
+QAction	Program eFUSE Registers...		编程 eFUSE 寄存器...
+QAction	Program eFUSE Registers		编程 eFUSE 寄存器
+QAction	Read eFUSE Registers		读取 eFUSE 寄存器
+QAction	Set eFUSE Control Register...		设置 eFUSE 控制寄存器...
+QAction	Set eFUSE Control Register		设置 eFUSE 控制寄存器
+QAction	Read eFUSE Control Register		读取 eFUSE 控制寄存器
+QAction	Cable &Auto Connect		电缆自动连接(&A)
+QAction	Cable Auto Connect		电缆自动连接
+QAction	Attempts an automatic connection to the cable		尝试自动连接到电缆
+QAction	Cable &Setup...		电缆设置(&S)...
+QAction	Cable Setup		电缆设置
+QAction	Examine and change cable communication settings		查看并更改电缆通信设置
+QAction	Cable &Reset		电缆复位(&R)
+QAction	Cable Reset		电缆复位
+QAction	Resets the cable		复位电缆
+QAction	Advanced &USB Cable Setup		高级 USB 电缆设置(&U)
+QAction	Advanced USB Cable Setup		高级 USB 电缆设置
+QAction	Cable &Disconnect		断开电缆(&D)
+QAction	Cable Disconnect		断开电缆
+QAction	Disconnect the cable		断开电缆连接
+QAction	Disconnect All Cables		断开所有电缆
+QAction	Disconnect all the connected cables		断开所有已连接的电缆
+QAction	&Create SVF File...		创建 SVF 文件(&C)...
+QAction	Create SVF File		创建 SVF 文件
+QAction	Create a SVF file and direct subsequent operations to it		创建 SVF 文件并将后续操作写入其中
+QAction	&Append to SVF File...		追加到 SVF 文件(&A)...
+QAction	Append to SVF File		追加到 SVF 文件
+QAction	Open an existing SVF file and direct subsequent operations to it		打开已有的 SVF 文件并将后续操作写入其中
+QAction	&Stop Writing to SVF File		停止写入 SVF 文件(&S)
+QAction	Stop Writing to SVF File		停止写入 SVF 文件
+QAction	Close current SVF file		关闭当前 SVF 文件
+QAction	&Create STAPL File...		创建 STAPL 文件(&C)...
+QAction	Create STAPL File		创建 STAPL 文件
+QAction	Create a STAPL file and direct subsequent operations to it		创建 STAPL 文件并将后续操作写入其中
+QAction	&Stop Writing to STAPL File		停止写入 STAPL 文件(&S)
+QAction	Stop Writing to STAPL File		停止写入 STAPL 文件
+QAction	Close current STAPL file		关闭当前 STAPL 文件
+QAction	&Create XSVF File...		创建 XSVF 文件(&C)...
+QAction	Create XSVF File		创建 XSVF 文件
+QAction	Create a XSVF file and direct subsequent operations to it		创建 XSVF 文件并将后续操作写入其中
+QAction	&Append to XSVF File...		追加到 XSVF 文件(&A)...
+QAction	Append to XSVF File		追加到 XSVF 文件
+QAction	Open an existing XSVF file and direct subsequent operations to it		打开已有的 XSVF 文件并将后续操作写入其中
+QAction	&Stop Writing to XSVF File		停止写入 XSVF 文件(&S)
+QAction	Stop Writing to XSVF File		停止写入 XSVF 文件
+QAction	Close current XSVF file		关闭当前 XSVF 文件
+QAction	&Enable/Disable Debug Chain		启用/禁用调试链(&E)
+QAction	Enable/Disable Debug Chain		启用/禁用调试链
+QAction	Allows rudimentary boundary-scan TAP debug operations		允许执行基本的边界扫描 TAP 调试操作
+QAction	&Chain Integrity Test		链完整性测试(&C)
+QAction	Chain Integrity Test		链完整性测试
+QAction	&IDCODE Test		IDCODE 测试(&I)
+QAction	IDCODE Test		IDCODE 测试
+QAction	&Read Device Status		读取器件状态(&R)
+QAction	Read Device Status and Information		读取器件状态和信息
+QAction	Read &Device Temperature and Voltage		读取器件温度和电压(&D)
+QAction	Read Device Temperature and Voltage Information		读取器件温度和电压信息
+QAction	IDCODE &Looping...		IDCODE 循环(&L)...
+QAction	IDCODE Looping		IDCODE 循环
+QAction	Software manuals		软件手册
+QAction	&Configuration Debug Guide		配置调试指南(&C)
+QAction	Configuration Debug Guide		配置调试指南
+QAction	Online guide for configuration troubleshooting		配置故障排除在线指南
+QAction	&WebTalk Help		WebTalk 帮助(&W)
+QAction	WebTalk Help		WebTalk 帮助
+QAction	Online guide for WebTalk from iMPACT		iMPACT 的 WebTalk 在线指南
+MenuBar	O&perations		操作(&P)
+MenuBar	&Output		输出(&O)
+MenuBar	Debu&g		调试(&G)
+WindowTitle	iMPACT Access Permission		iMPACT 访问权限
+QDialogButtonBox	&OK		确定(&O)
+WindowTitle	Automatically create and save a project		自动创建并保存工程
+ImpactFullPlugin	Don't show this message again, save the setting in preference.		不再显示此消息，并将设置保存到首选项中。
+ImpactProjectDlgUi	iMPACT Project		iMPACT 工程
+WindowTitle	iMPACT Project		iMPACT 工程
+ImpactProjectDlgUi	I want to		我希望
+ImpactProjectDlgUi	load most recent project		加载最近的工程
+ImpactProjectDlgUi	&Browse...		浏览(&B)...
+ImpactProjectDlgUi	Load most recent project file when iMPACT starts		启动 iMPACT 时加载最近使用的工程文件
+ImpactProjectDlgUi	create a new project (.ipf)		创建新工程 (.ipf)
+ImpactProjectDlgUi	&OK		确定(&O)
+ImpactProjectDlgUi	&Cancel		取消(&C)
+ImpactProjectDlg	New iMPACT Project		新建 iMPACT 工程
+WindowTitle	New iMPACT Project		新建 iMPACT 工程
+ImpactWizardOperationModeUi	Welcome to iMPACT		欢迎使用 iMPACT
+WindowTitle	Welcome to iMPACT		欢迎使用 iMPACT
+ImpactWizardOperationModeUi	Please select an action from the list below		请从下方列表中选择一项操作
+ImpactWizardOperationModeUi	Configure devices using Boundary-Scan (JTAG)		使用边界扫描 (JTAG) 配置器件
+ImpactWizardOperationModeUi	Enter a Boundary-Scan chain manually		手动输入边界扫描链
+ImpactWizardOperationModeUi	Automatically connect to a cable and identify Boundary-Scan chain		自动连接电缆并识别边界扫描链
+ImpactWizardOperationModeUi	Prepare a PROM File		准备 PROM 文件
+ImpactWizardOperationModeUi	Prepare a System ACE File		准备 System ACE 文件
+ImpactWizardOperationModeUi	Prepare a Boundary-Scan File		准备边界扫描文件
+ImpactWizardOperationModeUi	Configure devices		配置器件
+ImpactWizardOperationModeUi	using Direct SPI Configuration mode		使用直接 SPI 配置模式
+ImpactWizardOperationModeUi	using Slave Serial mode		使用从串模式
+ImpactWizardOperationModeUi	OK		确定
+ImpactWizardOperationModeUi	Cancel		取消
+ImpactWizardOperationMode	Welcome to iMPACT		欢迎使用 iMPACT
+ImpactWizardPrepareSAFilesUi	Prepare System ACE Files		准备 System ACE 文件
+WindowTitle	Prepare System ACE Files		准备 System ACE 文件
+ImpactWizardPrepareSAFilesUi	Operating Mode		操作模式
+ImpactWizardPrepareSAFilesUi	Novice		新手
+ImpactWizardPrepareSAFilesUi	Expert		专家
+ImpactWizardSACompactFlashSizeUi	System ACE Compact Flash Size		System ACE CompactFlash 容量
+WindowTitle	System ACE Compact Flash Size		System ACE CompactFlash 容量
+ImpactWizardSACompactFlashSizeUi	Select System ACE CF Size		选择 System ACE CF 容量
+ImpactWizardSACompactFlashSizeUi	Size:		容量：
+ImpactWizardSACompactFlashSizeUi	Generic		通用
+ImpactWizardSACompactFlashSizeUi	256 Mbits		256 Mbit
+ImpactWizardSACompactFlashSizeUi	128 Mbits		128 Mbit
+ImpactWizardSACompactFlashSizeUi	Reserve Space:		保留空间：
+ImpactWizardSANameAndLocationUi	System ACE Name And Location		System ACE 名称和位置
+WindowTitle	System ACE Name And Location		System ACE 名称和位置
+ImpactWizardSANameAndLocationUi	Specify Collection Name and Location		指定集合名称和位置
+ImpactWizardSANameAndLocationUi	Name (Max. 8 Characters):		名称（最多 8 个字符）：
+ImpactWizardSANameAndLocationUi	Location:		位置：
+ImpactWizardSANameAndLocationUi	Browse...		浏览...
+ImpactWizardSAConfigAddressUi	Systerm ACE Configuration Address And Design		System ACE 配置地址与设计
+WindowTitle	Systerm ACE Configuration Address And Design		System ACE 配置地址与设计
+ImpactWizardSAConfigAddressUi	Assign Configuration Address and Design Name (Max. 8 Characters):		指定配置地址和设计名称（最多 8 个字符）：
+ImpactWizardSAConfigAddressUi	Configuration Address 0		配置地址 0
+ImpactWizardSAConfigAddressUi	Configuration Address 1		配置地址 1
+ImpactWizardSAConfigAddressUi	Configuration Address 2		配置地址 2
+ImpactWizardSAConfigAddressUi	Configuration Address 3		配置地址 3
+ImpactWizardSAConfigAddressUi	Configuration Address 4		配置地址 4
+ImpactWizardSAConfigAddressUi	Configuration Address 5		配置地址 5
+ImpactWizardSAConfigAddressUi	Configuration Address 6		配置地址 6
+ImpactWizardSAConfigAddressUi	Configuration Address 7		配置地址 7
+ImpactWizardSAFileGenerationSummaryUi	System ACE File Generation Summary		System ACE 文件生成摘要
+WindowTitle	System ACE File Generation Summary		System ACE 文件生成摘要
+ImpactWizardSAFileGenerationSummaryUi	You have entered following information:		您已输入以下信息：
+ImpactWizardSAFileGenerationSummaryUi	File Type:		文件类型：
+ImpactWizardSAFileGenerationSummaryUi	Device Density:		器件密度：
+ImpactWizardSAFileGenerationSummaryUi	Reserved Space:		保留空间：
+ImpactWizardSAFileGenerationSummaryUi	Total Usable Space:		总可用空间：
+ImpactWizardSAFileGenerationSummaryUi	Collection Name:		集合名称：
+ImpactWizardSAFileGenerationSummaryUi	Config Addr               Design		配置地址               设计
+ImpactWizardSAFileGenerationSummaryUi	Click "Finish" to start adding device files.		单击“完成”开始添加器件文件。
+ItemText	UCF Constraints		UCF 约束
+ItemText	Timing Constraints		时序约束
+ItemText	Clock Domains		时钟域
+ItemText	Inputs		输入
+ItemText	Outputs		输出
+ItemText	Exceptions		例外
+ItemText	Paths		路径
+ItemText	Nets		网络
+ItemText	Instances and Pins		实例与引脚
+ItemText	Operating Conditions		工作条件
+ItemText	Group Constraints		分组约束
+ItemText	Downstream Elements By Nets		按网络划分的下游单元
+ItemText	Upstream Elements By Nets		按网络划分的上游单元
+ItemText	By Instance/Hierarchy		按实例/层次结构
+ItemText	By Clock Edge		按时钟沿
+ItemText	By Through Points		按经过点
+ItemText	By Combinatorial Pins		按组合逻辑引脚
+ItemText	By DCM Outputs		按 DCM 输出
+ItemText	Miscellaneous		杂项
+ItemText	DCM Feedback		DCM 反馈
+ItemText	Time Group Based Area Group		基于时间组的区域组
+ItemText	Asynchronous Registers		异步寄存器
+ItemText	Registers to be Placed in IOBs		置于 IOB 的寄存器
+ItemText	Path tracing control		路径跟踪控制
+WindowTitle	New Project Wizard		新建工程向导
+WindowTitle	New Project Properties		新建工程属性
+TitleText	Select the device and design flow for the project		选择工程的器件和设计流程
+WindowTitle	New Project Summary		新建工程摘要
+WindowTitle	New Project EDIF		新建工程 EDIF
+TitleText	Select the input file for the project		选择工程的输入文件
+LabelText	&Input design:		输入设计(&I)：
+TitleText	Select the constraint file for the project		选择工程的约束文件
+LabelText	Con&straint file:		约束文件(&S)：
+WindowTitle	New Project		新建工程
+TitleText	Enter a name, locations, and comment for the project		输入工程名称、位置和注释
+LabelText	N&ame:		名称(&A)：
+LabelText	&Location:		位置(&L)：
+LabelText	&Working Directory:		工作目录(&W)：
+LabelText	&Description:		描述(&D)：
+TitleText	Select the type of top-level source for the project		选择工程的顶层源文件类型
+LabelText	&Top-level source type:		顶层源类型(&T)：
+LabelText	Create New Project		新建工程
+LabelText	Specify project location and type.		指定工程的位置和类型。
+MenuBar	File		文件(&F)
+MenuBar	Edit		编辑(&E)
+MenuBar	View		视图(&V)
+MenuBar	Window		窗口(&W)
+MenuBar	Layout		布局(&L)
+MenuBar	Help		帮助(&H)
+WindowTitle	New		新建
+WindowTitle	Tip of the Day		每日提示
+WindowTitle	Move to Library		移至库
+WindowTitle	Query Dialog		查询对话框
+WindowTitle	Project Browser		工程浏览器
+WindowTitle	Standard		标准
+WindowTitle	Edit		编辑
+WindowTitle	Window		窗口
+WindowTitle	Tcl Console		Tcl 控制台
+WindowTitle	Errors		错误
+WindowTitle	Warnings		警告
+WindowTitle	Clip Host		Clip 宿主
+QDialogButtonBox	OK		确定
+QDialogButtonBox	Cancel		取消
+QDialogButtonBox	Yes		是
+QDialogButtonBox	No		否
+QDialogButtonBox	Apply		应用
+QDialogButtonBox	Reset		重置
+QDialogButtonBox	Help		帮助
+QDialogButtonBox	Close		关闭
+QDialogButtonBox	Save		保存
+QDialogButtonBox	Discard		放弃
+QDialogButtonBox	Abort		中止
+QDialogButtonBox	Retry		重试
+QDialogButtonBox	Ignore		忽略
+QDialogButtonBox	Restore Defaults		恢复默认值
+QDialogButtonBox	&Cancel		取消(&C)
+QDialogButtonBox	&Yes		是(&Y)
+QDialogButtonBox	&No		否(&N)
+QDialogButtonBox	&Apply		应用(&A)
+QDialogButtonBox	&Reset		重置(&R)
+QDialogButtonBox	&Help		帮助(&H)
+QDialogButtonBox	&Close		关闭(&C)
+QDialogButtonBox	&Save		保存(&S)
+QDialogButtonBox	&Discard		放弃(&D)
+QDialogButtonBox	&Abort		中止(&A)
+QDialogButtonBox	&Retry		重试(&R)
+QDialogButtonBox	&Ignore		忽略(&I)
+QDialogButtonBox	Apply to All		全部应用
+QDialogButtonBox	Save All		全部保存
+QDialogButtonBox	N&ext >		下一步(&E) >
+QDialogButtonBox	< &Back		上一步(&B)
+QDialogButtonBox	&Finish		完成(&F)
+QMessageBox	OK		确定
+QMessageBox	Cancel		取消
+QMessageBox	Yes		是
+QMessageBox	No		否
+QMessageBox	Apply		应用
+QMessageBox	Reset		重置
+QMessageBox	Help		帮助
+QMessageBox	Close		关闭
+QMessageBox	Save		保存
+QMessageBox	Discard		放弃
+QMessageBox	Abort		中止
+QMessageBox	Retry		重试
+QMessageBox	Ignore		忽略
+QMessageBox	Restore Defaults		恢复默认值
+QMessageBox	&OK		确定(&O)
+QMessageBox	&Cancel		取消(&C)
+QMessageBox	&Yes		是(&Y)
+QMessageBox	&No		否(&N)
+QMessageBox	&Apply		应用(&A)
+QMessageBox	&Reset		重置(&R)
+QMessageBox	&Help		帮助(&H)
+QMessageBox	&Close		关闭(&C)
+QMessageBox	&Save		保存(&S)
+QMessageBox	&Discard		放弃(&D)
+QMessageBox	&Abort		中止(&A)
+QMessageBox	&Retry		重试(&R)
+QMessageBox	&Ignore		忽略(&I)
+QMessageBox	Apply to All		全部应用
+QMessageBox	Save All		全部保存
+QMessageBox	N&ext >		下一步(&E) >
+QMessageBox	< &Back		上一步(&B)
+QMessageBox	&Finish		完成(&F)
+QWizard	OK		确定
+QWizard	Yes		是
+QWizard	No		否
+QWizard	Apply		应用
+QWizard	Reset		重置
+QWizard	Help		帮助
+QWizard	Close		关闭
+QWizard	Save		保存
+QWizard	Discard		放弃
+QWizard	Abort		中止
+QWizard	Retry		重试
+QWizard	Ignore		忽略
+QWizard	Restore Defaults		恢复默认值
+QWizard	&OK		确定(&O)
+QWizard	&Cancel		取消(&C)
+QWizard	&Yes		是(&Y)
+QWizard	&No		否(&N)
+QWizard	&Apply		应用(&A)
+QWizard	&Reset		重置(&R)
+QWizard	&Close		关闭(&C)
+QWizard	&Save		保存(&S)
+QWizard	&Discard		放弃(&D)
+QWizard	&Abort		中止(&A)
+QWizard	&Retry		重试(&R)
+QWizard	&Ignore		忽略(&I)
+QWizard	Apply to All		全部应用
+QWizard	Save All		全部保存
+QWizard	N&ext >		下一步(&E) >
+QInputDialog	OK		确定
+QInputDialog	Cancel		取消
+QInputDialog	Yes		是
+QInputDialog	No		否
+QInputDialog	Apply		应用
+QInputDialog	Reset		重置
+QInputDialog	Help		帮助
+QInputDialog	Close		关闭
+QInputDialog	Save		保存
+QInputDialog	Discard		放弃
+QInputDialog	Abort		中止
+QInputDialog	Retry		重试
+QInputDialog	Ignore		忽略
+QInputDialog	Restore Defaults		恢复默认值
+QInputDialog	&OK		确定(&O)
+QInputDialog	&Cancel		取消(&C)
+QInputDialog	&Yes		是(&Y)
+QInputDialog	&No		否(&N)
+QInputDialog	&Apply		应用(&A)
+QInputDialog	&Reset		重置(&R)
+QInputDialog	&Help		帮助(&H)
+QInputDialog	&Close		关闭(&C)
+QInputDialog	&Save		保存(&S)
+QInputDialog	&Discard		放弃(&D)
+QInputDialog	&Abort		中止(&A)
+QInputDialog	&Retry		重试(&R)
+QInputDialog	&Ignore		忽略(&I)
+QInputDialog	Apply to All		全部应用
+QInputDialog	Save All		全部保存
+QInputDialog	N&ext >		下一步(&E) >
+QInputDialog	< &Back		上一步(&B)
+QInputDialog	&Finish		完成(&F)
+QFileDialog	Look in:		查找范围：
+QFileDialog	File name:		文件名：
+QFileDialog	Files of type:		文件类型：
+QFileDialog	File &name:		文件名(&N)：
+QFileDialog	Files of &type:		文件类型(&T)：
+QFileDialog	Look &in:		查找范围(&I)：
+QFileDialog	Open		打开
+QFileDialog	&Open		打开(&O)
+QFileDialog	Save		保存
+QFileDialog	&Save		保存(&S)
+QFileDialog	&Cancel		取消(&C)
+QFileDialog	Cancel		取消
+QFileDialog	Back		后退
+QFileDialog	Up		向上
+QFileDialog	New Folder		新建文件夹
+QFileDialog	Create New Folder		新建文件夹
+QFileDialog	Favorites		收藏夹
+QFileDialog	My Recent Documents		最近使用的文档
+QFileDialog	Desktop		桌面
+QFileDialog	My Documents		我的文档
+QFileDialog	My Computer		我的电脑
+QFileDialog	My Network Places		网上邻居
+QFileDialog	Parent Directory		上级目录
+QFileDialog	List View		列表视图
+QFileDialog	Detail View		详细视图
+QFileDialog	Name		名称
+QFileDialog	Size		大小
+QFileDialog	Type		类型
+QFileDialog	Date Modified		修改日期
+QFileDialog	All Files (*)		所有文件 (*)
+Gui::Clip::Dialog	&Help		帮助(&H)
+MessageBoxText	Do you want the system to automatically create and save a project file for you?		是否要让系统自动为您创建并保存工程文件？
+LabelText	No Processes Running		没有正在运行的进程
+LabelText	Design Utilities		设计实用工具
+LabelText	Hierarchy		层次结构
+LabelText	Project Summary		工程摘要
+ButtonText	No Processes Running		没有正在运行的进程
+LineText	No Processes Running		没有正在运行的进程
+TextEditText	No Processes Running		没有正在运行的进程
+StatusText	No Processes Running		没有正在运行的进程
+TitleText	Design Utilities		设计实用工具
+TitleText	Hierarchy		层次结构
+TitleText	Project Summary		工程摘要
+TabText	Design Utilities		设计实用工具
+TabText	Hierarchy		层次结构
+ItemText	Boundary Scan		边界扫描
+ItemText	Create PROM File (PROM File Formatter)		创建 PROM 文件 (PROM 文件格式化器)
+ItemText	Create PROM File		创建 PROM 文件
+ItemText	Hierarchy		层次结构
+ItemText	Design Utilities		设计实用工具
+ItemText	Device:		器件：
+ItemText	Project:		工程：

@@ -39,6 +39,24 @@ bash ~/.local/share/ise-zh/uninstall.sh
 
 回滚后删除补丁目录与三个中文入口，并恢复安装前的 `~/.dmrc` 与 `~/.config/user-dirs.locale`。
 
+
+## 中英对照版（独立补丁）
+
+另有中英对照版本，界面显示为 `中文 (English)`，例如 `文件 (File)`、`编辑 (Edit)`、`新建工程 (New Project)`、`确定 (OK)`。它与纯中文版完全独立、可同时安装：
+
+- 安装目录：`~/.local/share/ise-zh-bilingual`
+- 桌面入口：`Xilinx ISE 中英对照版`、`iMPACT 中英对照版`、`ChipScope Analyzer 中英对照版`
+- 不修改 `~/.dmrc` 与 `~/.config/user-dirs.locale`（不改变 GNOME 语言），卸载不影响纯中文版
+- 下载：[ISE147-zh-CN-1.2.4-bilingual.tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4-bilingual/ISE147-zh-CN-1.2.4-bilingual.tar.gz) / [.zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4-bilingual/ISE147-zh-CN-1.2.4-bilingual.zip)
+- SHA-256：`b1a0e15ac8dc6f000a6b688d51d866a44b68e02ab88019184512048d22fa0c08`（tar.gz）、`4248ba5f6d96a92edf231ac434f247aaee96022c6eb39bb39b58be6f5400f1cd`（zip）
+
+```bash
+tar xzf ISE147-zh-CN-1.2.4-bilingual.tar.gz
+cd ISE147-zh-CN-1.2.4-bilingual
+bash 一键安装.sh      # 安装
+bash 一键回滚.sh      # 回滚
+```
+
 ## 特性
 
 - **Project Navigator**：主窗口菜单栏、工具栏、欢迎页、新建工程向导、工程摘要页、首选项、“在文件中查找”、工程提示、层次结构/设计实用工具/约束树等。

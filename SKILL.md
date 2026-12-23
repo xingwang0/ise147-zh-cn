@@ -40,6 +40,10 @@ bash 一键安装.sh
 
 The installer returns 0 on success, copies the overlay to `~/.local/share/ise-zh`, creates three Chinese desktop entries, sets `~/.dmrc` to `Language=zh_CN.utf8` and `~/.config/user-dirs.locale` to `zh_CN`, and backs up the original config. If the GNOME panel is still English, log out and log back in.
 
+## Bilingual variant
+
+A separate `中文 (English)` bilingual edition lives in `ISE147-zh-CN-1.2.4-bilingual/` (Release `v1.2.4-bilingual`). It installs to `~/.local/share/ise-zh-bilingual` with its own desktop entries and does not modify GNOME language settings, so it can coexist with the pure Chinese patch.
+
 ## Rollback
 
 ```bash
