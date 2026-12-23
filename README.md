@@ -1,18 +1,18 @@
 # ISE 14.7 简体中文界面补丁（Project Navigator / iMPACT / ChipScope Analyzer）
 
-**Xilinx ISE 14.7 简体中文汉化补丁**：为 CentOS 6 x86_64 虚拟机里的 ISE 14.7 图形界面提供简体中文显示，支持 **Project Navigator**、**iMPACT** 与 **ChipScope Pro Analyzer**，并附带 GNOME 桌面中文会话配置。一键安装、一键回滚，**不修改 License、下载线/USB 驱动、综合/实现/仿真编译链及任何原 ISE 文件**。
+**Xilinx ISE 14.7 简体中文汉化补丁**：为 RHEL 6 / CentOS 6 / Oracle Linux 6 等 RHEL 6 代 x86_64 镜像里的 ISE 14.7 图形界面提供简体中文显示，支持 **Project Navigator**、**iMPACT** 与 **ChipScope Pro Analyzer**，并附带 GNOME 桌面中文会话配置。一键安装、一键回滚，**不修改 License、下载线/USB 驱动、综合/实现/仿真编译链及任何原 ISE 文件**。
 
-- 最新发布与下载：[Releases v1.2.3](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3)
+- 最新发布与下载：[Releases v1.2.4](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.4)
 - 给 AI Agent 的使用说明：[SKILL.md](SKILL.md) · [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt)
 - 许可证：MIT（与 Xilinx / AMD 无关，不包含任何 Xilinx 二进制文件）
 
 ## 一键安装
 
-下载 Release 里的 `ISE147-zh-CN-1.2.3.tar.gz`（或 `dist/` 下同名文件）后在虚拟机中执行：
+下载 Release 里的 `ISE147-zh-CN-1.2.4.tar.gz`（或 `dist/` 下同名文件）后在虚拟机中执行：
 
 ```bash
-tar xzf ISE147-zh-CN-1.2.3.tar.gz
-cd ISE147-zh-CN-1.2.3
+tar xzf ISE147-zh-CN-1.2.4.tar.gz
+cd ISE147-zh-CN-1.2.4
 bash 一键安装.sh
 ```
 
@@ -27,7 +27,7 @@ bash 一键安装.sh
 ## 一键回滚
 
 ```bash
-cd ISE147-zh-CN-1.2.3
+cd ISE147-zh-CN-1.2.4
 bash 一键回滚.sh
 ```
 
@@ -65,11 +65,12 @@ bash ~/.local/share/ise-zh/uninstall.sh
 - `~/.dmrc` 的 `Language` 字段与 `~/.config/user-dirs.locale`（用于桌面中文，回滚时自动恢复）
 - 启动中文 GUI 时通过入口脚本临时设置 `LD_PRELOAD` / `JAVA_TOOL_OPTIONS`，不影响普通命令行环境
 
-安装脚本会核对目标 ISE 关键文件的 SHA-256；不匹配时默认拒绝安装。
+安装脚本会检查 x86_64 架构、ISE 14.7 关键文件与 Qt4 ABI 符号；不同镜像/构建导致哈希不同但 ABI 正常时自动进入兼容模式；与已验证样本逐字节一致的检查可通过 `--strict` 强制。
 
 ## 环境要求
 
-- CentOS 6 x86_64 虚拟机中的 Xilinx ISE 14.7（已核对 `_pn`、`libQt_Core.so` 哈希）
+- **任意 RHEL 6 / CentOS 6 / Oracle Linux 6 等 RHEL 6 代 x86_64 系统镜像**，其上安装 Xilinx ISE 14.7（Qt4 Linux 构建）；不绑定某一具体虚拟机镜像
+- 安装前自动检查 x86_64、ISE 14.7 与 Qt4 ABI 符号；与已验证样本哈希不同但 ABI 正常时自动进入兼容模式；`--strict` 可要求逐字节一致，`--check-only` 只检查不安装，`--ise-ds DIR` 支持非默认 ISE 路径
 - 系统具有中文字体（文泉驿正黑 / AR PL UMing 等）
 - 支持 `zh_CN.utf8` locale（脚本会自动检测）
 - Analyzer 的 Java 代理以 Java 6 为目标编译，运行于 ISE 自带 Java 6 JRE
@@ -85,7 +86,7 @@ bash ~/.local/share/ise-zh/uninstall.sh
 ## 目录结构
 
 ```
-ISE147-zh-CN-1.2.3/
+ISE147-zh-CN-1.2.4/
 ├── 一键安装.sh / 一键回滚.sh
 ├── install.sh / uninstall.sh
 ├── 使用说明.txt / README.txt
@@ -96,9 +97,9 @@ ISE147-zh-CN-1.2.3/
 
 ## 搜索关键词 / Keywords
 
-**中文**：ISE 14.7 汉化、ISE 中文补丁、Xilinx ISE 简体中文、Project Navigator 汉化、iMPACT 中文、ChipScope Analyzer 汉化、FPGA 开发工具汉化、CentOS 6 ISE 中文界面、ISE 14.7 中文版、Vivado 之前的 ISE 汉化、一键安装、一键回滚。
+**中文**：ISE 14.7 汉化、CentOS 6 镜像、Oracle Linux 6 ISE 中文、RHEL 6 ISE 汉化、ISE 中文补丁、Xilinx ISE 简体中文、Project Navigator 汉化、iMPACT 中文、ChipScope Analyzer 汉化、FPGA 开发工具汉化、CentOS 6 ISE 中文界面、ISE 14.7 中文版、Vivado 之前的 ISE 汉化、一键安装、一键回滚。
 
-**English**: Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN patch, Project Navigator Chinese UI, iMPACT Chinese, ChipScope Analyzer Chinese, FPGA tool localization, CentOS 6 ISE Chinese, Qt4 translation overlay, Java Swing localization, one-click install, rollback, non-destructive.
+**English**: RHEL 6 / Oracle Linux 6 ISE localization, Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN patch, Project Navigator Chinese UI, iMPACT Chinese, ChipScope Analyzer Chinese, FPGA tool localization, CentOS 6 ISE Chinese, Qt4 translation overlay, Java Swing localization, one-click install, rollback, non-destructive.
 
 ## 给 AI Agent / 自动化使用
 
@@ -124,7 +125,7 @@ Claude Code 也可以用插件市场（根目录 `SKILL.md` 按单技能插件�
 - [`SKILL.md`](SKILL.md)：标准 Agent Skill 入口（YAML frontmatter + 可执行步骤），适合支持 `SKILL.md` 的 Agent 运行时直接加载。
 - [`AGENTS.md`](AGENTS.md)：仓库级 Agent 指令，说明目标环境、校验命令与安全约束。
 - [`llms.txt`](llms.txt)：LLM 友好的仓库摘要与链接索引。
-- Release 资产：`ISE147-zh-CN-1.2.3.tar.gz`、`.zip` 与 `SHA256SUMS.txt`。
+- Release 资产：`ISE147-zh-CN-1.2.4.tar.gz`、`.zip` 与 `SHA256SUMS.txt`。
 - DeepSeek Harness（dsh）插件清单：`package.json` 声明 `dsh.bundle`，`cordis.patch.yml` + `index.js` 将本仓库的 `SKILL.md` 注册为 `ise147-zh-cn` skill（`category: skill`），可由 dsh 客户端/插件市场安装与检索。
 - Claude 插件清单：`.claude-plugin/plugin.json`；插件市场清单：`.claude-plugin/marketplace.json`。
 
@@ -135,8 +136,8 @@ Agent 处理“ISE 14.7 汉化 / Project Navigator 中文 / iMPACT 中文 / Chip
 `dist/SHA256SUMS.txt`：
 
 ```
-542f6a15463e630ee7cc5210e25fa8c4d7bc1dc26f67fdd2d8c6acc63a41512d  ISE147-zh-CN-1.2.3.tar.gz
-a4b95ec0e4b968c3fb7ff79a7c787fd28d8f82d0faa2fa0ce035b54cb4b96691  ISE147-zh-CN-1.2.3.zip
+6e803a1d00d0de25656291966ef3fb246385e1a59e50cfabd970e1242d0cccd9  ISE147-zh-CN-1.2.4.tar.gz
+90af9b3f12e072d8d4e0b9cef50de7660faf5283cee731071ad9abf80a0259ec  ISE147-zh-CN-1.2.4.zip
 ```
 
 包内文件可用 `sha256sum -c SHA256SUMS` 校验。Release 页面建议同时下载 `SHA256SUMS.txt` 并执行 `sha256sum -c SHA256SUMS.txt`。

@@ -1,4 +1,4 @@
-Xilinx ISE 14.7 简体中文图形界面补丁 1.2.3
+Xilinx ISE 14.7 简体中文图形界面补丁 1.2.4
 ==========================================
 
 一、这是什么
@@ -22,12 +22,16 @@ Xilinx ISE 14.7 简体中文图形界面补丁 1.2.3
 
 二、安装
 --------
-环境要求：CentOS 6 x86_64 虚拟机中的 ISE 14.7（_pn 与 libQt_Core.so 哈希需匹配）。
+环境要求：任意 RHEL 6 / CentOS 6 / Oracle Linux 6 等 RHEL 6 代 x86_64 系统镜像，
+其上安装有 Xilinx ISE 14.7（Qt4 Linux 构建）。不绑定某一具体虚拟机镜像。
+安装时会检查 x86_64、ISE 14.7 文件与 Qt4 ABI 符号；与已验证样本哈希不同时
+自动进入兼容模式并给出提示；加 --strict 才要求逐字节一致。
+可用 --ise-ds 指定非默认的 ISE_DS 路径，--check-only 只检查不安装。
 
 1. 将补丁包解压，例如：
-   mkdir -p ~/zhpkg && tar xzf ISE147-zh-CN-1.2.3.tar.gz -C ~/zhpkg
+   mkdir -p ~/zhpkg && tar xzf ISE147-zh-CN-1.2.4.tar.gz -C ~/zhpkg
 2. 安装（无需 root）：
-   bash ~/zhpkg/ISE147-zh-CN-1.2.3/install.sh
+   bash ~/zhpkg/ISE147-zh-CN-1.2.4/install.sh
    默认装到 ~/.local/share/ise-zh；也可加 --prefix /自定义/目录。
 3. 桌面上会出现三个中文入口：
    “Xilinx ISE 中文版”“iMPACT 中文版”“ChipScope Analyzer 中文版”。
@@ -69,6 +73,8 @@ README.txt                本说明
   只替换词典中精确匹配的文本，并支持“保存对工程 … 的更改”这类动态句式；
   翻译后自动切换为系统中文字体，避免方块字。
 - GNOME：仅用户级修改 ~/.dmrc 的 Language 字段与 user-dirs.locale，不改系统文件，卸载时恢复原值。
+- 任意 RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 镜像：不按镜像 ID 绑定；
+  默认走“架构 + Qt4 ABI 符号”兼容检查（verify 哈希仅作样本比对），可选 --strict。
 - 当前 Qt 词典 1960 条；Java 词典 55 条。
 - 消息框：拦截 QMessageBox::setText，对词典中登记的整句消息做精确替换。
 - 硬编码控件：拦截 QLabel/QPushButton 构造与 setText、QTreeWidgetItem::setData、

@@ -4,7 +4,13 @@
 
 SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
 ROOT=$(cd "$(dirname "$SELF")/.." && pwd)
-ISE_DS="${ISE_ZH_ISE_DS:-/opt/Xilinx/14.7/ISE_DS}"
+if [ -n "${ISE_ZH_ISE_DS:-}" ]; then
+  ISE_DS="$ISE_ZH_ISE_DS"
+elif [ -f "$ROOT/ise-ds-location" ]; then
+  ISE_DS=$(cat "$ROOT/ise-ds-location")
+else
+  ISE_DS="/opt/Xilinx/14.7/ISE_DS"
+fi
 PN="$ISE_DS/ISE/bin/lin64/_pn"
 
 if [ ! -x "$PN" ]; then

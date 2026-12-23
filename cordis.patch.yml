@@ -5,7 +5,7 @@
 # `ise147-zh-cn` skill on `ctx.skills`.
 #
 # The skill body is the repository's own `SKILL.md`; the installable overlay
-# (ISE147-zh-CN-1.2.3/) and Release archives stay in this package. Nothing is
+# (ISE147-zh-CN-1.2.4/) and Release archives stay in this package. Nothing is
 # copied into `$DSH_HOME/skills`, so upgrading this plugin upgrades the skill.
 #
 # Turn the plugin off in the profile's own cordis.patch.yml with:

@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-`xingwang0/ise147-zh-cn` is a non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 (Project Navigator / iMPACT / ChipScope Pro Analyzer) on CentOS 6 x86_64, with one-click install and rollback.
+`xingwang0/ise147-zh-cn` is a non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 (Project Navigator / iMPACT / ChipScope Pro Analyzer) on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image, with one-click install and rollback.
 
 ## Entry points
 
@@ -10,14 +10,14 @@
 - DeepSeek Harness / dsh bundle: `package.json` (`dsh.bundle`), `cordis.patch.yml`, `index.js`
 - Claude plugin manifest: `.claude-plugin/plugin.json`; marketplace manifest: `.claude-plugin/marketplace.json`
 - Human guide: `README.md`
-- Download artifacts: `dist/ISE147-zh-CN-1.2.3.tar.gz`, `dist/ISE147-zh-CN-1.2.3.zip`, `dist/SHA256SUMS.txt`
-- Release: https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3
+- Download artifacts: `dist/ISE147-zh-CN-1.2.4.tar.gz`, `dist/ISE147-zh-CN-1.2.4.zip`, `dist/SHA256SUMS.txt`
+- Release: https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.4
 
 ## Install / rollback commands
 
 ```bash
-tar xzf ISE147-zh-CN-1.2.3.tar.gz
-cd ISE147-zh-CN-1.2.3
+tar xzf ISE147-zh-CN-1.2.4.tar.gz
+cd ISE147-zh-CN-1.2.4
 bash 一键安装.sh
 bash 一键回滚.sh
 ```

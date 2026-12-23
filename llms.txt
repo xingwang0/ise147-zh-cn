@@ -1,6 +1,6 @@
 # ISE 14.7 简体中文界面补丁 (ise147-zh-cn)
 
-> Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on CentOS 6 x86_64. Localizes Project Navigator, iMPACT, and ChipScope Pro Analyzer GUIs plus the GNOME desktop, with one-click install and rollback. Does not modify License files, cable drivers, or the compile toolchain.
+> Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image. Localizes Project Navigator, iMPACT, and ChipScope Pro Analyzer GUIs plus the GNOME desktop, with one-click install and rollback. Does not modify License files, cable drivers, or the compile toolchain.
 
 ## Key links
 
@@ -8,16 +8,16 @@
 - [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
 - [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)
 - [DeepSeek Harness (dsh) bundle](https://github.com/xingwang0/ise147-zh-cn/blob/main/package.json) (`cordis.patch.yml` + `index.js`, category: skill)
-- [Release v1.2.3](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3)
-- [Download tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.tar.gz)
-- [Download zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.zip)
-- [SHA256SUMS.txt](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/SHA256SUMS.txt)
+- [Release v1.2.4](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.4)
+- [Download tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/ISE147-zh-CN-1.2.4.tar.gz)
+- [Download zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/ISE147-zh-CN-1.2.4.zip)
+- [SHA256SUMS.txt](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/SHA256SUMS.txt)
 
 ## Install
 
 ```bash
-tar xzf ISE147-zh-CN-1.2.3.tar.gz
-cd ISE147-zh-CN-1.2.3
+tar xzf ISE147-zh-CN-1.2.4.tar.gz
+cd ISE147-zh-CN-1.2.4
 bash 一键安装.sh
 ```
 

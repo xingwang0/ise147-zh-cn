@@ -1,9 +1,10 @@
 #!/bin/bash
 # ISE 14.7 简体中文补丁 —— 一键安装
+# 适用于任意 RHEL/CentOS/Oracle Linux 6 x86_64 镜像上的 ISE 14.7；
 # 不修改 License、下载线/USB 驱动、综合/实现/仿真编译链及任何原 ISE 文件。
 HERE=$(cd "$(dirname "$0")" && pwd)
 echo "============================================================"
-echo "  ISE 14.7 简体中文界面补丁 1.2.3 —— 一键安装"
+echo "  ISE 14.7 简体中文界面补丁 1.2.4 —— 一键安装"
 echo "  Project Navigator / iMPACT / ChipScope Analyzer"
 echo "============================================================"
 bash "$HERE/install.sh" "$@"

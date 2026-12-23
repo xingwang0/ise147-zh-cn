@@ -1,15 +1,15 @@
 ---
 name: ise147-zh-cn
-description: Install, verify, or roll back the Simplified Chinese UI patch for Xilinx ISE 14.7 (Project Navigator, iMPACT, ChipScope Pro Analyzer) on CentOS 6 x86_64 virtual machines. Use when the user asks for ISE 14.7 汉化 / 中文界面 / 中文补丁 / Project Navigator 汉化 / iMPACT 中文 / ChipScope Analyzer 汉化, or needs one-click install/rollback with GNOME desktop Chinese and no changes to License, drivers, or the compile toolchain.
+description: Install, verify, or roll back the Simplified Chinese UI patch for Xilinx ISE 14.7 (Project Navigator, iMPACT, ChipScope Pro Analyzer) on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image with ISE 14.7 installed (not tied to one VM image). Use when the user asks for ISE 14.7 汉化 / 中文界面 / 中文补丁 / Project Navigator 汉化 / iMPACT 中文 / ChipScope Analyzer 汉化, or needs one-click install/rollback with GNOME desktop Chinese and no changes to License, drivers, or the compile toolchain.
 license: MIT
 metadata:
-  version: 1.2.3
+  version: 1.2.4
   tags: [xilinx-ise, fpga, chinese-localization, zh-cn, centos6, qt4, java-swing]
 ---
 
 # ISE 14.7 简体中文界面补丁（ise147-zh-cn）
 
-Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on CentOS 6 x86_64. It localizes the GUI of **Project Navigator**, **iMPACT**, and **ChipScope Pro Analyzer**, switches the GNOME session language to `zh_CN.utf8`, and provides one-click install/rollback. It never modifies License files, cable drivers, or the synthesis/implementation/simulation toolchain.
+Non-destructive Simplified Chinese UI overlay for Xilinx ISE 14.7 on any RHEL 6 / CentOS 6 / Oracle Linux 6 x86_64 image. It localizes the GUI of **Project Navigator**, **iMPACT**, and **ChipScope Pro Analyzer**, switches the GNOME session language to `zh_CN.utf8`, and provides one-click install/rollback across RHEL 6-era x86_64 images (compatibility checked by architecture + Qt4 ABI, not by a single image hash). It never modifies License files, cable drivers, or the synthesis/implementation/simulation toolchain.
 
 ## When to use
 
@@ -24,17 +24,17 @@ Do not use it for PlanAhead, Core Generator, XPower, FPGA Editor, Vivado, or non
 
 ## Quick start
 
-Release: `https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.3`
+Release: `https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.4`
 
 ```bash
 # Download and verify
-curl -L -O https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/ISE147-zh-CN-1.2.3.tar.gz
-curl -L -O https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.3/SHA256SUMS.txt
+curl -L -O https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/ISE147-zh-CN-1.2.4.tar.gz
+curl -L -O https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt
 
 # Install
-tar xzf ISE147-zh-CN-1.2.3.tar.gz
-cd ISE147-zh-CN-1.2.3
+tar xzf ISE147-zh-CN-1.2.4.tar.gz
+cd ISE147-zh-CN-1.2.4
 bash 一键安装.sh
 ```
 
@@ -43,7 +43,7 @@ The installer returns 0 on success, copies the overlay to `~/.local/share/ise-zh
 ## Rollback
 
 ```bash
-cd ISE147-zh-CN-1.2.3
+cd ISE147-zh-CN-1.2.4
 bash 一键回滚.sh
 # or, after the package folder is gone:
 bash ~/.local/share/ise-zh/uninstall.sh
