@@ -170,9 +170,50 @@ cp -f "$HOME/Desktop/ChipScope Analyzer 中英对照版.desktop" "$HOME/.local/s
 
 printf '%s\n' "$PREFIX" > "$HOME/.config/ise-zh-bilingual.location"
 
-echo "说明：本中英对照版不修改 GNOME 会话语言（.dmrc / user-dirs.locale），"
-echo "      可与之前的纯中文版补丁独立共存；桌面面板语言由系统或纯中文版决定。"
-echo "已安装（中英对照版）：$PREFIX（与纯中文版本独立）"
+# 与纯中文版相同的方案：将 GNOME 桌面会话语言设为简体中文，使顶部面板
+# （Applications/Places/System -> 应用程序/位置/系统）与系统桌面图标名称显示中文。
+# 使用本版独立备份文件；若 .dmrc / user-dirs.locale 已是 zh_CN，则不覆盖也不记录改动。
+if locale -a 2>/dev/null | grep -qiE '^zh_CN\.utf-?8$'; then
+  DMRC="$HOME/.dmrc"
+  BK="$HOME/.config/ise-zh-bilingual-dmrc.bak"
+  CR="$HOME/.config/ise-zh-bilingual-dmrc.created"
+  AL="$HOME/.config/ise-zh-bilingual-dmrc.already"
+  if [ -f "$DMRC" ] && grep -qE '^Language=zh_CN\.(utf8|UTF-8)$' "$DMRC"; then
+    : > "$AL"
+    echo "GNOME 桌面会话语言已是简体中文，无需修改。"
+  elif [ -f "$DMRC" ]; then
+    [ -f "$BK" ] || cp -f "$DMRC" "$BK"
+    if grep -q '^Language=' "$DMRC"; then
+      sed -i 's/^Language=.*/Language=zh_CN.utf8/' "$DMRC"
+    elif grep -q '^\[Desktop\]' "$DMRC"; then
+      sed -i '/^\[Desktop\]/a Language=zh_CN.utf8' "$DMRC"
+    else
+      printf '\n[Desktop]\nLanguage=zh_CN.utf8\n' >> "$DMRC"
+    fi
+    echo "已将 GNOME 桌面会话语言设为简体中文（注销并重新登录后，顶部面板与桌面图标名称显示中文）。"
+  else
+    printf '[Desktop]\nLanguage=zh_CN.utf8\n' > "$DMRC"
+    : > "$CR"
+    echo "已将 GNOME 桌面会话语言设为简体中文（注销并重新登录后，顶部面板与桌面图标名称显示中文）。"
+  fi
+  UD="$HOME/.config/user-dirs.locale"
+  UDBK="$HOME/.config/ise-zh-bilingual-userdirs.bak"
+  UDCR="$HOME/.config/ise-zh-bilingual-userdirs.created"
+  UDAL="$HOME/.config/ise-zh-bilingual-userdirs.already"
+  if [ -f "$UD" ] && [ "$(tr -d '[:space:]' < "$UD" 2>/dev/null)" = "zh_CN" ]; then
+    : > "$UDAL"
+  elif [ -f "$UD" ]; then
+    [ -f "$UDBK" ] || cp -f "$UD" "$UDBK"
+    printf 'zh_CN\n' > "$UD"
+  else
+    printf 'zh_CN\n' > "$UD"
+    : > "$UDCR"
+  fi
+else
+  echo "提示：系统未安装 zh_CN.UTF-8 locale，未修改 GNOME 会话语言；三个 ISE 程序的中英对照界面仍可使用。"
+fi
+
+echo "已安装（中英对照版）：$PREFIX（与纯中文版独立）"
 echo "已创建启动入口：桌面上的“Xilinx ISE 中英对照版”“iMPACT 中英对照版”“ChipScope Analyzer 中英对照版”"
 echo "原英文入口 ise / impact / analyzer 与命令行工具未被修改。"
 echo "卸载：bash \"$PREFIX/uninstall.sh\"（或重新运行补丁包内的 uninstall.sh）"

@@ -46,9 +46,9 @@ bash ~/.local/share/ise-zh/uninstall.sh
 
 - 安装目录：`~/.local/share/ise-zh-bilingual`
 - 桌面入口：`Xilinx ISE 中英对照版`、`iMPACT 中英对照版`、`ChipScope Analyzer 中英对照版`
-- 不修改 `~/.dmrc` 与 `~/.config/user-dirs.locale`（不改变 GNOME 语言），卸载不影响纯中文版
+- GNOME 桌面（顶部面板与系统桌面图标）沿用纯中文版方案切换为中文；语言配置使用本版独立备份，不覆盖纯中文版，卸载只恢复本版修改
 - 下载：[ISE147-zh-CN-1.2.4-bilingual.tar.gz](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4-bilingual/ISE147-zh-CN-1.2.4-bilingual.tar.gz) / [.zip](https://github.com/xingwang0/ise147-zh-cn/releases/download/v1.2.4-bilingual/ISE147-zh-CN-1.2.4-bilingual.zip)
-- SHA-256：`b1a0e15ac8dc6f000a6b688d51d866a44b68e02ab88019184512048d22fa0c08`（tar.gz）、`4248ba5f6d96a92edf231ac434f247aaee96022c6eb39bb39b58be6f5400f1cd`（zip）
+- SHA-256：`e24096daff4a7fb30fd566591b445233c507a619520076d12781bf50defaf68f`（tar.gz）、`cb4116164266e7401934d54ffc5e84c12a04e7e86502c7a86634a7cef172af95`（zip）
 
 ```bash
 tar xzf ISE147-zh-CN-1.2.4-bilingual.tar.gz

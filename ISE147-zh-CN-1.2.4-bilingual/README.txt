@@ -14,8 +14,12 @@ ChipScope Pro Analyzer。
 - 安装目录：~/.local/share/ise-zh-bilingual
 - 状态文件：~/.config/ise-zh-bilingual.location
 - 桌面/菜单入口：Xilinx ISE 中英对照版、iMPACT 中英对照版、ChipScope Analyzer 中英对照版
-- 不修改 ~/.dmrc 与 ~/.config/user-dirs.locale（不改变 GNOME 桌面语言），
-  因此可与之前的纯中文版补丁同时安装、互不覆盖；卸载本版不会影响纯中文版。
+- GNOME 桌面（顶部面板与系统桌面图标）：完全沿用纯中文版的方案，将 ~/.dmrc 的
+  Language 设为 zh_CN.utf8、~/.config/user-dirs.locale 设为 zh_CN，重新登录后顶部面板
+  显示“应用程序 / 位置 / 系统”，桌面显示“计算机 / ise 的主文件夹 / 回收站”。
+  三个 ISE 程序界面仍为“中文 (English)”中英对照。
+- 语言配置使用本版独立备份名；若安装时系统已是 zh_CN（例如已装纯中文版），则不改动也不备份，
+  因此可与纯中文版同时安装；卸载本版只恢复自己修改过的语言配置，不影响纯中文版文件。
 
 二、安装与回滚
 --------------

@@ -1,5 +1,5 @@
 #!/bin/bash
-# 卸载 ISE 14.7 中英对照界面补丁（独立于纯中文版，不触碰其文件与语言配置）。
+# 卸载 ISE 14.7 中英对照界面补丁（独立于纯中文版，不触碰其文件；恢复本版修改的 GNOME 语言配置）。
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd)
 PREFIX=""
@@ -31,6 +31,23 @@ rm -f "$HOME/Desktop/Xilinx ISE 中英对照版.desktop" "$HOME/.local/share/app
       "$HOME/Desktop/iMPACT 中英对照版.desktop" "$HOME/.local/share/applications/xilinx-impact-bilingual.desktop" \
       "$HOME/Desktop/ChipScope Analyzer 中英对照版.desktop" "$HOME/.local/share/applications/xilinx-analyzer-bilingual.desktop"
 [ -f "$HOME/.config/ise-zh-bilingual.location" ] && rm -f "$HOME/.config/ise-zh-bilingual.location"
+# 恢复安装前的 GNOME 会话语言配置（仅当由本版修改或创建时；已是 zh_CN 时不做恢复）。
+if [ -f "$HOME/.config/ise-zh-bilingual-dmrc.bak" ]; then
+  cp -f "$HOME/.config/ise-zh-bilingual-dmrc.bak" "$HOME/.dmrc"
+  rm -f "$HOME/.config/ise-zh-bilingual-dmrc.bak" "$HOME/.config/ise-zh-bilingual-dmrc.created" "$HOME/.config/ise-zh-bilingual-dmrc.already"
+elif [ -f "$HOME/.config/ise-zh-bilingual-dmrc.created" ]; then
+  rm -f "$HOME/.dmrc" "$HOME/.config/ise-zh-bilingual-dmrc.created" "$HOME/.config/ise-zh-bilingual-dmrc.already"
+else
+  rm -f "$HOME/.config/ise-zh-bilingual-dmrc.already"
+fi
+if [ -f "$HOME/.config/ise-zh-bilingual-userdirs.bak" ]; then
+  cp -f "$HOME/.config/ise-zh-bilingual-userdirs.bak" "$HOME/.config/user-dirs.locale"
+  rm -f "$HOME/.config/ise-zh-bilingual-userdirs.bak" "$HOME/.config/ise-zh-bilingual-userdirs.created" "$HOME/.config/ise-zh-bilingual-userdirs.already"
+elif [ -f "$HOME/.config/ise-zh-bilingual-userdirs.created" ]; then
+  rm -f "$HOME/.config/user-dirs.locale" "$HOME/.config/ise-zh-bilingual-userdirs.created" "$HOME/.config/ise-zh-bilingual-userdirs.already"
+else
+  rm -f "$HOME/.config/ise-zh-bilingual-userdirs.already"
+fi
 if [ "$HERE" != "$PREFIX" ]; then
   rm -rf -- "$PREFIX"
 else
@@ -38,4 +55,4 @@ else
   rm -f "$PREFIX/uninstall.sh"
   rmdir "$PREFIX" 2>/dev/null || true
 fi
-echo "已卸载 ISE 14.7 中英对照界面补丁（未改动纯中文版补丁与 GNOME 语言配置）。"
+echo "已卸载 ISE 14.7 中英对照界面补丁，并恢复本版修改的 GNOME 语言配置（纯中文版补丁文件不受影响）。"

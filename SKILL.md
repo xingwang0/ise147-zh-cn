@@ -42,7 +42,7 @@ The installer returns 0 on success, copies the overlay to `~/.local/share/ise-zh
 
 ## Bilingual variant
 
-A separate `中文 (English)` bilingual edition lives in `ISE147-zh-CN-1.2.4-bilingual/` (Release `v1.2.4-bilingual`). It installs to `~/.local/share/ise-zh-bilingual` with its own desktop entries and does not modify GNOME language settings, so it can coexist with the pure Chinese patch.
+A separate `中文 (English)` bilingual edition lives in `ISE147-zh-CN-1.2.4-bilingual/` (Release `v1.2.4-bilingual`). It installs to `~/.local/share/ise-zh-bilingual` with its own desktop entries, switches the GNOME desktop to Chinese with the same approach as the pure Chinese patch (using its own backup files), and can coexist with the pure Chinese patch.
 
 ## Rollback
 
