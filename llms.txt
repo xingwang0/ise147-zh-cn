@@ -4,6 +4,7 @@
 
 ## Key links
 
+- [China mirror (Gitee)](https://gitee.com/xingwang9/ise147-zh-cn) — 国内镜像，内容与 GitHub 同步
 - [README (Chinese)](https://github.com/xingwang0/ise147-zh-cn/blob/main/README.md)
 - [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
 - [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)

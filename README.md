@@ -6,6 +6,7 @@
 
 - 最新发布与下载：[Releases v1.2.5](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.5)
 - 给 AI Agent 的使用说明：[SKILL.md](SKILL.md) · [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt)
+- 仓库地址：GitHub [xingwang0/ise147-zh-cn](https://github.com/xingwang0/ise147-zh-cn) · 国内镜像 Gitee [xingwang9/ise147-zh-cn](https://gitee.com/xingwang9/ise147-zh-cn)
 - 许可证：MIT（与 Xilinx / AMD 无关，不包含任何 Xilinx 二进制文件）
 
 ## 下载哪个？两个版本区别

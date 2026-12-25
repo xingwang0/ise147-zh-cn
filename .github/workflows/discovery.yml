@@ -56,7 +56,7 @@ jobs:
               fails.append(f"repo API 失败: {e}")
 
           # 2) 长尾查询必须命中自己
-          for q in ("ise147", "ise 汉化", "xilinx ise chinese"):
+          for q in ("ise147", "ise 汉化", "ise 中文补丁", "ise 中文界面", "xilinx ise localization"):
               try:
                   res = get("https://api.github.com/search/repositories?q=" + urllib.parse.quote(q))
                   names = [i["full_name"] for i in res.get("items", [])]
@@ -78,6 +78,17 @@ jobs:
                       warns.append(f"skills.sh '{term}': 未收录（{res.get('count')} 条结果里没有本仓库）")
               except Exception as e:
                   warns.append(f"skills.sh '{term}' 查询失败: {e}")
+
+          # 4) Gitee 镜像必须仍可匿名访问且是公开仓库（失败只警告：Gitee 在海外 runner 上可能限流）
+          gitee_repo = "xingwang9/ise147-zh-cn"
+          try:
+              g = get("https://gitee.com/api/v5/repos/" + gitee_repo)
+              if g.get("private") is False:
+                  ok.append(f"Gitee 镜像公开: https://gitee.com/{gitee_repo} (default branch {g.get('default_branch')})")
+              else:
+                  fails.append(f"Gitee 镜像不是公开仓库: private={g.get('private')}")
+          except Exception as e:
+              warns.append(f"Gitee 镜像 API 查询失败: {e}")
 
           lines = ["## Discovery canary", ""]
           lines += [f"- ✅ {x}" for x in ok]
