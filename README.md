@@ -110,7 +110,7 @@ ISE147-zh-CN-1.2.5-bilingual/      # 中英对照版
 
 ## 搜索关键词 / Keywords
 
-**中文**：ISE 14.7 汉化、ISE 中文补丁、Xilinx ISE 简体中文、Project Navigator 汉化、iMPACT 中文、ChipScope Analyzer 汉化、ISE 中英对照、ISE 双语界面、FPGA 开发工具汉化、CentOS 6 / RHEL 6 / Oracle Linux 6 ISE 中文界面、一键安装、一键回滚。
+**中文**：ISE 14.7 汉化、ISE 14.7 中文版、ISE 14.7 汉化版、ISE 中文补丁、ISE 中文界面、Xilinx ISE 简体中文、Project Navigator 中文界面、Project Navigator 汉化、iMPACT 汉化、iMPACT 中文、ChipScope Analyzer 汉化、ChipScope 中文、ISE 中英对照、ISE 双语界面、FPGA 开发工具汉化、CentOS 6 / RHEL 6 / Oracle Linux 6 ISE 中文界面、ISE 汉化补丁下载、一键安装、一键回滚。
 
 **English**: Xilinx ISE 14.7 Chinese localization, ISE 14.7 zh-CN patch, bilingual Chinese-English UI, Project Navigator Chinese UI, iMPACT Chinese, ChipScope Analyzer Chinese, RHEL 6 / Oracle Linux 6 ISE localization, CentOS 6 ISE Chinese, Qt4 translation overlay, Java Swing localization, one-click install, rollback, non-destructive.
 

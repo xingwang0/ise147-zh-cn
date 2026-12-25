@@ -90,6 +90,39 @@ jobs:
           except Exception as e:
               warns.append(f"Gitee 镜像 API 查询失败: {e}")
 
+          # 5) Gitee 站内搜索（so.gitee.com，默认排序）：目标查询必须在前 3
+          import http.cookiejar
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          gj = http.cookiejar.CookieJar()
+          gop = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(gj))
+
+          def gitee_search(q):
+              gop.open(urllib.request.Request("https://so.gitee.com/?q=" + urllib.parse.quote(q),
+                                              headers={"User-Agent": UA}), timeout=30).read()
+              u = "https://so.gitee.com/v1/search/widget/wong1slagnlmzwvsu5ya?" + urllib.parse.urlencode(
+                  {"query": "1048", "q": q, "from": 0, "size": 20, "type": "repository", "sort_by_f": ""})
+              req = urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "application/json",
+                                                       "Referer": "https://so.gitee.com/?q=" + urllib.parse.quote(q),
+                                                       "Origin": "https://so.gitee.com"})
+              with gop.open(req, timeout=30) as r:
+                  return json.load(r)
+
+          for q in ("ise147", "ise 汉化", "xilinx ise 汉化", "ise 中文界面"):
+              try:
+                  d = gitee_search(q)
+                  hits = d["hits"]["hits"]
+                  total = d["hits"]["total"]["value"]
+                  pos = next((i + 1 for i, h in enumerate(hits)
+                              if "xingwang9/ise147-zh-cn" in (h.get("fields", {}).get("url") or [""])[0]), None)
+                  if pos and pos <= 3:
+                      ok.append(f"Gitee 搜索 '{q}': 第 {pos}/{total}")
+                  elif pos:
+                      warns.append(f"Gitee 搜索 '{q}': 第 {pos}/{total}，掉出前 3")
+                  else:
+                      fails.append(f"Gitee 搜索 '{q}' 未进前 20（共 {total} 条）")
+              except Exception as e:
+                  warns.append(f"Gitee 搜索 '{q}' 查询失败: {e}")
+
           lines = ["## Discovery canary", ""]
           lines += [f"- ✅ {x}" for x in ok]
           lines += [f"- ⚠️ {x}" for x in warns]
