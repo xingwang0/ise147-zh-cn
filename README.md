@@ -129,10 +129,10 @@ ISE147-zh-CN-1.2.5-bilingual/      # 中英对照版
 `dist/SHA256SUMS.txt`：
 
 ```
-76d0cea85df7f560571ec72635fbaf395a5cf9f586dd6bcf398a208c67dc93d0  ISE147-zh-CN-1.2.5-full-chinese.tar.gz
-985d0fde0ef07448f8ad769c3831bd040acd5b3aa4eca22ae122ca721dbcf7da  ISE147-zh-CN-1.2.5-full-chinese.zip
-7847a6b031d7aabd3373edae99a9900fcb7aec00ebb6906e658c395b1f1ecae0  ISE147-zh-CN-1.2.5-bilingual.tar.gz
-4e8030478a4ee890535e5519f21cca0547266a004f8b43f55ebafba85e6272df  ISE147-zh-CN-1.2.5-bilingual.zip
+8eb7591bc89e815d02d178253f381b0966d35e35c7d064c63ae59f024f6d64dc  ISE147-zh-CN-1.2.5-full-chinese.tar.gz
+cff3f0e6b35a577cd68ab59b20fa8e9e8dd7dccb46c69397754ffc500f334c1b  ISE147-zh-CN-1.2.5-full-chinese.zip
+3b501e878028eaf76e19123471ac3c7c834b98fe9a2d78a95353234712e8fdd5  ISE147-zh-CN-1.2.5-bilingual.tar.gz
+bf2d3c08c000282dcc71df66e3c00ae4b89cd8821b199124ecb5958cdb2f71d3  ISE147-zh-CN-1.2.5-bilingual.zip
 ```
 
 包内文件可用 `sha256sum -c SHA256SUMS` 校验。

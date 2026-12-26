@@ -275,9 +275,9 @@ Pn::CMoveToLibraryMenu	New VHDL Library...		新建 VHDL 库...
 Pn::CProjectMgr	Implementation		实现
 Pn::CProjectMgr	Behavioral Simulation		行为级仿真
 Pn::CProjectMgr	Post-Synthesis Simulation		综合后仿真
-Pn::CProjectMgr	Post-Translate Simulation		转换后仿真
+Pn::CProjectMgr	Post-Translate Simulation		翻译后仿真
 Pn::CProjectMgr	Post-Map Simulation		映射后仿真
-Pn::CProjectMgr	Post-Route Simulation		布线后仿真
+Pn::CProjectMgr	Post-Route Simulation		布局布线后仿真
 QObject	Default Color		默认颜色
 QObject	Multiple Colors		多种颜色
 QObject	Pale Green		浅绿色
@@ -380,7 +380,7 @@ CedC::Full::TreeWidget	Create Group Constraints based upon the loads of the list
 CedC::Full::TreeWidget	Create Group Constraints based upon the driver of the listed nets (TIMEGRP)		根据所列网络的驱动端创建分组约束 (TIMEGRP)
 CedC::Full::TreeWidget	Create Group Constraints based upon the instance of the element or hierarchy of the module (TNM)		根据单元实例或模块层次创建分组约束 (TNM)
 CedC::Full::TreeWidget	Create Group Constraints by Clock Edge (TIMEGRP)		按时钟沿创建分组约束 (TIMEGRP)
-CedC::Full::TreeWidget	Create Group Constraints by Through Points (TPTHRU)		按经过点创建分组约束 (TPTHRU)
+CedC::Full::TreeWidget	Create Group Constraints by Through Points (TPTHRU)		按通过点创建分组约束 (TPTHRU)
 CedC::Full::TreeWidget	Create Group Constraints by Combinatorial Pins (TPSYNC)		按组合逻辑引脚创建分组约束 (TPSYNC)
 CedC::Full::TreeWidget	Create Group Constraints by DCM/PLL/MMCM Outputs (TNM)		按 DCM/PLL/MMCM 输出创建分组约束 (TNM)
 CedC::Full::TreeWidget	Create DCM/PLL/MMCM Feedback Constraint		创建 DCM/PLL/MMCM 反馈约束
@@ -490,27 +490,27 @@ QAction	Force Process Up-to-Date		强制处理为最新
 QAction	Force the status to up-to-date for the highlighted process		将所选处理过程的状态强制设为最新
 QAction	Run With &Current Data		使用当前数据运行(&C)
 QAction	Run process without updating its' input data.		不更新输入数据直接运行处理过程。
-QAction	&Process Properties...		处理属性(&P)...
-QAction	Edit Process Properties		编辑处理属性
+QAction	&Process Properties...		处理过程属性(&P)...
+QAction	Edit Process Properties		编辑处理过程属性
 QAction	Edit the properties for the highlighted process		编辑所选处理过程的属性
 QAction	&Stop		停止(&S)
-QAction	Stop Process		停止处理
+QAction	Stop Process		停止处理过程
 QAction	Stop the current process		停止当前处理过程
 QAction	&Run		运行(&R)
-QAction	Run Process		运行处理
+QAction	Run Process		运行处理过程
 QAction	Run highlighted process		运行所选处理过程
 QAction	R&eRun		重新运行(&E)
-QAction	Force Current Process		强制运行当前处理
+QAction	Force Current Process		强制运行当前处理过程
 QAction	Force the highlighted process to run		强制重新运行所选处理过程
 QAction	Rerun &All		全部重新运行(&A)
-QAction	Rerun All Processes		重新运行全部处理
+QAction	Rerun All Processes		重新运行全部处理过程
 QAction	Rerun all steps to the highlighted process		重新运行直到所选处理过程的所有步骤
 QAction	&View Text Report		查看文本报告(&V)
 QAction	View Text Report		查看文本报告
 QAction	View text report for most recent run		查看最近一次运行的文本报告
-QAction	Design Summary/&Reports		设计汇总/报告(&R)
-QAction	Design Summary/Reports		设计汇总/报告
-QAction	Show project design summary and reports		显示工程的设计汇总和报告
+QAction	Design Summary/&Reports		设计总结/报告(&R)
+QAction	Design Summary/Reports		设计总结/报告
+QAction	Show project design summary and reports		显示工程的设计总结和报告
 QAction	&Design Properties...		设计属性(&D)...
 QAction	Edit Design Properties		编辑设计属性
 QAction	Edit design properties		编辑设计属性
@@ -1088,7 +1088,7 @@ Pn::CRecentProjectMruMenu	R&ecent Projects		最近的工程(&E)
 Pn::CFilePathDisplayMenu	File/Pat&h Display		文件/路径显示(&H)
 Pn::CProjectMgrPlugin	P&roject		工程(&R)
 Pn::CProjectMgrPlugin	&Source		源文件(&S)
-Pn::CProjectMgrPlugin	&Process		处理过程(&P)
+Pn::CProjectMgrPlugin	&Process		处理(&P)
 Pn::CProjectMgrPlugin	&Tools		工具(&T)
 QObject	&PlanAhead		PlanAhead(&P)
 QObject	Schematic &Viewer		原理图查看器(&V)
@@ -1207,16 +1207,16 @@ Pn::CFileView	File		文件
 Pn::CFileTreeWidget	Name		名称
 Pn::CFileTreeWidget	Type		类型
 Pn::CFileTreeWidget	View Association		视图关联
-Pn::CFileTreeWidget	Source Library		源库
+Pn::CFileTreeWidget	Source Library		源文件库
 Pn::CEmptyPanelWidget	Project		工程
 Pn::CLibraryView	Library		库
-Pn::CLibraryTreeWidget	Source Libraries		源库
+Pn::CLibraryTreeWidget	Source Libraries		源文件库
 QObject	Saving project...		正在保存工程...
 CMoveToLibraryDialogUI	Move to Library		移至库
 CMoveToLibraryDialogUI	OK		确定
 CMoveToLibraryDialogUI	Cancel		取消
 CMoveToLibraryDialogUI	&Help		帮助(&H)
-CMoveToLibraryDialogUI	Move the following files:		将以下文件移动：
+CMoveToLibraryDialogUI	Move the following files:		移动以下文件：
 CMoveToLibraryDialogUI	&To which library?:		目标库(&T)：
 Pn::CMoveToLibraryDialog	Move to Library		移至库
 MenuTitle	&File		文件(&F)
@@ -1274,7 +1274,7 @@ WindowTitle	General Options		常规选项
 CPrefGeneralOptionsPageUI	Project settings		工程设置
 CPrefGeneralOptionsPageUI	Always &open last project		始终打开上次的工程(&O)
 CPrefGeneralOptionsPageUI	Use &New Project wizard		使用新建工程向导(&N)
-CPrefGeneralOptionsPageUI	Open Design Summary/&Reports when project is opened		打开工程时打开设计汇总/报告(&R)
+CPrefGeneralOptionsPageUI	Open Design Summary/&Reports when project is opened		打开工程时打开设计总结/报告(&R)
 CPrefGeneralOptionsPageUI	&Write Project Navigator log file		写入 Project Navigator 日志文件(&W)
 CPrefGeneralOptionsPageUI	&Use file associations on user documents		对用户文档使用文件关联(&U)
 CPrefGeneralOptionsPageUI	&Display property switch names		显示属性开关名称(&D)
@@ -1330,9 +1330,9 @@ CPrefProcessCompletionNotificationOptionsPageUI	Process Completion Notification 
 WindowTitle	Process Completion Notification Options		处理完成通知选项
 CPrefProcessCompletionNotificationOptionsPageUI	Process completion to report		要报告完成状态的处理过程
 CPrefProcessCompletionNotificationOptionsPageUI	&Fit		适配(&F)
-CPrefProcessCompletionNotificationOptionsPageUI	&Translate		转换(&T)
+CPrefProcessCompletionNotificationOptionsPageUI	&Translate		翻译(&T)
 CPrefProcessCompletionNotificationOptionsPageUI	&Map		映射(&M)
-CPrefProcessCompletionNotificationOptionsPageUI	Place && &Route		布局与布线(&R)
+CPrefProcessCompletionNotificationOptionsPageUI	Place && &Route		布局布线(&R)
 CPrefProcessCompletionNotificationOptionsPageUI	S&ynthesis		综合(&Y)
 CPrefProcessCompletionNotificationOptionsPageUI	&Implement Design		实现设计(&I)
 CPrefProcessCompletionNotificationOptionsPageUI	&Generate Programming File		生成编程文件(&G)
@@ -1420,14 +1420,14 @@ CPrefProxyOptionsPageUI	Use &Internet Explorer Proxy Setting (On MS Windows only
 CPrefProxyOptionsPageUI	Use Cus&tom Proxy Setting		使用自定义代理设置(&T)
 ImpactModesDockWidget	iMPACT Flows		iMPACT 流程
 WindowTitle	iMPACT Flows		iMPACT 流程
-ImpactOperationsDockWidget	iMPACT Processes		iMPACT 处理
-WindowTitle	iMPACT Processes		iMPACT 处理
+ImpactOperationsDockWidget	iMPACT Processes		iMPACT 处理过程
+WindowTitle	iMPACT Processes		iMPACT 处理过程
 ImpactBsDebugFormView	iMPACT Boundary Scan Chain Debug		iMPACT 边界扫描链调试
 WindowTitle	iMPACT Boundary Scan Chain Debug		iMPACT 边界扫描链调试
 ImpactBsDebugFormViewUi	Boundary Scan Debug		边界扫描调试
 WindowTitle	Boundary Scan Debug		边界扫描调试
 ImpactBsDebugFormViewUi	Execute		执行
-ImpactBsDebugFormViewUi	Pulse TCK		脉冲 TCK
+ImpactBsDebugFormViewUi	Pulse TCK		发送 TCK 脉冲
 ImpactBsDebugFormViewUi	Test Logic Reset		测试逻辑复位
 ImpactBsDebugFormViewUi	Scan IR		扫描 IR
 ImpactBsDebugFormViewUi	Scan DR		扫描 DR
@@ -1584,7 +1584,7 @@ QAction	One &Step XSVF		一步生成 XSVF(&S)
 QAction	Create XSVF File in one step		一步生成 XSVF 文件
 QAction	Create XSVF File with basic operations in one step		一步完成基本操作并生成 XSVF 文件
 QAction	&Read Device DNA		读取器件 DNA(&R)
-QAction	Read Device Status DNA		读取器件状态 DNA
+QAction	Read Device Status DNA		读取器件 DNA
 QAction	Program eFUSE Registers...		编程 eFUSE 寄存器...
 QAction	Program eFUSE Registers		编程 eFUSE 寄存器
 QAction	Read eFUSE Registers		读取 eFUSE 寄存器
@@ -1696,7 +1696,7 @@ ImpactWizardSACompactFlashSizeUi	Size:		容量：
 ImpactWizardSACompactFlashSizeUi	Generic		通用
 ImpactWizardSACompactFlashSizeUi	256 Mbits		256 Mbit
 ImpactWizardSACompactFlashSizeUi	128 Mbits		128 Mbit
-ImpactWizardSACompactFlashSizeUi	Reserve Space:		保留空间：
+ImpactWizardSACompactFlashSizeUi	Reserve Space:		预留空间：
 ImpactWizardSANameAndLocationUi	System ACE Name And Location		System ACE 名称和位置
 WindowTitle	System ACE Name And Location		System ACE 名称和位置
 ImpactWizardSANameAndLocationUi	Specify Collection Name and Location		指定集合名称和位置
@@ -1739,7 +1739,7 @@ ItemText	Downstream Elements By Nets		按网络划分的下游单元
 ItemText	Upstream Elements By Nets		按网络划分的上游单元
 ItemText	By Instance/Hierarchy		按实例/层次结构
 ItemText	By Clock Edge		按时钟沿
-ItemText	By Through Points		按经过点
+ItemText	By Through Points		按通过点
 ItemText	By Combinatorial Pins		按组合逻辑引脚
 ItemText	By DCM Outputs		按 DCM 输出
 ItemText	Miscellaneous		杂项
@@ -1940,14 +1940,14 @@ QFileDialog	Date Modified		修改日期
 QFileDialog	All Files (*)		所有文件 (*)
 Gui::Clip::Dialog	&Help		帮助(&H)
 MessageBoxText	Do you want the system to automatically create and save a project file for you?		是否要让系统自动为您创建并保存工程文件？
-LabelText	No Processes Running		没有正在运行的进程
+LabelText	No Processes Running		没有正在运行的处理过程
 LabelText	Design Utilities		设计实用工具
 LabelText	Hierarchy		层次结构
 LabelText	Project Summary		工程摘要
-ButtonText	No Processes Running		没有正在运行的进程
-LineText	No Processes Running		没有正在运行的进程
-TextEditText	No Processes Running		没有正在运行的进程
-StatusText	No Processes Running		没有正在运行的进程
+ButtonText	No Processes Running		没有正在运行的处理过程
+LineText	No Processes Running		没有正在运行的处理过程
+TextEditText	No Processes Running		没有正在运行的处理过程
+StatusText	No Processes Running		没有正在运行的处理过程
 TitleText	Design Utilities		设计实用工具
 TitleText	Hierarchy		层次结构
 TitleText	Project Summary		工程摘要
