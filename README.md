@@ -5,6 +5,7 @@
 > **重要：全中文版与中英对照版二选一，不能同时安装。** 安装脚本会自动检测另一版本，若已安装会拒绝并提示先回滚；切换版本时请先执行当前版本的“一键回滚.sh”。
 
 - 最新发布与下载：[Releases v1.2.5](https://github.com/xingwang0/ise147-zh-cn/releases/tag/v1.2.5)
+- 新手教程：[ISE 三软件新手教程（全中文界面图解）](tutorial/ISE三软件新手教程.html)
 - 给 AI Agent 的使用说明：[SKILL.md](SKILL.md) · [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt)
 - 仓库地址：GitHub [xingwang0/ise147-zh-cn](https://github.com/xingwang0/ise147-zh-cn) · 国内镜像 Gitee [xingwang9/ise147-zh-cn](https://gitee.com/xingwang9/ise147-zh-cn)
 - 许可证：MIT（与 Xilinx / AMD 无关，不包含任何 Xilinx 二进制文件）

@@ -6,6 +6,7 @@
 
 - [China mirror (Gitee)](https://gitee.com/xingwang9/ise147-zh-cn) — 国内镜像，内容与 GitHub 同步
 - [README (Chinese)](https://github.com/xingwang0/ise147-zh-cn/blob/main/README.md)
+- [Beginner tutorial (Chinese, Project Navigator / iMPACT / ChipScope Analyzer)](https://github.com/xingwang0/ise147-zh-cn/blob/main/tutorial/ISE三软件新手教程.html)
 - [Agent Skill](https://github.com/xingwang0/ise147-zh-cn/blob/main/SKILL.md)
 - [AGENTS.md](https://github.com/xingwang0/ise147-zh-cn/blob/main/AGENTS.md)
 - [DeepSeek Harness (dsh) bundle](https://github.com/xingwang0/ise147-zh-cn/blob/main/package.json) (`cordis.patch.yml` + `index.js`, category: skill)
